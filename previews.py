@@ -270,7 +270,11 @@ def assumptions_for(L, snap, priced, report):
         for r in calls:
             who = f'{abbr} {r["string"]} string {r["position"]} {r["player"]}'
             status_note = f' ({r["note"]})' if r.get("note") else ""
-            if r["priced"].upper() == "OUT":
+            if r["priced"].upper() == "OUT" and r["impact"].lower().startswith("not yet"):
+                rest = r["impact"].split(";", 1)[1].strip() if ";" in r["impact"] else r["impact"]
+                head = f"Ruled OUT, not in our number: {who}{status_note}. {rest[:1].upper() + rest[1:]}."
+                verb = "plays" if " + " not in r["player"] else "play"
+            elif r["priced"].upper() == "OUT":
                 head = f"Priced OUT: {who}{status_note}. In the number: {r['impact']}."
                 verb = "plays" if " + " not in r["player"] else "play"
             else:
