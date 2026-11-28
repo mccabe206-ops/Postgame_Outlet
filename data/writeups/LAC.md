@@ -191,7 +191,7 @@ but Week 1 pulled the offense back to the pack.
 
 ## Quarterback
 
-Justin Herbert (−2.5) drops another half point. He was 15/21 for 131 yards and took six sacks in the loss to the Jets, and he's in the concussion protocol and doubtful for New England. If he sits, DJ Uiagalelei is the likely starter. Herbert's season-long 32.5 QBR and league-high 10 interceptions are a hard-to-believe falloff for his track record, but it's 10 games of evidence now.
+DJ Uiagalelei (−4.0) makes his first career start against New England. Justin Herbert (−2.5) is out with a concussion. Uiagalelei went undrafted in 2025, and his only action this season was mop-up duty against Houston (2/7, 24 yards, a TD). We rate him among the league's weakest backups. Veteran Jake Browning was promoted to back him up.
 
 ## Quarterback: through Week 1 2026 (historical)
 

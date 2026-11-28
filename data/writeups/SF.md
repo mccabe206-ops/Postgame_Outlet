@@ -221,7 +221,7 @@ confidence.
 
 ## Quarterback
 
-Brock Purdy (+5.0) is the starter. He ranks 2nd among this week's starters in QBR (79.3), with a 110.1 passer rating and 15 TD/4 INT. That's elite production even with the receiver room in pieces.
+Mac Jones (−2.0) makes his first start of the season against Seattle. Brock Purdy (5.0) sprained his left ankle in the win over Minnesota and was ruled out after missing every practice. Kyle Shanahan says it isn't a high-ankle sprain, and he's optimistic about Week 13. Jones is one of the league's better backups, so the drop from Purdy is 7 points instead of something worse, but it's still the biggest QB swing on the Week 12 board.
 
 ## Quarterback: through Week 1 2026 (historical)
 
