@@ -549,6 +549,7 @@ PANEL_CSS = """<style>
 #panel-previews .gp-card ul{margin:0;padding-left:18px}
 #panel-previews .gp-asof{color:var(--mut);font-size:12px}
 #panel-previews .gp-weeknav{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+#panel-previews .gp-note{color:var(--muted,#666);font-size:14px;margin:4px 0 12px}
 #panel-previews .gp-weekbtn{border:1px solid var(--border);border-radius:999px;background:var(--panel);color:var(--ink);padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
 #panel-previews .gp-weekbtn[aria-pressed="true"]{background:var(--ink);color:var(--panel)}
 #panel-previews .gp-result{margin:6px 0;font-size:14px}
@@ -705,6 +706,15 @@ def _result_html(m):
     return out + "</p>"
 
 
+def week_note(year, week):
+    """Optional one-paragraph note for a week (data/previews/<year>_wk<W>/note.txt)."""
+    try:
+        with open(os.path.join(week_dir(year, week), "note.txt"), encoding="utf-8") as f:
+            return f.read().strip()
+    except OSError:
+        return ""
+
+
 def render_panel(weeks, records):
     """Newest week shown first; older weeks one click away (graded once final)."""
     nav, blocks = [], []
@@ -716,8 +726,10 @@ def render_panel(weeks, records):
         key = f"{year}-{week}"
         nav.append(f'<button type="button" class="gp-weekbtn" data-week="{key}" '
                    f'aria-pressed="{"true" if i == 0 else "false"}">Week {week}</button>')
+        note = week_note(year, week)
+        note_html = f'<p class="gp-note">{html.escape(note)}</p>' if note else ""
         blocks.append(f'<div class="gp-week" data-week="{key}"{"" if i == 0 else " hidden"}>'
-                      f'<h2>Week {week} Game Previews</h2>{cards}</div>')
+                      f'<h2>Week {week} Game Previews</h2>{note_html}{cards}</div>')
     return (
         PANEL_START +
         '<section class="panel" id="panel-previews" role="tabpanel" '
