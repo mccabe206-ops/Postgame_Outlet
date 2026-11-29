@@ -1,3 +1,11 @@
+## Week 12: at San Francisco (game-day)
+
+**Sam Darnold is back.** He came off the injury report Friday after missing two games (quad, cracked rib), and Adam Schefter reports he starts today. Drew Lock won both of his starts, but Darnold is the better quarterback.
+
+**What changed:**
+- **QB Lock 0.0 → Darnold +1.3 (+1.3).**
+- **Offense and defense held.** **New total 3.0 → 4.3.**
+
 ## Week 11: bye
 
 Seattle had a bye. No new injuries changed the rating.
@@ -207,7 +215,7 @@ into the season.
 
 ## Quarterback
 
-Drew Lock (0.0) is back to his normal grade after a strong game in the 17–3 win over Arizona: 19/28 for 175 yards, a TD and an 89.9 QBR. Coach Mike Macdonald says the oblique injury is manageable. Sam Darnold (quad, cracked rib) is out again and returns at +1.3 when healthy.
+Sam Darnold (1.3) is back as the starter after missing two games with a quad injury and a cracked rib. He came off the injury report Friday. Drew Lock (0.0) won both of his starts and goes back to being one of the league's better backups.
 
 ## Week 1 rating notes (historical)
 

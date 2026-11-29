@@ -52,3 +52,4 @@ The market is pricing the Giants' 6–3–1 record plus a big downgrade for the 
 - **Home teams with 3+ days more rest**: IND (ATS). 2021+: 78-76-6 (50.6%) · 2010-19: 109-116-7 (48.4%) · pre-2010: 107-107-2 (50%)
 
 ## Updates
+- **Sun 11/29: The market has come our way.** NYG is down from −5.5 to −4.5. Our number is unchanged at NYG −1, so the gap is now 3.5 points.

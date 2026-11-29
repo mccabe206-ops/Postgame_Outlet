@@ -53,3 +53,4 @@ It's a 2.6-point gap to Seattle, minus 1.5 for home field. It's a divisional gam
 - **Divisional games with totals 41-44**: the Under. 2021+: 77-82 (48.4%) · 2010-19: 167-142-6 (54%) · pre-2010: 138-141-12 (49.5%)
 
 ## Updates
+- **Sun 11/29: Darnold starts, and Evans is expected to play.** SEA 1st string QB Sam Darnold (quad, cracked rib) came off the injury report Friday, and Adam Schefter reports he starts. We had Drew Lock (0.0) in the number; Darnold (+1.3) is worth 1.3 more. SF 1st string WR Mike Evans (Achilles tendinitis) is Questionable but expected to play, which adds +0.3 to the 49ers' offense. Net, our number moves from SEA −1 to **SEA −2**, against a market of SEA −1.5. If Evans is inactive at 2:55 p.m. ET, we're at SEA −2.5. The line and edge at the top of this card are the frozen Tuesday numbers we're graded on.

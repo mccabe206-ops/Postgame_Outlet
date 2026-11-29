@@ -1,3 +1,11 @@
+## Week 12: vs Seattle (game-day)
+
+**Mike Evans is expected to play** for the first time since early October, per Adam Schefter. He's Questionable with Achilles tendinitis but practiced on a limited basis Thursday and Friday. With Mac Jones starting for Brock Purdy, a healthy Evans matters even more. If he's inactive, the offense goes back to +1.0.
+
+**What changed:**
+- **Offense +1.0 → +1.3 (+0.3):** Evans returns.
+- **QB Mac Jones and defense held.** **New total 0.4 → 0.7.**
+
 ## Week 11: vs Minnesota (W 35–10)
 
 Brock Purdy was excellent (21/26, 255 yards, 3 TD, 98.6 QBR), and San Francisco did it against the league's best defense. Some of the margin came from a +2 turnover edge, but this offense is playing at a high level. Purdy (ankle) has missed practice this week.

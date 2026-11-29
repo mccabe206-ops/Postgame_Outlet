@@ -54,3 +54,4 @@ It's a 5-point gap, minus 1.5 for Miami's home field. It's a divisional game bet
 - **Teams the week after an outright upset win (as a 3+ point dog)**: NYJ after last week's upset (ATS). 2021+: 146-153-10 (48.8%) · 2010-19: 266-275-16 (49.2%) · pre-2010: 321-331-20 (49.2%)
 
 ## Updates
+- **Sun 11/29: Sweat is back.** NYJ 1st string DL T'Vondre Sweat (knee) was activated off IR. Our number still has him out; adding him back is worth about +0.2, and we stay NYJ −3.5. The market has moved from NYJ −5.5 to −6.5, so our lean to MIA is now 3 points.

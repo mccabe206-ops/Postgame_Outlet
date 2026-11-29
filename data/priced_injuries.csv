@@ -65,11 +65,11 @@ season,week,team,player,position,string,priced,impact,swing_if_wrong,note,sleepe
 2026,12,NO,Noah Fant,TE,1st,PLAYING,not in the number,-0.1,Calf; Questionable,
 2026,12,NYG,Shelby Harris,DE,1st,OUT,"not yet; about Def -0.1, which leaves our line at NYG -1",,Illness; ruled out,
 2026,12,NYG,Dru Phillips,DB,1st,PLAYING,not in the number,-0.1,Neck; Questionable,
-2026,12,NYJ,T'Vondre Sweat,DL,1st,OUT,in NYJ Def (IR),0.2,Knee; on IR,Y
+2026,12,NYJ,T'Vondre Sweat,DL,1st,PLAYING,"activated off IR 11/29; not in our number, which still has him out (about +0.2, NYJ -3.5 either way)",,Knee; activated off IR,
 2026,12,NYJ,Harrison Phillips,DT,1st,PLAYING,not in the number,-0.1,Ankle; Questionable,
 2026,12,SEA,Jarran Reed,DT,1st,OUT,"not yet; about Def -0.1, which leaves our line at SEA -1",,Toe; ruled out,
 2026,12,SF,Brock Purdy,QB,1st,OUT,QB Mac Jones -2.0 vs Purdy 5.0,7.0,Left ankle sprain; ruled out,
-2026,12,SF,Mike Evans,WR,1st,OUT,in SF Off,0.3,"Achilles tendinitis; Questionable, +0.3 pre-set on return",Y
+2026,12,SF,Mike Evans,WR,1st,PLAYING,"in SF Off (+0.3, 11/29)",-0.3,"Achilles tendinitis; Questionable, expected to play (Schefter)",Y
 2026,12,SF,Upton Stout + Dre Greenlaw,CB/LB,1st,PLAYING,not in the number,-0.2,Shoulder / neck; Questionable,
 2026,12,HOU,Danielle Hunter,DE,1st,OUT,in HOU Def (-0.3),0.3,Hamstring; ruled out,
 2026,12,HOU,Jake Hummel,LB,2nd (starting),PLAYING,not in the number,-0.1,Abdomen; Questionable,
@@ -81,3 +81,4 @@ season,week,team,player,position,string,priced,impact,swing_if_wrong,note,sleepe
 2026,12,TB,Antoine Winfield Jr.,S,1st,OUT,in TB Def,0.2,Ankle,
 2026,12,TEN,Cor'Dale Flott,CB,1st,OUT,in TEN Def,0.1,Neck,
 2026,12,WSH,Amik Robertson,CB,1st,OUT,"not yet; about Def -0.1, which leaves our line at WSH -5.5",,Ankle; ruled out,
+2026,12,SEA,Sam Darnold,QB,1st,PLAYING,QB Darnold 1.3 vs Lock 0.0 (11/29),-1.3,"Quad + cracked rib; off injury report Fri, starts",Y

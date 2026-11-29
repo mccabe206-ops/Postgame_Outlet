@@ -51,3 +51,4 @@ It's a 2.4-point gap plus 2.0 for home field on Sunday night. A warm-weather tea
 - **Dome/warm-weather teams on the road in cold-weather outdoor stadiums (Nov-Jan)**: LV (ATS). 2021+: 80-72-6 (52.6%) · 2010-19: 135-137-8 (49.6%) · pre-2010: 148-164-13 (47.4%)
 
 ## Updates
+- **Sun 11/29: Bowers is unlikely to play.** Ian Rapoport reports LV 1st string TE Brock Bowers (ankle) is unlikely to go; he'll warm up and the final call comes 90 minutes before kickoff. We already have him out. The market has moved from CLE −4.5 to −6 at some books (rain and wind in the forecast, total down to 38.5), so we now lean 1.5 points to LV. If Bowers plays, LV +0.5 and we're at CLE −4.
