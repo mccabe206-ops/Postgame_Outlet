@@ -49,3 +49,4 @@ It's a 7.5-point gap plus home field. Both of our numbers land on the same side 
 - **Dome/warm-weather teams on the road in cold-weather outdoor stadiums (Nov-Jan)**: NO (ATS). 2021+: 80-72-6 (52.6%) · 2010-19: 135-137-8 (49.6%) · pre-2010: 148-164-13 (47.4%)
 
 ## Updates
+- **Sun 11/29: Higgins is out.** CIN WR Tee Higgins (hamstring) has been ruled out. He isn't in our number yet. We'd value it at about Off −0.3, which would make our line **CIN −8.5**. Against the market's CIN −9.5 it's still a no-play either way.
