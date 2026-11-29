@@ -1,3 +1,20 @@
+## Week 12: vs Seattle (game-day)
+
+**Mike Evans is expected to play** for the first time since early October, per Adam Schefter. He's Questionable with Achilles tendinitis but practiced on a limited basis Thursday and Friday. With Mac Jones starting for Brock Purdy, a healthy Evans matters even more. If he's inactive, the offense goes back to +1.0.
+
+**What changed:**
+- **Offense +1.0 → +1.3 (+0.3):** Evans returns.
+- **QB Mac Jones and defense held.** **New total 0.4 → 0.7.**
+
+## Week 11: vs Minnesota (W 35–10)
+
+Brock Purdy was excellent (21/26, 255 yards, 3 TD, 98.6 QBR), and San Francisco did it against the league's best defense. Some of the margin came from a +2 turnover edge, but this offense is playing at a high level. Purdy (ankle) has missed practice this week.
+
+**What changed:**
+- **Offense +0.6 → +1.0 (+0.4).**
+- **QB Purdy and defense held.**
+- **New total 7.0 → 7.4.**
+
 ## Week 10: at Dallas (W 46–40)
 
 Brock Purdy was nearly perfect (22/28, 389 yards, 3 TD, 0 INT), and San Francisco won the shootout. But giving up 40 points is never okay, even with about 14 of them in garbage time. Dak Prescott threw 5 TD. **Mike Evans (Achilles tendinitis)** missed his third straight game; Kyle Shanahan says he's progressing.
@@ -212,7 +229,7 @@ confidence.
 
 ## Quarterback
 
-Brock Purdy (+5.0) is the starter. He ranks 2nd among this week's starters in QBR (79.3), with a 110.1 passer rating and 15 TD/4 INT. That's elite production even with the receiver room in pieces.
+Mac Jones (−2.0) makes his first start of the season against Seattle. Brock Purdy (5.0) sprained his left ankle in the win over Minnesota and was ruled out after missing every practice. Kyle Shanahan says it isn't a high-ankle sprain, and he's optimistic about Week 13. Jones is one of the league's better backups, so the drop from Purdy is 7 points instead of something worse, but it's still the biggest QB swing on the Week 12 board.
 
 ## Quarterback: through Week 1 2026 (historical)
 

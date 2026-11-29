@@ -100,6 +100,12 @@ class PreviewTests(unittest.TestCase):
         self.assertLess(out.index("Week 12 Game Previews"), out.index("Week 11 Game Previews"))
         self.assertIn("began in Week 11", out)
 
+    def test_week_note_shows_on_its_week(self):
+        self.write("IND-HOU.md", READY)
+        self.write("note.txt", "Skipped two games.")
+        out = previews.inject_panel(PAGE, {"season_record": {}})
+        self.assertIn('class="gp-note">Skipped two games.</p>', out)
+
     def test_fmt_line(self):
         self.assertEqual(previews.fmt_line(-6.5, "HOU", "IND"), "HOU -6.5")
         self.assertEqual(previews.fmt_line(3.0, "HOU", "IND"), "IND -3")
