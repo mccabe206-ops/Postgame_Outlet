@@ -251,6 +251,39 @@ def _line_if(snap, team_side, swing):
     return _round_half(raw)
 
 
+def _uncertain(r):
+    """(p_out, value) for a probability-priced (injury-layer) row, else None. Any
+    row with numeric p_out + value is in the layer; legacy rows have neither."""
+    try:
+        return float(r.get("p_out")), float(r.get("value"))
+    except (TypeError, ValueError):
+        return None
+
+
+def injury_layer(rows):
+    """Points of a team's rating held out of our number for UNCERTAIN players:
+    sum of p_out x value (Sean-approved rows in priced_injuries.csv)."""
+    return round(sum(u[0] * u[1] for u in (_uncertain(r) for r in rows) if u), 2)
+
+
+def apply_injury_layer(L, snap, priced):
+    """Take each team's injury layer off its total and recompute our line + edge.
+    Returns the (possibly new) L; snap gains <side>_injury_layer."""
+    changed = False
+    for side in ("away", "home"):
+        layer = injury_layer(priced.get(L[f"{side}_abbr"], []))
+        snap[f"{side}_injury_layer"] = layer
+        if layer:
+            snap[f"{side}_total"] = round(snap[f"{side}_total"] - layer, 2)
+            changed = True
+    if not changed:
+        return L
+    L = dict(L)
+    L["my_spread"] = _line_if(snap, "home", 0.0)
+    L["edge"] = None if L.get("market") is None else round(L["market"] - L["my_spread"], 1)
+    return L
+
+
 def assumptions_for(L, snap, priced, report):
     """Assumption bullets written as OUR calls: priced in or not, and what the
     number becomes if the call is wrong. Unpriced Sleeper starters become CHECK
@@ -270,6 +303,23 @@ def assumptions_for(L, snap, priced, report):
         for r in calls:
             who = f'{abbr} {r["string"]} string {r["position"]} {r["player"]}'
             status_note = f' ({r["note"]})' if r.get("note") else ""
+            u = _uncertain(r)
+            if u:
+                p, val = u
+                held = p * val
+                sits = _line_if(snap, side, -(1 - p) * val)
+                plays = _line_if(snap, side, p * val)
+                if p >= 0.95:
+                    head = (f"Priced OUT: {who}{status_note}. In the number: {val:g}. "
+                            f"If he plays: {fmt_line(plays, ha, aa)}.")
+                else:
+                    head = (f"Priced at {100 * p:.0f}% to miss: {who}{status_note}. "
+                            f"{held:.2f} of his {val:g} is in our number. "
+                            f"If he sits: {fmt_line(sits, ha, aa)}. If he plays: {fmt_line(plays, ha, aa)}.")
+                if r.get("impact"):
+                    head += f" ({r['impact']})"
+                out.append(head)
+                continue
             if r["priced"].upper() == "OUT" and r["impact"].lower().startswith("not yet"):
                 rest = r["impact"].split(";", 1)[1].strip() if ";" in r["impact"] else r["impact"]
                 head = f"Ruled OUT, not in our number: {who}{status_note}. {rest[:1].upper() + rest[1:]}."
@@ -473,6 +523,7 @@ def draft(week, year):
             skipped += 1
             continue
         snap = _snapshot(L, rows, hfa, default_hfa)
+        L = apply_injury_layer(L, snap, priced)
         kbrow = kbweek.get((PC.kb_abbr(L["away_abbr"]), PC.kb_abbr(L["home_abbr"])))
         ctx = build_context(L, e, year, week, kbrow, team_ratings, prev)
         ctx["away_qb"], ctx["home_qb"] = snap["away_qb"], snap["home_qb"]

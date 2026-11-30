@@ -1,0 +1,106 @@
+import os
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import availability as A  # noqa: E402
+import previews  # noqa: E402
+import pricing  # noqa: E402
+
+VALUES = """kind,key,value,note
+default,WR1,0.3,
+default,WR2,0.2,
+default,OL,0.1,
+default,LT,0.2,
+default,CB,0.1,
+rule,cluster,0.1,
+player,CIN|Tee Higgins,0.3,
+"""
+
+
+def rec(name, pos, status="", practice="", role="STARTER", string=1, position=None, body=""):
+    return {"team": "CIN", "name": name, "position": position or pos, "role": role,
+            "depth": {"pos": pos, "string": string, "source": "ourlads"},
+            "status": status, "practice": practice, "body_part": body}
+
+
+def model():
+    rows = ([(2023, "WR", "Questionable", "DNP", "hamstring", i < 30) for i in range(60)]
+            + [(2023, "OL", "Out", "DNP", "knee", False) for _ in range(40)]
+            + [(2023, "DB", "Out", "DNP", "knee", False) for _ in range(40)])
+    return A.Model(rows)
+
+
+class PricingTests(unittest.TestCase):
+    def setUp(self):
+        fd, self.vpath = tempfile.mkstemp(suffix=".csv")
+        os.write(fd, VALUES.encode())
+        os.close(fd)
+        self.addCleanup(os.remove, self.vpath)
+        self.values = pricing.load_values(self.vpath)
+
+    def test_p_out_value_and_override(self):
+        team = [rec("Tee Higgins", "RWR", "Questionable", "Did Not Participate In Practice",
+                    position="WR", body="Hamstring")]
+        t = pricing.price_team(team, model(), self.values, {}, [])
+        it = t["items"][0]
+        self.assertEqual((it["value"], it["override"], it["p_out"]), (0.3, True, 0.5))
+        self.assertAlmostEqual(t["total"], 0.15)
+
+    def test_baked_call_is_netted_not_double_counted(self):
+        team = [rec("Dalton Risner", "RG", "Out", "Did Not Participate In Practice", position="G")]
+        baked = [{"player": "Dalton Risner", "priced": "OUT", "impact": "in CIN Off"}]
+        self.assertEqual(pricing.price_team(team, model(), self.values, {}, baked)["total"], 0.0)
+        not_yet = [{"player": "Dalton Risner", "priced": "OUT", "impact": "not yet; about Off -0.1"}]
+        self.assertAlmostEqual(pricing.price_team(team, model(), self.values, {}, not_yet)["total"], 0.1)
+
+    def test_cluster_bonus_for_two_likely_out_in_a_unit(self):
+        team = [rec("A Guard", "RG", "Out", "Did Not Participate In Practice", position="G"),
+                rec("B Tackle", "LT", "Out", "Did Not Participate In Practice", position="T")]
+        t = pricing.price_team(team, model(), self.values, {}, [])
+        self.assertEqual([c["unit"] for c in t["clusters"]], ["OL"])
+        self.assertAlmostEqual(t["total"], 0.1 + 0.2 + 0.1)
+
+    def test_healthy_and_backups_are_ignored(self):
+        team = [rec("Healthy", "RG", "", "Full Participation in Practice", position="G"),
+                rec("Backup", "RG", "Out", "Did Not Participate In Practice", role="BACKUP",
+                    string=2, position="G")]
+        self.assertEqual(pricing.price_team(team, model(), self.values, {}, [])["items"], [])
+
+
+class PreviewLayerTests(unittest.TestCase):
+    L = {"home_abbr": "CIN", "away_abbr": "NO", "market": -9.5, "my_spread": -9.0}
+
+    def snap(self):
+        return {"home_total": 5.2, "away_total": -2.3, "hfa": 1.5}
+
+    def test_layer_moves_our_line_and_edge(self):
+        priced = {"CIN": [{"priced": "UNCERTAIN", "p_out": "0.54", "value": "0.3"}]}
+        snap = self.snap()
+        L = previews.apply_injury_layer(dict(self.L), snap, priced)
+        self.assertAlmostEqual(snap["home_injury_layer"], 0.16)
+        self.assertEqual(L["my_spread"], -9.0)          # -(5.04 + 2.3 + 1.5) = -8.84 -> -9
+        priced["CIN"].append({"priced": "OUT", "p_out": "1.0", "value": "0.2"})
+        snap = self.snap()
+        L = previews.apply_injury_layer(dict(self.L), snap, priced)
+        self.assertEqual(L["my_spread"], -8.5)          # -(4.84 + 2.3 + 1.5) = -8.64
+        self.assertEqual(L["edge"], -1.0)
+
+    def test_no_layer_leaves_line_alone(self):
+        L = previews.apply_injury_layer(dict(self.L), self.snap(), {"CIN": [{"priced": "OUT", "impact": "in CIN Off"}]})
+        self.assertEqual(L["my_spread"], -9.0)
+
+    def test_uncertain_wording(self):
+        row = {"player": "Tee Higgins", "position": "WR", "string": "1st", "priced": "UNCERTAIN",
+               "impact": "", "note": "Hamstring; Questionable; DNP", "p_out": "0.54", "value": "0.3"}
+        snap = self.snap()
+        snap["home_total"] = round(snap["home_total"] - 0.16, 2)
+        out = previews.assumptions_for(dict(self.L), snap, {"CIN": [row]}, {})
+        self.assertIn("Priced at 54% to miss: CIN 1st string WR Tee Higgins", out[0])
+        self.assertIn("0.16 of his 0.3 is in our number", out[0])
+        self.assertIn("If he sits: CIN -8.5. If he plays: CIN -9", out[0])
+
+
+if __name__ == "__main__":
+    unittest.main()
