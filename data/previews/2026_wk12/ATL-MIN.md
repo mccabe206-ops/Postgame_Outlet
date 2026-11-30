@@ -23,6 +23,8 @@ home_off: 0.0
 home_def: 1.7
 home_total: 1.7
 hfa: 1.75
+final_score: ATL 14, MIN 28
+model_result: loss
 ---
 ## Why the number
 Our number is **MIN -5**, and the market is at **MIN -7**. That's a 2-point lean to Atlanta, and the market is laying the full key number of 7.

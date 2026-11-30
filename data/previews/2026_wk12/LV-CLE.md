@@ -23,6 +23,8 @@ home_off: -0.5
 home_def: 0.3
 home_total: -1.7
 hfa: 2.0
+final_score: LV 16, CLE 13
+model_result: no play
 ---
 ## Why the number
 Our number is **CLE -4.5**, and the market is at **CLE -4.5**. No play.

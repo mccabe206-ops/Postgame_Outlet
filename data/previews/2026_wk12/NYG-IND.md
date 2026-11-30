@@ -23,6 +23,8 @@ home_off: -0.3
 home_def: -2.0
 home_total: -4.3
 hfa: 1.5
+final_score: NYG 34, IND 30
+model_result: win
 ---
 ## Why the number
 Our number is **NYG -1**, and the market is at **NYG -5.5**. That's a 4.5-point lean to Indianapolis, the **biggest disagreement on the Week 12 board**. It crosses 3 and 4, so read it as a sign our numbers may be wrong, not as free value.

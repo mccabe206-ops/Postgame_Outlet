@@ -23,6 +23,8 @@ home_off: -1.8
 home_def: -1.3
 home_total: -8.1
 hfa: 1.5
+final_score: WSH 27, ARI 17
+model_result: loss
 ---
 ## Why the number
 Our number is **WSH -5.5**, and the market is at **WSH -6.5**. That's a 1-point lean to Arizona.

@@ -23,6 +23,8 @@ home_off: -1.6
 home_def: -1.6
 home_total: -6.7
 hfa: 1.5
+final_score: NYJ 23, MIA 12
+model_result: loss
 ---
 ## Why the number
 Our number is **NYJ -3.5**, and the market is at **NYJ -5.5**. That's a 2-point lean to Miami.
