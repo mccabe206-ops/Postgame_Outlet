@@ -53,6 +53,10 @@ SEASONAL = {
     "team_week": _RELEASES + "/stats_team/stats_team_week_{season}.csv.gz",
     "player_week": _RELEASES + "/stats_player/stats_player_week_{season}.csv.gz",
     "rosters": _RELEASES + "/weekly_rosters/roster_weekly_{season}.csv",
+    # official weekly injury reports (final practice + game status), 2009+
+    "injuries": _RELEASES + "/injuries/injuries_{season}.csv",
+    # offensive/defensive/ST snaps per player-game (who actually played), 2012+
+    "snap_counts": _RELEASES + "/snap_counts/snap_counts_{season}.csv",
 }
 # play-by-play: ~50K plays/season x 372 cols upstream, so it is STREAMED (not the
 # list-of-dicts path) and trimmed to the columns props/red-zone work needs.
@@ -81,7 +85,8 @@ TEAM_COLS = {"team", "opponent_team", "home_team", "away_team", "recent_team"}
 # index these column-combos when the table has them (fast splits/aggregations)
 _INDEX_COMBOS = [("season", "week", "team"), ("season", "week"), ("team",),
                  ("home_team",), ("away_team",), ("player_id",),
-                 ("player_display_name",), ("position",), ("season",)]
+                 ("player_display_name",), ("position",), ("season",),
+                 ("gsis_id",), ("pfr_player_id",), ("pfr_id",)]
 
 
 def _rows(url, data):
