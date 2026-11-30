@@ -508,6 +508,10 @@ def grade_week(week, year, ratings=None, hfa=None, default_hfa=None, detail=Fals
             if side is not None and my is not None and line is not None:
                 plays[key].append((abs(line - my), side, line, am, L))
         aw = at_write.get(str(L["game_id"]))
+        if not (aw and aw[0] is not None and aw[1] is not None):
+            ov = overrides.get(str(L["game_id"])) or {}
+            if ov.get("tuesday_market") is not None and ov.get("tuesday_spread") is not None:
+                aw = (ov["tuesday_market"], ov["tuesday_spread"])
         if aw and aw[0] is not None and aw[1] is not None:
             line_w, my_w = aw
             side = _model_side(my_w, line_w)
@@ -666,6 +670,40 @@ def freeze_week_lines(week, year, overwrite=False):
         raw[gid] = existing
         written += 1
     if written or changed:
+        with open(LINE_OVERRIDES, "w") as f:
+            json.dump(raw, f, indent=2)
+    return written
+
+
+def freeze_tuesday(week, year):
+    """Freeze OUR number and the market as they stand right now (run Tuesday, right
+    after the week's ratings review is published) into data/line_overrides.json as
+    tuesday_spread / tuesday_market. Never overwrites an existing Tuesday freeze and
+    skips games already final. This is the honest early-week line: grade_week's
+    "pick" tally uses a game's READY preview line first, then this. Returns count."""
+    now = _now()
+    ratings = load_ratings()
+    hfa, default_hfa = load_hfa()
+    payload = fetch_json(SCOREBOARD.format(year=year, week=week))
+    raw = {}
+    if os.path.exists(LINE_OVERRIDES):
+        with open(LINE_OVERRIDES) as f:
+            raw = json.load(f)
+    written = 0
+    for e in payload.get("events", []):
+        gid = e.get("id")
+        existing = raw.get(gid, {})
+        if existing.get("tuesday_spread") is not None:
+            continue
+        L = _line_for_event(e, ratings, hfa, default_hfa, {}, now)
+        if not L or L["final"] or L["my_spread"] is None or L["market"] is None:
+            continue
+        existing["tuesday_spread"] = L["my_spread"]
+        existing["tuesday_market"] = round(float(L["market"]), 1)
+        existing["tuesday_at"] = now.strftime("%Y-%m-%dT%H:%MZ")
+        raw[gid] = existing
+        written += 1
+    if written:
         with open(LINE_OVERRIDES, "w") as f:
             json.dump(raw, f, indent=2)
     return written
