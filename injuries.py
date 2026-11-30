@@ -150,10 +150,23 @@ def analyze_team(abbr, players, ourlads):
     for lst in slots.values():
         lst.sort(key=lambda p: p["order"])
 
+    try:
+        import injury_feed as _feed
+        _didx = _feed.depth_index(ourlads)
+    except Exception:  # noqa: BLE001
+        _feed, _didx = None, {}
+
     def role_of(p):
         """STARTER / EFFECTIVE / BACKUP / SHELVED for an injured player."""
         dcp, order = p.get("dcp"), p.get("order")
         if not dcp or order is None:
+            # Sleeper has no depth order for any OL and some defenders: fall back to
+            # the Ourlads starting chart instead of dropping the player.
+            od = _feed.depth_lookup(_didx, p.get("name")) if _feed else None
+            if od:
+                p["order"] = od[1]
+                p["dcp"] = p.get("dcp") or od[0]
+                return "STARTER" if od[1] == 1 else "BACKUP"
             return "SHELVED"  # IR usually drops depth order — role can't be read
         group = slots.get(dcp, [])
         s = _slots(dcp)
