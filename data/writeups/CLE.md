@@ -1,3 +1,11 @@
+## Week 13: vs Cincinnati (pre-game)
+
+**Deshaun Watson is out** with a knee injury, so **Shedeur Sanders** makes his second start of the season. Cleveland lost 13–16 to Las Vegas in Week 12 despite out-gaining the Raiders by 102 yards, with Watson throwing for 270.
+
+**What changed:**
+- **QB Deshaun Watson −1.5 → Shedeur Sanders −2.2 (−0.7).** Watson returns at −1.5 when he's back.
+- **Offense and defense held.** **New total −1.7 → −2.4.**
+
 ## Week 11: bye
 
 Cleveland had a bye. No new injuries changed the rating.
@@ -180,7 +188,7 @@ Cleveland grades poorly, and it is almost entirely the quarterback. The defense 
 
 ## Quarterback
 
-Deshaun Watson (−1.5) is the starter. He threw for 312 yards in the Week 10 win over Houston. Shedeur Sanders only started Week 9 because Watson was in concussion protocol, and he's back at QB2 (−2.2).
+Shedeur Sanders (−2.2) starts in Week 13 with Deshaun Watson (−1.5) out with a knee injury. Sanders had a promising first start in Week 9 at New Orleans (297 yards, 2 TD, 0 INT). Watson goes back to QB1 at −1.5 when he's cleared.
 
 ## Quarterback: through Week 1 2026 (historical)
 
