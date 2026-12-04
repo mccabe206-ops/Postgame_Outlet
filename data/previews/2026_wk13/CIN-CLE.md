@@ -27,28 +27,32 @@ away_injury_layer: 0.37
 home_injury_layer: 0.17
 ---
 ## Why the number
-<!-- DRAFT: replace with the real write-up, then set status: ready -->
-Our number is **CIN -6** against a market of **CIN -6.5**. CLE rates -2.57 and CIN +4.83, a 7.4-point gap to CIN, plus 1.5 for home field. At QB it's Shedeur Sanders (-2.2) vs Joe Burrow (+5), 7.2 to CIN.
+Our number is **CIN −6**, and the market is at **CIN −7** (Polymarket's coin-flip line is −7.5). Cincinnati rates **+5.2** and Cleveland **−2.4**: Joe Burrow (+5.0) against Shedeur Sanders (−2.2) is a 7.2-point swing at quarterback, the biggest QB gap on the board. Minus 1.5 for home field gives CIN −6.1.
+
+The matchup is Cincinnati's passing game against everything else. The Bengals are #2 in EPA per dropback and #1 in PFF passing grade, and they convert 50% of third downs (#2). But they can't run: #24 in yards per carry, and 34.7% rush success over the last five games. Cleveland's defense is the one good unit on the Browns, with PFF's #3 coverage grade and the #6 sack rate.
+
+The weather points the same way. Sustained 20 mph wind, gusts to 35, and a 97% chance of steady rain all hurt the deep passing that makes Cincinnati elite, and the Bengals don't have a run game to fall back on. That's the main reason we're a point under the market, and why the total is the more interesting bet.
 
 ## Assumptions
-- Priced OUT: CIN 1st string RG Dalton Risner (Knee, Knee; Out; Did Not Participate). In the number: 0.1. If he plays: CIN -6. (OL 0.1; Out: plays 0% (n=4358, 2021+))
-- Priced OUT: CIN 1st string NB Jalen Davis (Hamstring; Doubtful; Full Participation). In the number: 0.1. If he plays: CIN -6. (CB 0.1; Doubtful: plays 1% (n=591, 2021+))
-- Priced at 55% to miss: CIN 1st string RWR Tee Higgins (Hamstring; Questionable; Did Not Participate). 0.17 of his 0.3 is in our number. If he sits: CIN -6. If he plays: CIN -6. (WR1 0.3; Questionable + DNP: WRs play 52% (n=172), hamstring 28% (n=74); blended 45% (2021+))
-- Priced at 10% to miss: CIN 1st string NT Dexter Lawrence (Did Not Participate). 0.01 of his 0.1 is in our number. If he sits: CIN -6. If he plays: CIN -6. (DT 0.1; no status + DNP + DL: plays 90% (n=469, 2021+))
-- CHECK: CIN 1st string QB Joe Burrow (ankle) is Questionable on Sleeper and we haven't made a call yet.
-- Priced at 27% to miss: CLE 1st string RG Austin Barber (Knee; Questionable; Limited Participation). 0.03 of his 0.1 is in our number. If he sits: CIN -6. If he plays: CIN -6. (OL 0.1; Questionable + Limited + OL + knee: plays 73% (n=153, 2021+))
-- Priced at 48% to miss: CLE 1st string LWR Denzel Boston (Quadricep; Questionable; Did Not Participate). 0.14 of his 0.3 is in our number. If he sits: CIN -6. If he plays: CIN -6. (WR1 0.3; Questionable + DNP + WR: plays 52% (n=172, 2021+))
-- Long-term absences already in the ratings: CIN 1st string LB Oren Burks (groin), IR.
+- Priced PLAYING: CIN 1st string QB Joe Burrow (ankle; Questionable, full practice). If he sits, CIN QB goes to Joe Flacco (−2.0), −7.0, and our line flips to about CLE −1.
+- Priced PLAYING: CIN 1st string WR Tee Higgins (hamstring; Questionable, limited). If he sits, about CIN Off −0.3, and our line moves to CIN −5.5.
+- Watch: CIN 1st string DT Jonathan Allen did not practice (no injury status yet). If he sits, about CIN Def −0.1.
+- Already in the ratings: CLE 1st string QB Deshaun Watson (knee, ACL; now on IR). Shedeur Sanders (−2.2) starts.
+- Priced PLAYING: CLE 1st string WR Denzel Boston (quad; did not practice), C Elgton Jenkins (knee), TE Harold Fannin Jr. (concussion), RG Austin Barber (knee) and DT Mason Graham (shoulder), all Questionable. Boston is the one most likely to sit, about CLE Off −0.1. If three or more of them sit, CLE Off −0.3, and our line moves to CIN −6.5.
 
 ## Situational
-- Divisional game.
+- **Weather: the story of the game.** National Weather Service: 61°, 97% chance of rain, sustained 20 mph SE wind, gusts to 35. AccuWeather: "periods of rain, some heavy," windy in the afternoon. Fantasy4Casts flagged the Midwest storm getting worse for Sunday.
+- **Rest: even.** Both teams played Week 12 on Sunday.
+- **Look-ahead: CIN.** Kansas City comes to Cincinnati next week. Worth watching, but not enough to price.
+- Divisional game. Cincinnati's offense against a defense that has seen it before.
 
 ## Psychological
-- Look-ahead watch: CIN faces KC next, after this game against a lower-rated CLE.
+- Cleveland is starting its backup-turned-starter for the rest of the season after Watson's ACL. Sanders played well in his first start (297 yards, 2 TD, 0 INT at New Orleans).
+- Cincinnati is 8-3 and chasing the division; Cleveland is 6-5 and needs this one.
 
 ## Trends & systems
-- **Home underdogs of 3 to 6.5**: CLE as a home dog (dog ATS). 2021+: 130-152-10 (46.1%) · 2010-19: 218-221-18 (49.7%) · pre-2010: 234-255-19 (47.9%)
-- **Divisional home underdogs of 3 to 6.5**: CLE (dog ATS). 2021+: 51-47-2 (52%) · 2010-19: 79-87-7 (47.6%) · pre-2010: 106-117-10 (47.5%)
-- **Divisional games with totals 41-44**: the Under. 2021+: 77-82 (48.4%) · 2010-19: 167-142-6 (54%) · pre-2010: 138-141-12 (49.5%)
+- **Outdoor games with 15+ mph wind and favorites of 5.5 to 9.5** (favorite ATS): 2021+: 17-11 (60.7%) · 2010-19: 32-23 (56.1%) · pre-2010: 45-61 (41.7%). Recent history doesn't say wind helps the dog.
+- **Outdoor, 15+ mph wind, totals of 40 to 45** (Under): 2021+: 22-20, 2.4 points under on average · 2010-19: 61-55 · pre-2010: 68-42. A lean, not a strong edge.
+- **Divisional home dogs of 3 to 6.5** (CLE ATS): 2021+: 51-47-2 (52%). No signal.
 
 ## Updates
