@@ -1,0 +1,161 @@
+<title>__TITLE__</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a sports-desk matchup sheet
+   IDEA the broadcast "tale of the tape": every unit matchup as a tug of war between the two teams
+   PICTURE full-width tug-of-war chart, each row pulled toward the team with the edge, in that team's colour
+   COLOUR white ground, near-black ink, the two team colours as working colours, green marks our edge
+   TYPE Barlow Condensed for titles and big figures + Inter for text
+   LAYOUT laptop: title left, line box right, chart full width, then lineups | weather + market; phone stacks in that order */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1114);--ink:light-dark(#14161a,#eceef1);--mute:light-dark(#5d6470,#9aa1ab);--rule:light-dark(#e3e6ea,#2a2e35);--panel:light-dark(#f6f7f9,#171a1f);--good:light-dark(#0a8a4a,#38c47c);--bad:light-dark(#c62828,#ff6b6b);--warn:light-dark(#b26a00,#f0a73a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.big{font-family:"Barlow Condensed",Inter,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:26px;margin-bottom:10px}
+.sub{color:var(--mute);margin-top:6px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:18px}
+.line{display:grid;grid-template-columns:repeat(3,auto);gap:4px 26px;text-align:right}
+.line .k{font-size:13px;color:var(--mute)}
+.line .big{font-size:clamp(28px,4vw,40px);white-space:nowrap}
+.edge{color:var(--good)}
+.tape{margin-top:22px}
+.tape h3{font:600 15px Inter,sans-serif;margin:18px 0 6px;display:flex;justify-content:space-between;gap:8px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 150px minmax(0,1fr) 52px;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--rule)}
+.row .r{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.row .r.l{text-align:right}
+.row .lab{text-align:center;font-size:13px;color:var(--mute);line-height:1.2}
+.half{height:14px;position:relative}
+.half.left .bar{position:absolute;right:0;top:0;bottom:0;border-radius:3px 0 0 3px}
+.half.right .bar{position:absolute;left:0;top:0;bottom:0;border-radius:0 3px 3px 0}
+.legend{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:16px}
+.lu{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lu h4{margin:0 0 6px;font:600 14px Inter,sans-serif}
+.p{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:6px;font-size:14px;padding:3px 0;border-bottom:1px solid var(--rule)}
+.p .pos{color:var(--mute);font-size:13px}
+.chip{font-size:12px;padding:1px 7px;border-radius:10px;white-space:nowrap;font-weight:600}
+.chip.out{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--bad)}
+.chip.q{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.wx .big{font-size:40px}
+.flag{display:inline-block;margin:6px 6px 0 0;font-size:13px;font-weight:600;color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule)}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.md p{margin:0 0 10px;max-width:72ch}.md ul{margin:0 0 10px;padding-left:20px;max-width:80ch}.md li{margin-bottom:5px}
+.mdgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.note{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.top,.cols,.mdgrid,.lu{grid-template-columns:minmax(0,1fr)}.line{text-align:left}.row{grid-template-columns:38px minmax(0,1fr) 92px minmax(0,1fr) 38px}.row .lab{font-size:12px}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div><h1 id="title"></h1><div class="sub" id="meta"></div></div>
+    <div class="line" id="line"></div>
+  </div>
+  <div class="tape" id="tape"></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap cols">
+  <div class="panel"><h2>Starting lineups</h2><div class="lu" id="lineups"></div><div class="note" id="lunote"></div></div>
+  <div style="display:grid;gap:20px;align-content:start">
+    <div class="panel wx" id="weather"></div>
+    <div class="panel"><h2>Polymarket</h2><div class="scroll"><table id="market"></table></div><div class="note" id="mnote"></div></div>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>Last five games, with opponent context</h2>
+  <div class="mdgrid" id="last5"></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <div class="mdgrid md" id="md"></div>
+</div></div>
+
+<script id="d" type="application/json">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('d').textContent);
+const A=D.away,H=D.home,C=D.colors,g=D.game;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtLine=v=>{if(v==null)return'—';if(v===0)return'PK';return v<0?`${H} ${v}`:`${A} -${v}`;};
+const ko=new Date(g.kickoff.replace('Z',':00Z'));
+document.getElementById('title').textContent=`${D.ratings[A].team} at ${D.ratings[H].team}`;
+document.getElementById('meta').textContent=`Week ${D.week} · ${ko.toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}${D.weather?' · '+D.weather.stadium:''}`;
+const edge=g.edge==null?null:g.edge;
+const ourSide=g.my_spread==null?'':(g.my_spread<0?H:A);
+document.getElementById('line').innerHTML=`
+  <div class="k">Our line</div><div class="k">Market</div><div class="k">Gap</div>
+  <div class="big">${esc(fmtLine(g.my_spread))}</div><div class="big">${esc(g.market_details||'—')}</div>
+  <div class="big edge">${edge==null?'—':Math.abs(edge).toFixed(1)}</div>
+  <div class="k" style="grid-column:1/-1">Ratings: ${esc(A)} ${D.ratings[A].total>0?'+':''}${D.ratings[A].total} (QB ${esc(D.ratings[A].qb)} ${D.ratings[A].qb_v}) · ${esc(H)} ${D.ratings[H].total>0?'+':''}${D.ratings[H].total} (QB ${esc(D.ratings[H].qb)} ${D.ratings[H].qb_v})</div>`;
+
+/* tug of war: offense rank vs opposing defense rank (1 = best of 32) */
+function rows(o,d){
+  const fo=D.form[o],fd=D.form[d],po=D.pff[o],pd=D.pff[d];
+  const r=[
+    ['EPA per play',fo.off_rank.epa,fd.def_rank.epa],
+    ['Success rate',fo.off_rank.success,fd.def_rank.success],
+    ['Passing EPA',fo.off_rank.pass_epa,fd.def_rank.pass_epa],
+    ['Rushing EPA',fo.off_rank.rush_epa,fd.def_rank.rush_epa],
+    ['Third downs',fo.off_rank.third_conv,fd.def_rank.third_conv],
+    ['Sacks (allowed / made)',fo.off_rank.sack_rate,fd.def_rank.sack_rate]];
+  if(po&&pd){r.push(['PFF pass block vs pass rush',po.pblk.rank,pd.prsh.rank],['PFF run block vs run D',po.rblk.rank,pd.rdef.rank],['PFF passing vs coverage',po.pass.rank,pd.cov.rank]);}
+  return r;
+}
+function rowHtml([lab,ro,rd],left,right,offLeft){
+  /* lower rank is better; positive = left team's edge */
+  const lr=offLeft?ro:rd, rr=offLeft?rd:ro;
+  const diff=(rr??16)-(lr??16), w=Math.min(100,Math.abs(diff)/31*100);
+  const L=diff>0?`<div class="bar" style="width:${w}%;background:${C[left]}"></div>`:'';
+  const R=diff<0?`<div class="bar" style="width:${w}%;background:${C[right]}"></div>`:'';
+  return `<div class="row"><div class="r l">#${lr??'–'}</div><div class="half left">${L}</div><div class="lab">${esc(lab)}</div><div class="half right">${R}</div><div class="r">#${rr??'–'}</div></div>`;
+}
+const st=[['Special teams EPA',D.form[A].st_rank,D.form[H].st_rank]].concat(D.pff[A]&&D.pff[H]?[['PFF special teams',D.pff[A].spec.rank,D.pff[H].spec.rank]]:[]);
+document.getElementById('tape').innerHTML=
+  `<h2>Where the game is won</h2><div class="note">Season ranks out of 32 (1 = best). Each bar pulls toward the team with the edge; longer bar, bigger gap. Play-by-play through Week ${D.form[A].through_week}${D.pff[A]?'; PFF grades as of '+esc(D.pff[A].pulled_at):''}.</div>`+
+  `<h3><span>${esc(A)} offense</span><span>${esc(H)} defense</span></h3>`+rows(A,H).map(r=>rowHtml(r,A,H,true)).join('')+
+  `<h3><span>${esc(A)} defense</span><span>${esc(H)} offense</span></h3>`+rows(H,A).map(r=>rowHtml(r,A,H,false)).join('')+
+  `<h3><span>${esc(A)} special teams</span><span>${esc(H)} special teams</span></h3>`+st.map(([l,a,h])=>rowHtml([l,a,h],A,H,true)).join('')+
+  (()=>{const t=[A,H].map(t=>{const d=D.form[t].defense;return d&&d.third10_att?`${t} defense: opponents ${d.third10_conv}-for-${d.third10_att} on 3rd & 10+`:''}).filter(Boolean);return t.length?`<div class="legend"><span>${esc(t[0]||'')}</span><span>${esc(t[1]||'')}</span></div>`:''})();
+
+/* lineups */
+const chip=p=>{const s=(p.status||'').toLowerCase();if(!s)return p.practice&&/did not/i.test(p.practice)?'<span class="chip q">DNP</span>':'';const cls=/out|ir|reserve|doubtful|pup/.test(s)?'out':'q';const pr=/limited/i.test(p.practice)?' · Ltd':/full/i.test(p.practice)?' · Full':/did not/i.test(p.practice)?' · DNP':'';return `<span class="chip ${cls}">${esc(p.status)}${pr}</span>`;};
+const plist=arr=>arr.map(p=>`<div class="p"><span class="pos">${esc(p.pos)}</span><span>${esc(p.name)}${p.body?` <span class="note">(${esc(p.body)})</span>`:''}</span>${chip(p)}</div>`).join('');
+document.getElementById('lineups').innerHTML=[A,H].map(t=>{const L=D.lineup[t];return `<div><h4 style="color:${C[t]}">${esc(t)} offense</h4>${plist(L.off)}<h4 style="margin-top:14px;color:${C[t]}">${esc(t)} defense</h4>${plist(L.defense.flat())}</div>`}).join('');
+document.getElementById('lunote').textContent=`Starters from the Ourlads depth chart; injury status and practice from the latest injury feed (${D.lineup[A].feed||'none'}). Ltd = limited practice, DNP = did not practice.`;
+
+/* weather */
+const W=D.weather,wx=document.getElementById('weather');
+if(!W){wx.innerHTML='<h2>Weather</h2><div class="note">No forecast pulled yet.</div>';}
+else if(W.status!=='forecast'){wx.innerHTML=`<h2>Weather</h2><div>${esc(W.note)}</div>`;}
+else{const w=W.weather;wx.innerHTML=`<h2>Weather at kickoff</h2><div style="display:flex;gap:22px;flex-wrap:wrap;align-items:baseline"><div class="big">${w.temp_f}°</div><div><b>${w.precip_pct}%</b> rain/snow<br><b>${w.wind_mph} mph</b> ${esc(w.wind_dir||'')}${w.gust_mph?`, gusts <b>${w.gust_mph}</b>`:''}</div></div><div>${esc(w.sky)}</div>${(W.flags||[]).map(f=>`<span class="flag">⚠ ${esc(f)}</span>`).join('')}<div class="note" style="margin-top:8px">National Weather Service, kickoff to +3h (pulled ${esc(W.pulled_at)} UTC). ${esc(W.note||'')}</div>`;}
+
+/* market */
+const am=p=>p>=.5?Math.round(-100*p/(1-p)):'+'+Math.round(100*(1-p)/p);
+const M=D.market,mt=document.getElementById('market');
+if(!M||!M.rows.length){mt.innerHTML='<tr><td class="note">No liquid Polymarket lines found.</td></tr>';}
+else{mt.innerHTML='<tr><th>Market</th><th>Side</th><th>Buy</th><th>Side</th><th>Buy</th></tr>'+M.rows.map(r=>`<tr><td>${esc(r.q.replace(/^.*?: /,''))}</td><td>${esc(r.a)}</td><td class="n">${r.a_buy.toFixed(2)} (${am(r.a_buy)})</td><td>${esc(r.b)}</td><td class="n">${r.b_buy.toFixed(2)} (${am(r.b_buy)})</td></tr>`).join('');
+document.getElementById('mnote').textContent='Buy price before the ~2¢ taker fee. A −110 book is 0.524 all-in.';}
+
+/* last five */
+document.getElementById('last5').innerHTML=[A,H].map(t=>{const f=D.form[t],o=f.off_last||{},d=f.def_last||{};
+ const pct=x=>x==null?'—':(100*x).toFixed(0)+'%';
+ return `<div><h4 style="margin:0 0 6px;color:${C[t]}">${esc(t)}: last 5 offense ${o.epa!=null?(o.epa>0?'+':'')+o.epa.toFixed(3):'—'} EPA/play, ${o.ypc!=null?o.ypc.toFixed(1):'—'} yds/carry · defense ${d.epa!=null?(d.epa>0?'+':'')+d.epa.toFixed(3):'—'} EPA/play allowed, ${d.ypc!=null?d.ypc.toFixed(1):'—'} yds/carry allowed</h4>
+ <div class="scroll"><table><tr><th>Wk</th><th>Opponent</th><th>Result</th><th>Opp D</th><th>Opp run D</th><th>Opp O</th></tr>${f.games.map(x=>`<tr><td class="n">${x.week}</td><td>${esc(x.site+' '+x.opp)}</td><td class="n">${esc(x.score)}</td><td class="n">#${x.opp_def_rank??'–'}</td><td class="n">#${x.opp_run_def_rank??'–'}</td><td class="n">#${x.opp_off_rank??'–'}</td></tr>`).join('')}</table></div></div>`}).join('');
+
+/* written preview */
+const md=s=>{const lines=s.split('\n');let out='',inList=false;for(const ln of lines){const t=esc(ln).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');if(/^\s*- /.test(ln)){if(!inList){out+='<ul>';inList=true;}out+='<li>'+t.replace(/^\s*- /,'')+'</li>';}else{if(inList){out+='</ul>';inList=false;}if(t.trim())out+='<p>'+t+'</p>';}}return out+(inList?'</ul>':'');};
+const order=['Why the number','Assumptions','Situational','Psychological','Trends & systems','Updates'];
+document.getElementById('md').innerHTML=order.filter(k=>D.md[k]).map(k=>`<section><h2>${esc(k)}</h2>${md(D.md[k])}</section>`).join('')||'<div class="note">No written preview yet for this game.</div>';
+}
+</script>
