@@ -53,15 +53,23 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .md p{margin:0 0 10px;max-width:72ch}.md ul{margin:0 0 10px;padding-left:20px;max-width:80ch}.md li{margin-bottom:5px}
 .mdgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 .note{font-size:13px;color:var(--mute)}
+td.good{color:light-dark(#0a7a3a,#5fd38d);font-weight:600}td.bad{color:light-dark(#b3261e,#ff8a80);font-weight:600}
 @media(max-width:760px){.top,.cols,.mdgrid,.lu{grid-template-columns:minmax(0,1fr)}.line{text-align:left}.row{grid-template-columns:38px minmax(0,1fr) 92px minmax(0,1fr) 38px}.row .lab{font-size:12px}}
 </style>
 
 <div class="band"><div class="wrap">
+  __BACK__
   <div class="top">
     <div><h1 id="title"></h1><div class="sub" id="meta"></div></div>
     <div class="line" id="line"></div>
   </div>
   <div class="tape" id="tape"></div>
+</div></div>
+
+<div class="band" style="padding-top:0" id="trenchband"><div class="wrap">
+  <h2>In the trenches</h2>
+  <div class="note" id="trnote"></div>
+  <div class="mdgrid" id="trench"></div>
 </div></div>
 
 <div class="band" style="padding-top:0"><div class="wrap cols">
@@ -128,6 +136,24 @@ document.getElementById('tape').innerHTML=
   `<h3><span>${esc(A)} special teams</span><span>${esc(H)} special teams</span></h3>`+st.map(([l,a,h])=>rowHtml([l,a,h],A,H,true)).join('')+
   (()=>{const t=[A,H].map(t=>{const d=D.form[t].defense;return d&&d.third10_att?`${t} defense: opponents ${d.third10_conv}-for-${d.third10_att} on 3rd & 10+`:''}).filter(Boolean);return t.length?`<div class="legend"><span>${esc(t[0]||'')}</span><span>${esc(t[1]||'')}</span></div>`:''})();
 
+/* trenches: OL pass blocking vs the opposing pass rush, and the QB under pressure */
+const T=D.trench;
+if(!T){document.getElementById('trenchband').style.display='none';}
+else{
+ const g1=x=>x==null?'—':x.toFixed(1);
+ const gcls=x=>x==null?'':x>=80?'good':x<60?'bad':'';
+ document.getElementById('trnote').textContent=`PFF grades (0–100; 80+ is very good, under 60 is a liability), season to date, pulled ${T.source.replace('_wk',' week ')}. Pressure % = pressures allowed per pass-block snap.`;
+ document.getElementById('trench').innerHTML=[A,H].map(t=>{const s=T.sides[t],q=s.qb,k=s.key_matchup;
+  const qbh=q.missing?`<p><b>${esc(q.name)}</b>: not enough pressured dropbacks yet for a split.</p>`:
+   `<p><b>${esc(q.name)}</b> is pressured on <b>${q.press_pct}%</b> of dropbacks. PFF passing grade <b>${g1(q.clean_grade)}</b> when clean, <b>${g1(q.press_grade)}</b> under pressure (#${q.press_rank} of ${T.qb_pool}). ${q.p2s}% of pressures become sacks.</p>`;
+  const ol=s.ol.map(r=>`<tr><td>${esc(r.pos)}</td><td>${esc(r.name)}</td><td class="n ${gcls(r.pblk)}">${g1(r.pblk)}</td><td class="n ${gcls(r.rblk)}">${g1(r.rblk)}</td><td class="n">${r.pressures} (${r.press_rate??'—'}%)</td></tr>`).join('');
+  const ru=s.rush.map(r=>`<tr><td>${esc(r.pos)}</td><td>${esc(r.name)}</td><td class="n ${gcls(r.grade)}">${g1(r.grade)}</td><td class="n">${r.pressures}</td><td class="n">${r.win_rate}%</td><td class="n">${r.sacks}</td></tr>`).join('');
+  const key=k?`<div class="flag" style="margin:6px 0 10px">Matchup to watch: ${esc(s.vs)} ${esc(k.rusher.pos==='ED'?'edge':'interior')} ${esc(k.rusher.name)} (${g1(k.rusher.grade)}) against ${esc(t)}'s weakest pass blocker, ${esc(k.ol.pos)} ${esc(k.ol.name)} (${g1(k.ol.pblk)})</div>`:'';
+  return `<div><h4 style="margin:0 0 6px;color:${C[t]}">${esc(t)} pass protection vs ${esc(s.vs)} pass rush</h4>${qbh}${key}
+   <div class="scroll"><table><tr><th></th><th>${esc(t)} line</th><th>Pass block</th><th>Run block</th><th>Pressures</th></tr>${ol}</table></div>
+   <div class="scroll" style="margin-top:10px"><table><tr><th></th><th>${esc(s.vs)} rushers</th><th>Grade</th><th>Pressures</th><th>Win rate</th><th>Sacks</th></tr>${ru}</table></div></div>`;}).join('');
+}
+
 /* lineups */
 const chip=p=>{const s=(p.status||'').toLowerCase();if(!s)return p.practice&&/did not/i.test(p.practice)?'<span class="chip q">DNP</span>':'';const cls=/out|ir|reserve|doubtful|pup/.test(s)?'out':'q';const pr=/limited/i.test(p.practice)?' · Ltd':/full/i.test(p.practice)?' · Full':/did not/i.test(p.practice)?' · DNP':'';return `<span class="chip ${cls}">${esc(p.status)}${pr}</span>`;};
 const plist=arr=>arr.map(p=>`<div class="p"><span class="pos">${esc(p.pos)}</span><span>${esc(p.name)}${p.body?` <span class="note">(${esc(p.body)})</span>`:''}</span>${chip(p)}</div>`).join('');
@@ -155,7 +181,7 @@ document.getElementById('last5').innerHTML=[A,H].map(t=>{const f=D.form[t],o=f.o
 
 /* written preview */
 const md=s=>{const lines=s.split('\n');let out='',inList=false;for(const ln of lines){const t=esc(ln).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');if(/^\s*- /.test(ln)){if(!inList){out+='<ul>';inList=true;}out+='<li>'+t.replace(/^\s*- /,'')+'</li>';}else{if(inList){out+='</ul>';inList=false;}if(t.trim())out+='<p>'+t+'</p>';}}return out+(inList?'</ul>':'');};
-const order=['Why the number','Assumptions','Situational','Psychological','Trends & systems','Updates'];
+const order=['The quick read','Why the number','Assumptions','Situational','Psychological','Trends & systems','Updates'];
 document.getElementById('md').innerHTML=order.filter(k=>D.md[k]).map(k=>`<section><h2>${esc(k)}</h2>${md(D.md[k])}</section>`).join('')||'<div class="note">No written preview yet for this game.</div>';
 }
 </script>

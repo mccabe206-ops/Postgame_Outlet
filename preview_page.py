@@ -10,6 +10,7 @@ Writes a self-contained HTML page: output/previews/<yr>_wk<W>/<AWAY>-<HOME>.html
 Contains PFF subscriber data: keep it private (local file or a private artifact).
 
 CLI:  python3 preview_page.py CIN CLE [--week 13] [--season 2026]
+      python3 preview_page.py --all [--week 13]   # every unplayed game + an index page -> output/previews/<yr>_wk<W>/site/
 """
 
 import csv
@@ -21,6 +22,7 @@ import re
 import sys
 import urllib.request
 
+import pff_players
 import picks
 import team_form
 
@@ -154,27 +156,149 @@ def polymarket(away, home, kickoff_utc):
     return dict(slug=slug, rows=pick)
 
 
+_EDGE = {}
+
+
+def verdict(away, home, week, season):
+    import edge_check
+    key = (week, season)
+    if key not in _EDGE:
+        try:
+            _EDGE[key] = {r["game"]: r for r in edge_check.run(week, season)["games"]}
+        except Exception as e:  # noqa: BLE001 — page still builds without it
+            print("edge_check failed:", e, file=sys.stderr)
+            _EDGE[key] = {}
+    return _EDGE[key].get(f"{away}@{home}")
+
+
+UNIT_LABEL = {"epa": "overall EPA", "pass_epa": "passing", "rush_epa": "rushing", "third_conv": "third downs",
+              "sack_rate": "sacks"}
+
+
+def _cap(s):
+    return s[:1].upper() + s[1:]
+
+
+def out_names(week, season):
+    """{abbr: set(normalized names)} of players Out/Doubtful/IR on the latest injury feed."""
+    feeds = sorted(glob.glob(os.path.join(DATA, "injury_feed", f"{season}_wk{week}", "*.json")))
+    res = {}
+    for r in (json.load(open(feeds[-1]))["records"] if feeds else []):
+        if re.search(r"out|doubt|reserve|^ir$|pup", (r.get("status") or "").lower()):
+            res.setdefault(r["team"], set()).add(_norm(r["name"]))
+    return res
+
+
+def quick_read(d):
+    """Auto-written bullets so every page has a read, even before a hand-written preview."""
+    A, H, out = d["away"], d["home"], []
+    v = d.get("verdict")
+    if v:
+        mk = v.get("market_details") or ""
+        pe = v["pff_edge"]
+        pff_word = "n/a" if pe is None else "agrees" if pe >= 1 else "is neutral" if pe >= 0 else "disagrees"
+        pff_num = "" if pe is None else f", {pe:+.1f}"
+        out.append(f"**{v['verdict']}: {v['bet']}** ({v['edge']:.1f} pts of value vs the market {mk}; "
+                   f"PFF-based line {pff_word}{pff_num}). {_cap(v['why'].split(' | ')[0])}.")
+        if " | " in v["why"]:
+            out.append("QB pricing: " + v["why"].split(" | ", 1)[1] + ".")
+    gaps = []
+    for off, dfn in ((A, H), (H, A)):
+        fo, fd = d["form"][off], d["form"][dfn]
+        for k, lab in UNIT_LABEL.items():
+            ro, rd = fo["off_rank"].get(k), fd["def_rank"].get(k)
+            if ro and rd and abs(ro - rd) >= 12:
+                better = f"{off} offense (#{ro})" if ro < rd else f"{dfn} defense (#{rd})"
+                worse = f"{dfn} defense (#{rd})" if ro < rd else f"{off} offense (#{ro})"
+                gaps.append((abs(ro - rd), f"{_cap(lab)}: {better} has the edge over {worse}"))
+    for _, s in sorted(gaps, reverse=True)[:3]:
+        out.append(s + ".")
+    w = d.get("weather")
+    if w and w.get("flags"):
+        ww = w["weather"]
+        out.append(f"Weather: {ww['wind_mph']} mph wind, gusts {ww.get('gust_mph')}, {ww['precip_pct']}% precipitation, "
+                   f"{ww['temp_f']}°. Flags: {', '.join(w['flags'])}.")
+    tr = d.get("trench")
+    if tr:
+        for off, s in tr["sides"].items():
+            k = s.get("key_matchup")
+            if k and (k["rusher"]["grade"] or 0) >= 75 and (k["ol"]["pblk"] or 99) <= 65:
+                out.append(f"Trench mismatch: {s['vs']} {k['rusher']['name']} (PFF {k['rusher']['grade']}) vs "
+                           f"{off} {k['ol']['pos']} {k['ol']['name']} (pass block {k['ol']['pblk']}).")
+    for t in (A, H):
+        L = d["lineup"][t]
+        hurt = [p for p in L["off"] + sum(L["defense"], []) if re.search(r"out|doubt|reserve|ir\b", (p.get("status") or "").lower())]
+        if hurt:
+            out.append(f"{t} starters out or doubtful: " + ", ".join(f"{p['pos']} {p['name']}" for p in hurt) + ".")
+    return "\n".join("- " + s for s in out)
+
+
 def build(away, home, week, season):
     sheet = picks.build_sheet(week, season)
     g = next(x for x in sheet["games"] if _abbr(x["home"]) == home and _abbr(x["away"]) == away)
     through = week - 1
     form = {t: team_form.team_report(KB_ALIAS.get(t, t), season, through, 5) for t in (away, home)}
-    return dict(
+    d = dict(
         away=away, home=home, week=week, season=season, game=g,
         ratings={t: ratings_row(t) for t in (away, home)},
         form=form, pff={t: pff(t, season) for t in (away, home)},
         lineup={t: lineup(t, week, season) for t in (away, home)},
         weather=weather(away, home, week, season), md=preview_md(away, home, week, season),
         market=polymarket(away, home, g["kickoff"]),
+        trench=pff_players.matchup(away, home, {t: ratings_row(t)["qb"] for t in (away, home)}, season, week,
+                                   out=out_names(week, season), norm=_norm),
         colors={t: COLORS.get(t, "#333") for t in (away, home)},
+        verdict=verdict(away, home, week, season),
     )
+    d["md"] = {"The quick read": quick_read(d), **d["md"]}
+    return d
 
 
-def render(d):
+SKELETON = '<!doctype html>\n<html lang="en"><meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+
+
+def render(d, standalone=False):
     tpl = open(os.path.join(HERE, "templates", "preview_page.html"), encoding="utf-8").read()
     payload = json.dumps(d, default=str).replace("</", "<\\/")
     title = f"{d['away']} at {d['home']}, Week {d['week']}"
-    return tpl.replace("__TITLE__", html.escape(title)).replace("__DATA__", payload)
+    back = (f'<a href="index.html" style="font-size:14px;color:var(--mute)">← All Week {d["week"]} games</a>'
+            if standalone else "")
+    page = tpl.replace("__TITLE__", html.escape(title)).replace("__DATA__", payload).replace("__BACK__", back)
+    return SKELETON + page if standalone else page
+
+
+def render_index(week, season, games):
+    """Week board: every game's verdict, linking to its page. games = list of (away, home, build dict)."""
+    tpl = open(os.path.join(HERE, "templates", "preview_index.html"), encoding="utf-8").read()
+    rows = []
+    for a, h, d in games:
+        v, w = d.get("verdict") or {}, (d.get("weather") or {})
+        ww = w.get("weather") or {}
+        rows.append(dict(away=a, home=h, file=f"{a}-{h}.html", kickoff=d["game"]["kickoff"],
+                         ours=v.get("ours", d["game"]["my_spread"]), pff=v.get("pff"), market=d["game"].get("market_details"),
+                         verdict=v.get("verdict"), bet=v.get("bet"), edge=v.get("edge"), pff_edge=v.get("pff_edge"),
+                         why=v.get("why"), wx=(f"{ww.get('wind_mph')} mph, {ww.get('precip_pct')}% precip"
+                                               if w.get("flags") else ""),
+                         colors=d["colors"]))
+    payload = json.dumps(dict(week=week, season=season, games=rows), default=str).replace("</", "<\\/")
+    return tpl.replace("__TITLE__", f"Week {week} board").replace("__DATA__", payload)
+
+
+def build_week(week, season):
+    """Every not-yet-played game: standalone pages + index.html, in output/previews/<yr>_wk<W>/site/."""
+    out_dir = os.path.join(HERE, "output", "previews", f"{season}_wk{week}", "site")
+    os.makedirs(out_dir, exist_ok=True)
+    games = []
+    for g in picks.build_sheet(week, season)["games"]:
+        if g.get("final") or g.get("locked"):
+            continue
+        a, h = _abbr(g["away"]), _abbr(g["home"])
+        d = build(a, h, week, season)
+        open(os.path.join(out_dir, f"{a}-{h}.html"), "w", encoding="utf-8").write(render(d, standalone=True))
+        games.append((a, h, d))
+        print("built", a, h, file=sys.stderr)
+    open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8").write(render_index(week, season, games))
+    return out_dir
 
 
 def main(argv):
@@ -182,6 +306,9 @@ def main(argv):
     opt = lambda k, dft: int(argv[argv.index(k) + 1]) if k in argv else dft  # noqa: E731
     season = opt("--season", 2026)
     week = opt("--week", picks.current_week_year()[0])
+    if "--all" in argv:
+        print(build_week(week, season))
+        return
     away, home = teams
     d = build(away, home, week, season)
     out_dir = os.path.join(HERE, "output", "previews", f"{season}_wk{week}")

@@ -1,0 +1,65 @@
+<title>__TITLE__</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: the weekly betting board, same desk as the game pages
+   IDEA one row per game, the verdict is the first thing you read, tap through to the full matchup sheet
+   COLOUR white ground, near-black ink, green = play, amber = lean, grey = pass; team colours on the matchup chip
+   TYPE Barlow Condensed headings + Inter text
+   LAYOUT laptop: plays first as cards, then the full table; phone: cards stack, table scrolls */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1114);--ink:light-dark(#14161a,#eceef1);--mute:light-dark(#5d6470,#9aa1ab);--rule:light-dark(#e3e6ea,#2a2e35);--panel:light-dark(#f6f7f9,#171a1f);--good:light-dark(#0a7a3a,#38c47c);--warn:light-dark(#9a5b00,#f0a73a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Barlow Condensed",Inter,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:26px;margin:28px 0 10px}
+.sub{color:var(--mute);margin-top:6px;max-width:72ch}
+.top{border-bottom:2px solid var(--ink);padding-bottom:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;border-top:4px solid var(--c)}
+.card .bet{font:700 30px "Barlow Condensed",Inter,sans-serif;margin:2px 0}
+.card .meta{font-size:13px;color:var(--mute)}
+.v{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:1px 7px;border-radius:4px;border:1px solid currentColor}
+.v.PLAY{color:var(--good)}.v.LEAN{color:var(--warn)}.v.PASS{color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-weight:600;font-size:12px;color:var(--mute);text-align:left;padding:6px 8px;border-bottom:1px solid var(--ink);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+th.n{text-align:right}
+a.g{color:inherit;font-weight:600;white-space:nowrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:3px}
+.note{font-size:13px;color:var(--mute)}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <h1 id="title"></h1>
+    <div class="sub">Every bet runs through the same filter. <b>Play</b> means our line beats the market by 2.5+ points, a PFF-based line agrees by 1+, and there's no open QB question. <b>Lean</b> means a smaller edge, or a QB call still pending. Tap any game for the full matchup sheet.</div>
+  </div>
+  <h2>Plays and leans</h2>
+  <div class="cards" id="cards"></div>
+  <h2>Every game</h2>
+  <div class="scroll"><table id="all"></table></div>
+  <p class="note">Lines are home-relative in the table: negative = home favored. "Ours" includes any QB swap from the latest injury report. PFF = the same formula using PFF's grade of each roster around our QB. Edge = points of value on the listed bet side. Contains PFF subscriber data; keep private.</p>
+</div></div>
+
+<script id="d" type="application/json">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('d').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ko=s=>new Date(s.replace('Z',':00Z')).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'});
+const line=(v,a,h)=>v==null?'—':v===0?'PK':v>0?`${a} -${v}`:`${h} ${v}`;
+document.getElementById('title').textContent=`Week ${D.week} board`;
+const G=D.games.slice().sort((x,y)=>({PLAY:0,LEAN:1,PASS:2}[x.verdict]??3)-({PLAY:0,LEAN:1,PASS:2}[y.verdict]??3)||(y.edge||0)-(x.edge||0));
+const top=G.filter(g=>g.verdict==='PLAY'||g.verdict==='LEAN');
+document.getElementById('cards').innerHTML=top.map(g=>{const side=g.bet.split(' ')[0];return `<a class="card" href="${esc(g.file)}" style="--c:${esc(g.colors[side]||'#888')}"><span class="v ${esc(g.verdict)}">${esc(g.verdict)}</span> <span class="meta">${esc(g.away)} at ${esc(g.home)} · ${esc(ko(g.kickoff))}</span><div class="bet">${esc(g.bet)}</div><div class="meta">${g.edge.toFixed(1)} pts of value · PFF ${g.pff_edge==null?'n/a':(g.pff_edge>0?'+':'')+g.pff_edge.toFixed(1)}${g.wx?' · ⚠ '+esc(g.wx):''}</div><div class="meta" style="margin-top:6px">${esc((g.why||'').split(' | ').slice(1).join('; ')||(g.why||''))}</div></a>`}).join('')||'<div class="note">No plays this week.</div>';
+document.getElementById('all').innerHTML='<tr><th>Kickoff</th><th>Game</th><th class="n">Ours</th><th class="n">PFF</th><th>Market</th><th>Call</th><th>Bet side</th><th class="n">Edge</th><th>Notes</th></tr>'+
+ D.games.map(g=>`<tr><td class="n" style="text-align:left">${esc(ko(g.kickoff))}</td><td><a class="g" href="${esc(g.file)}"><span class="dot" style="background:${esc(g.colors[g.away])}"></span>${esc(g.away)} at <span class="dot" style="background:${esc(g.colors[g.home])}"></span>${esc(g.home)}</a></td><td class="n">${esc(line(g.ours,g.away,g.home))}</td><td class="n">${esc(line(g.pff,g.away,g.home))}</td><td>${esc(g.market||'—')}</td><td><span class="v ${esc(g.verdict||'PASS')}">${esc(g.verdict||'—')}</span></td><td>${esc(g.bet||'')}</td><td class="n">${g.edge==null?'—':g.edge.toFixed(1)}</td><td class="note">${esc(g.why||'')}${g.wx?' · ⚠ '+esc(g.wx):''}</td></tr>`).join('');
+}
+</script>

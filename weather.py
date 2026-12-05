@@ -140,8 +140,15 @@ def run(week, year, include_played=False):
                 g.setdefault("note", "outside NWS forecast window (about 7 days)")
                 g["status"] = "unavailable"
             else:
-                g.update(status="forecast", weather=w, flags=flags(w),
-                         note="retractable roof; team decides" if s["roof_type"] == "retractable" else "")
+                fl = flags(w)
+                if s["roof_type"] == "retractable":
+                    # teams close the roof for bad weather, so outside conditions don't reach the field
+                    note = ("retractable roof, expected closed for this weather (" + ", ".join(fl) + " outside)"
+                            if fl else "retractable roof; team decides, conditions mild either way")
+                    fl = []
+                else:
+                    note = ""
+                g.update(status="forecast", weather=w, flags=fl, note=note)
         results.append(g)
     snap_dir = os.path.join(DATA, "weather", f"{year}_wk{week}")
     os.makedirs(snap_dir, exist_ok=True)
