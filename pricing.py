@@ -19,6 +19,7 @@ CLI:
 import argparse
 import csv
 import os
+import re
 import sqlite3
 import sys
 from collections import defaultdict
@@ -132,6 +133,37 @@ def p_out_of(rec, model):
     return 1.0 - p, why
 
 
+_BAKED_RE = re.compile(r"\bin [A-Z]{2,3} (Off|Def)\b")
+
+
+def with_carried(priced, year, week):
+    """This week's calls plus earlier-week calls that are still baked into the ratings.
+
+    A hand call like "in JAX Off (-0.5)" from Week 12 stays in the rating until Sean restores it,
+    so Week 13 must treat that player as already OUT (no second charge if he's still out, value
+    handed back if he's now likely to play). Only the latest HAND call per player counts (auto
+    injury-layer rows, the ones with p_out, never bake anything into ratings)."""
+    import previews
+    latest = {}
+    if os.path.exists(previews.PRICED_CSV):
+        with open(previews.PRICED_CSV, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if str(r.get("season")) != str(year) or not str(r.get("week", "")).isdigit():
+                    continue
+                if int(r["week"]) >= int(week) or (r.get("p_out") or "").strip():
+                    continue
+                for n in r["player"].split(" + "):
+                    k = (r["team"], F.norm(n))
+                    if k not in latest or int(r["week"]) >= int(latest[k]["week"]):
+                        latest[k] = r
+    out = {t: list(rs) for t, rs in priced.items()}
+    for (team, _), r in latest.items():
+        if r["priced"].upper() == "OUT" and _BAKED_RE.search(r.get("impact") or "") \
+                and not r["impact"].lower().startswith("not yet") and r not in out.get(team, []):
+            out.setdefault(team, []).append(dict(r, carried=r["week"]))
+    return out
+
+
 def baked_fraction(priced_rows, rec):
     """1.0 if our existing call already has this player OUT in the ratings, else 0."""
     for r in priced_rows:
@@ -190,7 +222,7 @@ def price_week(year, week, snap_feed=None, include_final=False):
     model = availability.Model()
     values = load_values()
     use = usage(year)
-    priced = previews.load_priced(year, week)
+    priced = with_carried(previews.load_priced(year, week), year, week)
     by_team = defaultdict(list)
     for r in snap_feed["records"]:
         by_team[r["team"]].append(r)
@@ -255,7 +287,7 @@ def write_rows(games, year, week, path=None):
     players are skipped (their call stands). Returns rows written."""
     import previews
     path = path or previews.PRICED_CSV
-    priced = previews.load_priced(year, week)
+    priced = previews.load_priced(year, week)          # this week's calls only (carried ones are in games)
     with open(path, newline="", encoding="utf-8") as f:
         header = next(csv.reader(f))
     new = []
@@ -265,8 +297,8 @@ def write_rows(games, year, week, path=None):
             have = {F.norm(n) for r in priced.get(ab, []) for n in r["player"].split(" + ")}
             for it in g["teams"][side]["items"]:
                 r = it["rec"]
-                if it["baked"] or F.norm(r["name"]) in have:
-                    continue
+                if F.norm(r["name"]) in have or (it["baked"] and it["p_out"] >= 0.95):
+                    continue    # our call stands (or he's still out and already in the rating)
                 d = r.get("depth") or {}
                 string = ORD.get(d.get("string"), str(d.get("string") or "?"))
                 if r["role"] == "EFFECTIVE":
@@ -278,6 +310,11 @@ def write_rows(games, year, week, path=None):
                        "impact": f'{it["role_key"]} {it["value"]:g}; {it["why"]}',
                        "swing_if_wrong": "", "note": "; ".join(x for x in (r.get("body_part"), r.get("status"), prac) if x),
                        "sleeper_ack": "Y", "p_out": f'{it["p_out"]:.2f}', "value": f'{it["value"]:g}'}
+                if it["baked"]:
+                    # already OUT in the rating, now likely to play: hand back the share he'll play
+                    row.update(priced="UNCERTAIN", p_out=f'{it["p_out"] - 1:.2f}',
+                               impact=f'already OUT in {ab} rating (earlier call); now {100 * it["p_out"]:.0f}% to miss '
+                                      f'-> hands back {(1 - it["p_out"]) * it["value"]:.2f}. {it["role_key"]} {it["value"]:g}; {it["why"]}')
                 new.append([row.get(h, "") for h in header])
     with open(path, "a", newline="", encoding="utf-8") as f:
         csv.writer(f, lineterminator="\n").writerows(new)
