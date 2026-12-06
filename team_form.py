@@ -45,7 +45,8 @@ def _unit_rows(con, season, through, side, games_filter=""):
         SUM(CASE WHEN down=3 AND (yards_gained>=ydstogo OR touchdown=1) AND COALESCE(interception,0)=0 AND COALESCE(fumble_lost,0)=0 THEN 1 ELSE 0 END),
         SUM(CASE WHEN down=3 AND ydstogo>=10 THEN 1 ELSE 0 END),
         SUM(CASE WHEN down=3 AND ydstogo>=10 AND (yards_gained>=ydstogo OR touchdown=1) AND COALESCE(interception,0)=0 AND COALESCE(fumble_lost,0)=0 THEN 1 ELSE 0 END),
-        AVG(CASE WHEN qb_dropback=1 THEN COALESCE(sack,0) END)
+        AVG(CASE WHEN qb_dropback=1 THEN COALESCE(sack,0) END),
+        AVG(CASE WHEN qb_dropback=1 THEN success END)
       FROM pbp WHERE season=? AND week<=? AND {PLAY} {games_filter} GROUP BY {side}"""
     out = {}
     for r in con.execute(q, (season, through)):
@@ -55,7 +56,7 @@ def _unit_rows(con, season, through, side, games_filter=""):
         out[t] = dict(plays=r[1], epa=r[2], success=r[3], pass_epa=r[4], dropbacks=r[5],
                       rush_epa=r[6], ypc=r[7], rush_success=r[8], rushes=r[9],
                       third_att=r[10], third_conv=(r[11] / r[10]) if r[10] else None,
-                      third10_att=r[12], third10_conv=r[13], sack_rate=r[14])
+                      third10_att=r[12], third10_conv=r[13], sack_rate=r[14], pass_success=r[15])
     return out
 
 
@@ -81,9 +82,9 @@ def _rank(values, higher_is_better=True):
     return {t: i + 1 for i, (t, _) in enumerate(items)}
 
 
-OFF_KEYS = [("epa", True), ("success", True), ("pass_epa", True), ("rush_epa", True),
+OFF_KEYS = [("epa", True), ("success", True), ("pass_success", True), ("pass_epa", True), ("rush_epa", True),
             ("ypc", True), ("rush_success", True), ("third_conv", True), ("sack_rate", False)]
-DEF_KEYS = [("epa", False), ("success", False), ("pass_epa", False), ("rush_epa", False),
+DEF_KEYS = [("epa", False), ("success", False), ("pass_success", False), ("pass_epa", False), ("rush_epa", False),
             ("ypc", False), ("rush_success", False), ("third_conv", False), ("sack_rate", True)]
 
 
@@ -149,7 +150,8 @@ def fmt(r):
     o, d, orank, drank = r["off"] or {}, r["defense"] or {}, r["off_rank"], r["def_rank"]
     ol, dl = r["off_last"] or {}, r["def_last"] or {}
     L = [f"{r['team']}  ({r['season']} through Week {r['through_week']}; rank 1 = best of 32)"]
-    rows = [("EPA/play", "epa", _f), ("Success rate", "success", _pct), ("Pass EPA/dropback", "pass_epa", _f),
+    rows = [("EPA/play", "epa", _f), ("Success rate", "success", _pct), ("Pass success", "pass_success", _pct),
+            ("Pass EPA/dropback", "pass_epa", _f),
             ("Rush EPA/carry", "rush_epa", _f), ("Yards/carry", "ypc", lambda x: _f(x, 1)),
             ("Rush success", "rush_success", _pct), ("3rd-down conv", "third_conv", _pct),
             ("Sack rate", "sack_rate", _pct)]

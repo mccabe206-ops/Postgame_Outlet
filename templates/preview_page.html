@@ -26,9 +26,14 @@ h2{font-size:26px;margin-bottom:10px}
 .edge{color:var(--good)}
 .tape{margin-top:22px}
 .tape h3{font:600 15px Inter,sans-serif;margin:18px 0 6px;display:flex;justify-content:space-between;gap:8px}
-.row{display:grid;grid-template-columns:52px minmax(0,1fr) 150px minmax(0,1fr) 52px;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr) 150px minmax(0,1fr) 104px;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--rule)}
 .row .r{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
 .row .r.l{text-align:right}
+.row .val{font-family:"Barlow Condensed",Inter,sans-serif;font-size:20px;font-weight:700}
+.row .rk{font-size:12px;color:var(--mute);margin-left:5px;font-weight:500}
+.row .r.l .rk{margin-left:0;margin-right:5px}
+.row .r.l{display:flex;flex-direction:row-reverse;justify-content:flex-start;align-items:baseline}
+.row .r:not(.l){display:flex;align-items:baseline}
 .row .lab{text-align:center;font-size:13px;color:var(--mute);line-height:1.2}
 .half{height:14px;position:relative}
 .half.left .bar{position:absolute;right:0;top:0;bottom:0;border-radius:3px 0 0 3px}
@@ -54,7 +59,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .mdgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 .note{font-size:13px;color:var(--mute)}
 td.good{color:light-dark(#0a7a3a,#5fd38d);font-weight:600}td.bad{color:light-dark(#b3261e,#ff8a80);font-weight:600}
-@media(max-width:760px){.top,.cols,.mdgrid,.lu{grid-template-columns:minmax(0,1fr)}.line{text-align:left}.row{grid-template-columns:38px minmax(0,1fr) 92px minmax(0,1fr) 38px}.row .lab{font-size:12px}}
+@media(max-width:760px){.top,.cols,.mdgrid,.lu{grid-template-columns:minmax(0,1fr)}.line{text-align:left}.row{grid-template-columns:62px minmax(0,1fr) 84px minmax(0,1fr) 62px}.row .lab{font-size:12px}.row .val{font-size:16px}.row .r{flex-direction:column!important;align-items:flex-end!important}.row .r:not(.l){align-items:flex-start!important}.row .rk{margin:0!important}}
 </style>
 
 <div class="band"><div class="wrap">
@@ -107,33 +112,39 @@ document.getElementById('line').innerHTML=`
   <div class="big edge">${edge==null?'—':Math.abs(edge).toFixed(1)}</div>
   <div class="k" style="grid-column:1/-1">Ratings: ${esc(A)} ${D.ratings[A].total>0?'+':''}${D.ratings[A].total} (QB ${esc(D.ratings[A].qb)} ${D.ratings[A].qb_v}) · ${esc(H)} ${D.ratings[H].total>0?'+':''}${D.ratings[H].total} (QB ${esc(D.ratings[H].qb)} ${D.ratings[H].qb_v})</div>`;
 
-/* tug of war: offense rank vs opposing defense rank (1 = best of 32) */
+/* tug of war: offense vs opposing defense. Bars use ranks (1 = best of 32); each side shows its actual number + rank */
+const F={epa:x=>(x>0?'+':'')+x.toFixed(2),pct:x=>(100*x).toFixed(1)+'%',ypc:x=>x.toFixed(1),pff:x=>x.toFixed(1)};
 function rows(o,d){
   const fo=D.form[o],fd=D.form[d],po=D.pff[o],pd=D.pff[d];
+  const pbp=(lab,k,f)=>[lab,fo.off_rank[k],fd.def_rank[k],fo.off&&fo.off[k],fd.defense&&fd.defense[k],f];
   const r=[
-    ['EPA per play',fo.off_rank.epa,fd.def_rank.epa],
-    ['Success rate',fo.off_rank.success,fd.def_rank.success],
-    ['Passing EPA',fo.off_rank.pass_epa,fd.def_rank.pass_epa],
-    ['Rushing EPA',fo.off_rank.rush_epa,fd.def_rank.rush_epa],
-    ['Third downs',fo.off_rank.third_conv,fd.def_rank.third_conv],
-    ['Sacks (allowed / made)',fo.off_rank.sack_rate,fd.def_rank.sack_rate]];
-  if(po&&pd){r.push(['PFF pass block vs pass rush',po.pblk.rank,pd.prsh.rank],['PFF run block vs run D',po.rblk.rank,pd.rdef.rank],['PFF passing vs coverage',po.pass.rank,pd.cov.rank]);}
+    pbp('EPA per play','epa',F.epa),
+    pbp('Success rate','success',F.pct),
+    pbp('Pass success rate','pass_success',F.pct),
+    pbp('Run success rate','rush_success',F.pct),
+    pbp('EPA per dropback','pass_epa',F.epa),
+    pbp('EPA per carry','rush_epa',F.epa),
+    pbp('Yards per carry','ypc',F.ypc),
+    pbp('Third-down rate','third_conv',F.pct),
+    pbp('Sack rate (allowed / made)','sack_rate',F.pct)];
+  if(po&&pd){r.push(['PFF pass block vs pass rush',po.pblk.rank,pd.prsh.rank,po.pblk.v,pd.prsh.v,F.pff],['PFF run block vs run D',po.rblk.rank,pd.rdef.rank,po.rblk.v,pd.rdef.v,F.pff],['PFF passing vs coverage',po.pass.rank,pd.cov.rank,po.pass.v,pd.cov.v,F.pff]);}
   return r;
 }
-function rowHtml([lab,ro,rd],left,right,offLeft){
+const cell=(v,rk,f)=>`<span class="val">${v==null?'—':esc(f(v))}</span><span class="rk">#${rk??'–'}</span>`;
+function rowHtml([lab,ro,rd,vo,vd,f],left,right,offLeft){
   /* lower rank is better; positive = left team's edge */
-  const lr=offLeft?ro:rd, rr=offLeft?rd:ro;
+  const lr=offLeft?ro:rd, rr=offLeft?rd:ro, lv=offLeft?vo:vd, rv=offLeft?vd:vo;
   const diff=(rr??16)-(lr??16), w=Math.min(100,Math.abs(diff)/31*100);
   const L=diff>0?`<div class="bar" style="width:${w}%;background:${C[left]}"></div>`:'';
   const R=diff<0?`<div class="bar" style="width:${w}%;background:${C[right]}"></div>`:'';
-  return `<div class="row"><div class="r l">#${lr??'–'}</div><div class="half left">${L}</div><div class="lab">${esc(lab)}</div><div class="half right">${R}</div><div class="r">#${rr??'–'}</div></div>`;
+  return `<div class="row"><div class="r l">${cell(lv,lr,f)}</div><div class="half left">${L}</div><div class="lab">${esc(lab)}</div><div class="half right">${R}</div><div class="r">${cell(rv,rr,f)}</div></div>`;
 }
-const st=[['Special teams EPA',D.form[A].st_rank,D.form[H].st_rank]].concat(D.pff[A]&&D.pff[H]?[['PFF special teams',D.pff[A].spec.rank,D.pff[H].spec.rank]]:[]);
+const st=[['Special teams EPA per play',D.form[A].st_rank,D.form[H].st_rank,D.form[A].st_epa,D.form[H].st_epa,x=>(x>0?'+':'')+x.toFixed(3)]].concat(D.pff[A]&&D.pff[H]?[['PFF special teams',D.pff[A].spec.rank,D.pff[H].spec.rank,D.pff[A].spec.v,D.pff[H].spec.v,F.pff]]:[]);
 document.getElementById('tape').innerHTML=
-  `<h2>Where the game is won</h2><div class="note">Season ranks out of 32 (1 = best). Each bar pulls toward the team with the edge; longer bar, bigger gap. Play-by-play through Week ${D.form[A].through_week}${D.pff[A]?'; PFF grades as of '+esc(D.pff[A].pulled_at):''}.</div>`+
+  `<h2>Where the game is won</h2><div class="note">Season numbers with the league rank beside them (#1 = best of 32; for a defense, best = stingiest). Each bar pulls toward the team with the edge in rank; longer bar, bigger gap. Success = a play that gains 40% of needed yards on 1st down, 60% on 2nd, all of it on 3rd/4th. Play-by-play through Week ${D.form[A].through_week}${D.pff[A]?'; PFF grades as of '+esc(D.pff[A].pulled_at):''}.</div>`+
   `<h3><span>${esc(A)} offense</span><span>${esc(H)} defense</span></h3>`+rows(A,H).map(r=>rowHtml(r,A,H,true)).join('')+
   `<h3><span>${esc(A)} defense</span><span>${esc(H)} offense</span></h3>`+rows(H,A).map(r=>rowHtml(r,A,H,false)).join('')+
-  `<h3><span>${esc(A)} special teams</span><span>${esc(H)} special teams</span></h3>`+st.map(([l,a,h])=>rowHtml([l,a,h],A,H,true)).join('')+
+  `<h3><span>${esc(A)} special teams</span><span>${esc(H)} special teams</span></h3>`+st.map(r=>rowHtml(r,A,H,true)).join('')+
   (()=>{const t=[A,H].map(t=>{const d=D.form[t].defense;return d&&d.third10_att?`${t} defense: opponents ${d.third10_conv}-for-${d.third10_att} on 3rd & 10+`:''}).filter(Boolean);return t.length?`<div class="legend"><span>${esc(t[0]||'')}</span><span>${esc(t[1]||'')}</span></div>`:''})();
 
 /* trenches: OL pass blocking vs the opposing pass rush, and the QB under pressure */
