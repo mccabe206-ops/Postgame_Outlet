@@ -202,7 +202,7 @@ are better than a bottom-of-the-league read, even with a stopgap quarterback.
 
 ## Quarterback
 
-Josh Johnson (−5.0) starts again in Week 12 while Carson Beck (−3.5) is out with back spasms. Coach Mike LaFleur says Beck could return in Week 13. Johnson is a 40-year-old journeyman signed Nov. 20. He went 18/31 for 155 yards and a TD in a 7–34 loss at Kansas City, so he's priced in the 3rd-string band. Gardner Minshew (torn UCL) is out for the season.
+Kedon Slovis (−5.5) makes his first NFL start in Week 13 against Philadelphia. Coach Mike LaFleur named him the starter on Friday, with Carson Beck (−3.5) out again with a back injury; Beck is expected back after the Week 14 bye. Slovis has thrown 13 passes since entering the league in 2024, so he sits a half point below Josh Johnson (−5.0), who started the last two games. Gardner Minshew (torn UCL) is out for the season.
 
 ## What moved the number
 
