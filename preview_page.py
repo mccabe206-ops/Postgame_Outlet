@@ -71,7 +71,11 @@ def pff(abbr, season):
     return {k: dict(v=float(me[k]), rank=ranks[k][me["team"]]) for k in keys} | {"pulled_at": me["pulled_at"], "record": me["record"]}
 
 
+OUT_RE = re.compile(r"out|doubt|reserve|^ir$|pup|suspend", re.I)
+
+
 def lineup(abbr, week, season):
+    import player_context as pc
     dc = os.path.join(DATA, "depthcharts", f"{abbr}.json")
     depth = json.load(open(dc))["depth"] if os.path.exists(dc) else {}
     feeds = sorted(glob.glob(os.path.join(DATA, "injury_feed", f"{season}_wk{week}", "*.json")))
@@ -81,21 +85,43 @@ def lineup(abbr, week, season):
             if r.get("team") == abbr:
                 inj[_norm(r["name"])] = dict(status=r.get("status") or "", practice=r.get("practice") or "",
                                              body=r.get("body_part") or "")
+    snaps = pc.Season(abbr, season, week - 1)
+    tx = pc.transactions(season)
 
-    def slot(pos):
+    def nm_of(e):
+        return e["name"].title() if e["name"].isupper() else e["name"]
+
+    def context(name, unit, tag=""):
+        role, share = snaps.week1(name, unit)
+        c = dict(wk1=role, wk1_share=share, tag=tag)
+        return c
+
+    def slot(pos, unit):
         names = depth.get(pos) or []
         if not names:
             return None
-        nm = names[0]["name"].title() if names[0]["name"].isupper() else names[0]["name"]
+        nm = nm_of(names[0])
         i = inj.get(_norm(nm), {})
-        return dict(pos=pos, name=nm, **i)
-    off = [s for s in (slot(p) for p in OFF_SLOTS) if s]
+        s = dict(pos=pos, name=nm, **i, **context(nm, unit, names[0].get("status") or ""))
+        if OUT_RE.search(i.get("status") or ""):
+            missed, last = snaps.missed(nm)
+            s.update(missed=missed, last_played=last, ir_date=pc.ir_date(nm, abbr, season, tx),
+                     last_share=snaps.last_game_share(nm) if last == (snaps.weeks or [None])[-1] else None)
+            for e in names[1:]:   # next healthy player at the slot plays
+                bn = nm_of(e)
+                if not OUT_RE.search(inj.get(_norm(bn), {}).get("status") or ""):
+                    s["backup"] = dict(name=bn, last_share=snaps.last_game_share(bn),
+                                       **inj.get(_norm(bn), {}), **context(bn, unit, e.get("status") or ""))
+                    break
+        return s
+    off = [s for s in (slot(p, "off") for p in OFF_SLOTS) if s]
     rr = ratings_row(abbr)  # our QB1 beats a stale Ourlads QB slot
     if rr and off and off[0]["pos"] == "QB" and _norm(off[0]["name"]) != _norm(rr["qb"]):
-        off[0] = dict(pos="QB", name=rr["qb"], **inj.get(_norm(rr["qb"]), {}))
-    dfn = [[s for s in (slot(p) for p in g) if s] for g in DEF_GROUPS]
+        off[0] = dict(pos="QB", name=rr["qb"], **inj.get(_norm(rr["qb"]), {}), **context(rr["qb"], "off"))
+    dfn = [[s for s in (slot(p, "def") for p in g) if s] for g in DEF_GROUPS]
     return dict(off=off, defense=dfn, feed=os.path.basename(feeds[-1]) if feeds else None,
-                depth_at=json.load(open(dc)).get("fetched_at") if os.path.exists(dc) else None)
+                depth_at=json.load(open(dc)).get("fetched_at") if os.path.exists(dc) else None,
+                week1=snaps.weeks[0] if snaps.weeks else None, last_week=snaps.weeks[-1] if snaps.weeks else None)
 
 
 def _norm(n):

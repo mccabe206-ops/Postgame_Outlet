@@ -10,6 +10,7 @@ PY=/usr/bin/python3
 echo "=== $(date -u +%Y-%m-%dT%H:%MZ) weekly Tuesday refresh ==="
 $PY weekly_refresh.py
 $PY kb_build.py --seasons 1999-2026 --sources games,pbp
+$PY kb_build.py --seasons 2013-2026 --sources snap_counts   # snap data starts 2013; REPLACES the table, keep the full range
 set -- $($PY -c "import picks; w,y=picks.current_week_year(); print(w, y)")
 WK=$1; YR=$2; LAST=$((WK - 1))
 $PY suggestions.py grade 2>&1 | tail -2
