@@ -191,7 +191,7 @@ but Week 1 pulled the offense back to the pack.
 
 ## Quarterback
 
-DJ Uiagalelei (−4.0) makes his first career start against New England. Justin Herbert (−2.5) is out with a concussion. Uiagalelei went undrafted in 2025, and his only action this season was mop-up duty against Houston (2/7, 24 yards, a TD). We rate him among the league's weakest backups. Veteran Jake Browning was promoted to back him up.
+Justin Herbert (−2.5) cleared the concussion protocol and starts at Tampa Bay. He missed Week 12, when DJ Uiagalelei (−4.0) started a 35–10 loss to New England. Herbert's grade stays low: he's been one of the league's worst passers under pressure this season, behind a line that allowed six sacks in his last start.
 
 ## Quarterback: through Week 1 2026 (historical)
 
