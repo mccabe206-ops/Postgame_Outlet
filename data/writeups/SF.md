@@ -229,7 +229,7 @@ confidence.
 
 ## Quarterback
 
-Mac Jones (−2.0) makes his first start of the season against Seattle. Brock Purdy (5.0) sprained his left ankle in the win over Minnesota and was ruled out after missing every practice. Kyle Shanahan says it isn't a high-ankle sprain, and he's optimistic about Week 13. Jones is one of the league's better backups, so the drop from Purdy is 7 points instead of something worse, but it's still the biggest QB swing on the Week 12 board.
+Brock Purdy (5.0) returns from his left ankle sprain to start against the Giants. He was a full participant Friday, and Kyle Shanahan cleared him. He didn't travel with the team because his second child was being born, so he's flying in separately; Mac Jones (−2.0) starts if Purdy doesn't make it.
 
 ## Quarterback: through Week 1 2026 (historical)
 
