@@ -62,6 +62,11 @@ def ir_date(name, team, season, tx=None):
     return None
 
 
+def _loose(n):
+    parts = re.sub(r"\b(jr|sr|ii|iii|iv)\b\.?", "", (n or "").lower()).split()
+    return (re.sub(r"[^a-z]", "", parts[-1]) + "_" + parts[0][:1]) if parts else ""
+
+
 def _con():
     return sqlite3.connect(f"file:{KB}?mode=ro", uri=True)
 
@@ -75,22 +80,34 @@ class Season:
         self.rows = con.execute(
             "SELECT week, player, position, offense_pct, defense_pct, st_pct FROM snap_counts "
             "WHERE season=? AND team=? AND week<=? AND game_type='REG'", (season, self.team, through)).fetchall()
-        kb_team = {"LAR": "LA"}.get(team, SNAP_ALIAS.get(team, team))
+        kb_team = SNAP_ALIAS.get(team, team)   # games table uses LAR; only pbp uses LA
         self.weeks = [w for (w,) in con.execute(
             "SELECT week FROM games WHERE season=? AND game_type='REG' AND result IS NOT NULL AND week<=? "
             "AND (home_team=? OR away_team=?) ORDER BY week", (season, through, kb_team, kb_team))]
-        self.roster1 = {}
+        self.roster1, self.roster1_loose = {}, {}
         if self.weeks:
             for name, st in con.execute("SELECT full_name, status FROM rosters WHERE season=? AND week=? AND team=?",
                                         (season, self.weeks[0], self.team)):
                 self.roster1[_norm(name)] = st
+                self.roster1_loose[_loose(name)] = st
         con.close()
         self.by = {}
         for w, p, pos, o, d, s in self.rows:
             self.by.setdefault(_norm(p), {})[w] = (pos, o or 0, d or 0, s or 0)
+        # loose index for "Pat"/"Patrick", "Cam"/"Cameron": last name + first initial, used only when unique
+        self.loose = {}
+        for w, p, *_ in self.rows:
+            self.loose.setdefault(_loose(p), set()).add(_norm(p))
+
+    def key(self, name):
+        k = _norm(name)
+        if k in self.by:
+            return k
+        c = self.loose.get(_loose(name), set())
+        return next(iter(c)) if len(c) == 1 else k
 
     def last_played(self, name):
-        wk = [w for w, (_, o, d, s) in self.by.get(_norm(name), {}).items() if o + d + s > 0]
+        wk = [w for w, (_, o, d, s) in self.by.get(self.key(name), {}).items() if o + d + s > 0]
         return max(wk) if wk else None
 
     def missed(self, name):
@@ -101,7 +118,7 @@ class Season:
     def last_game_share(self, name):
         if not self.weeks:
             return None
-        r = self.by.get(_norm(name), {}).get(self.weeks[-1])
+        r = self.by.get(self.key(name), {}).get(self.weeks[-1])
         return None if not r else max(r[1], r[2])
 
     def week1(self, name, unit):
@@ -109,8 +126,8 @@ class Season:
         if not self.weeks:
             return None, None
         w1 = self.weeks[0]
-        r = self.by.get(_norm(name), {}).get(w1)
-        st = self.roster1.get(_norm(name))
+        r = self.by.get(self.key(name), {}).get(w1)
+        st = self.roster1.get(_norm(name)) or self.roster1_loose.get(_loose(name))
         if r is None:
             if st is None:
                 return "not on the team", None

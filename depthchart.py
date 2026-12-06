@@ -73,6 +73,7 @@ def _clean_name(raw):
 def parse_depth(html_text):
     """Parse Ourlads HTML into {position: [ {name, note, status} in depth order ]}."""
     depth = {}
+    in_reserves = False
     # each position is a <tr> ... first <td> is the position label; then repeating
     # (jersey <td>) (player <td> with an <a class=...>Name</a>)
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html_text, re.S):
@@ -82,6 +83,8 @@ def parse_depth(html_text):
         pos = _html.unescape(re.sub(r"<[^>]+>", "", tds[0])).strip()
         if not pos or len(pos) > 6 or not re.match(r"^[A-Z/]+$", pos):
             continue  # not a position row
+        if in_reserves:
+            continue  # rows after the KR row are Ourlads' reserve / practice-squad / IR lists, not the depth chart
         players = []
         for cell in tds[1:]:
             a = re.search(r'<a[^>]*class=[\'"]([^\'"]*)[\'"][^>]*>(.*?)</a>', cell, re.S)
@@ -92,8 +95,12 @@ def parse_depth(html_text):
             status = next((v for k, v in _CLASS_MEAN.items() if k in cls), "")
             if name:
                 players.append({"name": name, "note": note, "status": status})
-        if players:
+        # first row wins: lower on the page Ourlads repeats labels (RB, WR, ...) for the
+        # reserves / practice-squad lists, which used to overwrite the real depth chart
+        if players and pos not in depth:
             depth[pos] = players
+        if pos == "KR":
+            in_reserves = True
     return depth
 
 

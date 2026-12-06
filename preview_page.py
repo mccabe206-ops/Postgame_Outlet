@@ -28,7 +28,7 @@ import team_form
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
-KB_ALIAS = {"WSH": "WAS", "LAR": "LA"}          # our/ESPN abbr -> nflverse pbp abbr
+KB_ALIAS = {"WSH": "WAS"}          # our/ESPN abbr -> nflverse abbr (2026 data uses LAR for the Rams in games + pbp)
 PFF_ALIAS = {"WAS": "WSH", "LA": "LAR"}
 PM_ALIAS = {"LAR": "la", "WSH": "was"}
 
@@ -72,6 +72,21 @@ def pff(abbr, season):
 
 
 OUT_RE = re.compile(r"out|doubt|reserve|^ir$|pup|suspend", re.I)
+# lineup slot -> PFR snap-count positions that can fill it (for the "who actually played" check)
+SLOT_GROUP = {"QB": {"QB"}, "RB": {"RB", "HB", "FB"}, "LWR": {"WR"}, "SWR": {"WR"}, "RWR": {"WR"}, "TE": {"TE"},
+              "LT": {"T", "OL"}, "RT": {"T", "OL"}, "LG": {"G", "OL"}, "RG": {"G", "OL"}, "C": {"C", "OL", "G"}}
+for _s in ("LDE", "RDE"):
+    SLOT_GROUP[_s] = {"DE", "OLB", "LB"}          # edges
+for _s in ("LDT", "RDT", "DT", "NT"):
+    SLOT_GROUP[_s] = {"DT", "NT", "DL"}           # interior
+for _s in ("WLB", "MLB", "SLB", "LILB", "RILB"):
+    SLOT_GROUP[_s] = {"LB", "ILB"}
+for _s in ("LOLB", "ROLB"):
+    SLOT_GROUP[_s] = {"LB", "OLB", "DE"}
+for _s in ("LCB", "RCB", "NB"):
+    SLOT_GROUP[_s] = {"CB", "DB"}
+for _s in ("SS", "FS"):
+    SLOT_GROUP[_s] = {"S", "DB", "SS", "FS"}
 
 
 def lineup(abbr, week, season):
@@ -119,6 +134,22 @@ def lineup(abbr, week, season):
     if rr and off and off[0]["pos"] == "QB" and _norm(off[0]["name"]) != _norm(rr["qb"]):
         off[0] = dict(pos="QB", name=rr["qb"], **inj.get(_norm(rr["qb"]), {}), **context(rr["qb"], "off"))
     dfn = [[s for s in (slot(p, "def") for p in g) if s] for g in DEF_GROUPS]
+    # snap check: last game's share for everyone; flag a healthy listed starter who barely played
+    # while someone not in this lineup took most of the snaps at that spot
+    everyone = off + sum(dfn, [])
+    shown = {snaps.key(x["name"]) for x in everyone} | {snaps.key(x["backup"]["name"]) for x in everyone if x.get("backup")}
+    lw = snaps.weeks[-1] if snaps.weeks else None
+    lastgame = [(pl, pos, max(o or 0, d or 0)) for w, pl, pos, o, d, st in snaps.rows if w == lw]
+    taken = set()
+    for x in everyone:
+        x["lg"] = snaps.last_game_share(x["name"])
+        if OUT_RE.search(x.get("status") or "") or (x["lg"] or 0) >= 0.35:
+            continue
+        cands = sorted((c for c in lastgame if c[1] in SLOT_GROUP.get(x["pos"], set()) and c[2] >= 0.6
+                        and snaps.key(c[0]) not in shown and snaps.key(c[0]) not in taken), key=lambda c: -c[2])
+        if cands:
+            taken.add(snaps.key(cands[0][0]))
+            x["flag"] = dict(name=cands[0][0], pos=cands[0][1], share=cands[0][2])
     return dict(off=off, defense=dfn, feed=os.path.basename(feeds[-1]) if feeds else None,
                 depth_at=json.load(open(dc)).get("fetched_at") if os.path.exists(dc) else None,
                 week1=snaps.weeks[0] if snaps.weeks else None, last_week=snaps.weeks[-1] if snaps.weeks else None)
