@@ -109,6 +109,7 @@ def lineup(abbr, week, season):
     def context(name, unit, tag=""):
         role, share = snaps.week1(name, unit)
         c = dict(wk1=role, wk1_share=share, tag=tag)
+        c["since"] = snaps.starter_since(name, unit)
         return c
 
     def slot(pos, unit):

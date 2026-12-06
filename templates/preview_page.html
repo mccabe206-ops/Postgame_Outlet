@@ -179,7 +179,8 @@ const chip=p=>{const s=(p.status||'').toLowerCase();if(!s)return p.practice&&/di
 const pctS=x=>x==null?'':` ${Math.round(100*x)}%`;
 const mdy=s=>s?new Date(s+'T12:00:00').toLocaleDateString([], {month:'short',day:'numeric'}):'';
 const wk1=(p,LW1)=>{if(!p.wk1)return'';const tag=p.tag==='rookie'?' · rookie':p.wk1==='not on the team'?' · joined later':'';
-  const share=p.wk1_share!=null&&p.wk1_share>0?`, ${Math.round(100*p.wk1_share)}% of snaps`:'';return `Week ${LW1??1}: ${esc(p.wk1)}${share}${tag}`;};
+  const share=p.wk1_share!=null&&p.wk1_share>0?`, ${Math.round(100*p.wk1_share)}% of snaps`:'';const s=p.since;const since=s?` · <b>starter since Week ${s.week}</b>${s.prev?(s.how==='out'?`, after ${esc(s.prev)} went out`:`, took the job from ${esc(s.prev)}`):''}`:'';
+  return `Week ${LW1??1}: ${esc(p.wk1)}${share}${tag}${since}`;};
 const outInfo=(p,L)=>{if(p.missed==null)return'';const bits=[];
   if(p.ir_date)bits.push(`On IR since ${mdy(p.ir_date)}`);else if(/reserve|^ir$/i.test(p.status||''))bits.push(p.last_played?'On IR':'On IR before Week 1');
   if(p.last_played==null)bits.push("hasn't played this season");

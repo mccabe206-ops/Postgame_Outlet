@@ -141,3 +141,42 @@ class Season:
         if share > 0:
             return "reserve", share
         return ("special teams only" if r[3] > 0 else "backup, didn't play"), share
+
+    def starter_since(self, name, unit):
+        """For a current starter (>=50% at his unit) who was NOT a Week 1 starter: the week his current run
+        began, and whose snaps he took. Games he sat out don't break the run; a game under 50% does.
+        Returns dict(week, prev, how) or None. how = 'out' (prev played 0 that week) or 'took over'."""
+        if not self.weeks or self.week1(name, unit)[0] == "starter":
+            return None
+        mine = self.by.get(self.key(name), {})
+        idx = 1 if unit == "off" else 2
+        start = None
+        for w in reversed(self.weeks):
+            r = mine.get(w)
+            if r is None or (r[1] + r[2] + r[3]) == 0:
+                continue
+            if r[idx] >= 0.5:
+                start = w
+            else:
+                break
+        if start is None:
+            return None
+        out = dict(week=start, prev=None, how="")
+        before = [w for w in self.weeks if w < start]
+        if not before:
+            return out
+        pw, pos, me = before[-1], mine[start][0], self.key(name)
+        # the displaced player: same position, a starter the week before, under 50% (or absent) once this run began
+        best = None
+        for k, wk in self.by.items():
+            r0 = wk.get(pw)
+            if k == me or not r0 or r0[0] != pos or r0[idx] < 0.5:
+                continue
+            r1 = wk.get(start)
+            now = 0 if not r1 else r1[idx]
+            if now < 0.5 and (best is None or r0[idx] > best[1]):
+                best = (k, r0[idx], now)
+        if best:
+            raw = next((p for w, p, *_ in self.rows if _norm(p) == best[0]), best[0])
+            out.update(prev=raw, how="out" if best[2] == 0 else "took over")
+        return out
