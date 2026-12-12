@@ -303,7 +303,10 @@ def unpriced_long_term(team_recs, season_rows, notes):
     long-term statuses as 'already in the ratings', which is only true if someone
     priced them: a call this season (priced_injuries) or a mention in the team's notes.
     The notes match is by last name, so a shared surname can hide a real gap."""
-    known = {F.norm(n) for r in season_rows for n in r["player"].split(" + ")}
+    # only hand calls count: an injury-LAYER row (numeric p_out) moves one week's line,
+    # never the rating, so it doesn't mean the player is out of the rating now
+    known = {F.norm(n) for r in season_rows if not stored_rows_by_player([r])
+             for n in r["player"].split(" + ")}
     low = (notes or "").lower()
     out = []
     for r in team_recs:

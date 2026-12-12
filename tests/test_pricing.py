@@ -110,7 +110,8 @@ class GapCheckTests(unittest.TestCase):
         team = [rec("Michael Penix Jr.", "QB", "Injured Reserve", position="QB"),
                 rec("Da'Shawn Hand", "LDE", "IR", position="DT"),
                 rec("Zack Baun", "LILB", "IR", position="LB")]
-        rows = [{"player": "Michael Penix Jr."}]
+        rows = [{"player": "Michael Penix Jr."},
+                {"player": "Da'Shawn Hand", "p_out": "1.00", "value": "0.1"}]   # layer row: not in the rating
         out = pricing.unpriced_long_term(team, rows, "Def -0.2: 1st string LB Zack Baun IR")
         self.assertEqual([r["name"] for r in out], ["Da'Shawn Hand"])
 
