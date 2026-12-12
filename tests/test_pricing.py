@@ -69,6 +69,64 @@ class PricingTests(unittest.TestCase):
         self.assertEqual(pricing.price_team(team, model(), self.values, {}, [])["items"], [])
 
 
+class GapCheckTests(unittest.TestCase):
+    """The things price_team can't see: healed players still out of a rating, IR
+    starters nobody priced, and the ratings' QB being on the report."""
+
+    def carried(self, player, impact="in CIN Def", week="12"):
+        return {"player": player, "priced": "OUT", "impact": impact, "week": week, "carried": week}
+
+    def test_healed_player_off_the_report_is_flagged_for_restore(self):
+        out = pricing.restore_checks([self.carried("Danielle Hunter")], [])
+        self.assertEqual([(x["player"], x["why"]) for x in out],
+                         [("Danielle Hunter", "not on this week's report (likely healthy)")])
+
+    def test_full_practice_no_designation_is_flagged(self):
+        team = [rec("Cor'Dale Flott", "RCB", "", "Full Participation in Practice", position="CB")]
+        out = pricing.restore_checks([self.carried("Cor'Dale Flott")], team)
+        self.assertIn("no game designation", out[0]["why"])
+
+    def test_still_hurt_is_left_to_price_team(self):
+        team = [rec("Hurt Guy", "RCB", "Questionable", "Limited Participation in Practice", position="CB")]
+        self.assertEqual(pricing.restore_checks([self.carried("Hurt Guy")], team), [])
+
+    def test_restore_already_recorded_is_not_flagged(self):
+        playing = [{"player": "Danielle Hunter", "priced": "PLAYING"}]
+        self.assertEqual(pricing.restore_checks([self.carried("Danielle Hunter")], [], playing), [])
+        notes = "Def held: DE Danielle Hunter (hamstring) DNP. Wk14: Def +0.3 Danielle Hunter (hamstring) restored."
+        self.assertEqual(pricing.restore_checks([self.carried("Danielle Hunter")], [], (), notes), [])
+        still_out = "Def held 0.1: 1st string DE Danielle Hunter (hamstring) DNP, -0.3 pricing stands."
+        self.assertEqual(len(pricing.restore_checks([self.carried("Danielle Hunter")], [], (), still_out)), 1)
+
+    def test_nickname_matches_but_never_guesses(self):
+        team = [rec("Julius Brents", "LCB", "", "Limited Participation in Practice", position="CB")]
+        # JuJu = Julius (same last name + initial, one candidate): he's on the report, limited -> not a restore
+        self.assertEqual(pricing.restore_checks([self.carried("JuJu Brents")], team), [])
+        self.assertEqual(pricing.baked_fraction([self.carried("JuJu Brents")], team[0]), 1.0)
+        two = team + [rec("Jalen Brents", "RCB", "", "", position="CB")]
+        self.assertIsNone(pricing._find_rec({}, two, "JuJu Brents"))
+
+    def test_unpriced_ir_starter_is_flagged_unless_a_call_or_note_covers_him(self):
+        team = [rec("Michael Penix Jr.", "QB", "Injured Reserve", position="QB"),
+                rec("Da'Shawn Hand", "LDE", "IR", position="DT"),
+                rec("Zack Baun", "LILB", "IR", position="LB")]
+        rows = [{"player": "Michael Penix Jr."}]
+        out = pricing.unpriced_long_term(team, rows, "Def -0.2: 1st string LB Zack Baun IR")
+        self.assertEqual([r["name"] for r in out], ["Da'Shawn Hand"])
+
+    def test_qb_in_ratings_on_the_report(self):
+        team = [rec("Michael Penix Jr.", "QB", "Injured Reserve", position="QB"),
+                rec("Andy Dalton", "QB", "", string=2, role="BACKUP", position="QB")]
+        self.assertEqual(pricing.qb_check(team, "Michael Penix Jr.")["name"], "Michael Penix Jr.")
+        self.assertIsNone(pricing.qb_check(team, "Andy Dalton"))
+
+    def test_stored_rows_read_back_with_hand_back_convention(self):
+        rows = [{"player": "Brock Bowers", "p_out": "-0.75", "value": "0.5"},
+                {"player": "Hand Call", "p_out": "", "value": ""}]
+        sp = pricing.stored_rows_by_player(rows)
+        self.assertEqual(list(sp), [pricing.F.norm("Brock Bowers")])
+
+
 class PreviewLayerTests(unittest.TestCase):
     L = {"home_abbr": "CIN", "away_abbr": "NO", "market": -9.5, "my_spread": -9.0}
 

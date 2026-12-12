@@ -10,7 +10,15 @@ netted out so nothing is counted twice: the adjustment is (p_out - baked) x valu
 which can hand value BACK when a priced-out player becomes likely to play.
 
 Proposes only. Never edits ratings.csv. A change that moves our line past rounding
-is listed as needing Sean's call.
+is listed as needing Sean's call. When this week's layer is already saved, the STORED
+line (what previews use, including hand-made source-sweep values) is printed beside the
+model's, and any player whose stored chance differs from the model is marked.
+
+Gap checks (things the per-player pricing cannot see):
+  - RESTORE?            an earlier call still has a player OUT of the rating, but he is
+                        off the report or has no designation + full practice
+  - UNPRICED LONG-TERM  a starter on IR/PUP that no call or team note accounts for
+  - QB ON THE REPORT    the QB the ratings use has a game status (QBs are swaps, not priced)
 
 CLI:
     python3 pricing.py week [N] [--year Y]   # proposed injury layer for every game
@@ -164,11 +172,18 @@ def with_carried(priced, year, week):
     return out
 
 
+def _same_player(a, b):
+    """Exact normalized name, or same last name + first initial ("JuJu"/"Julius" Brents)."""
+    if F.norm(a) == F.norm(b):
+        return True
+    return bool(_last_name(a)) and _last_name(a) == _last_name(b) \
+        and a.strip()[:1].lower() == b.strip()[:1].lower()
+
+
 def baked_fraction(priced_rows, rec):
     """1.0 if our existing call already has this player OUT in the ratings, else 0."""
     for r in priced_rows:
-        names = [F.norm(n) for n in r["player"].split(" + ")]
-        if F.norm(rec["name"]) in names and r["priced"].upper() == "OUT" \
+        if any(_same_player(rec["name"], n) for n in r["player"].split(" + ")) and r["priced"].upper() == "OUT" \
                 and not r["impact"].lower().startswith("not yet"):
             return 1.0
     return 0.0
@@ -212,6 +227,135 @@ def price_team(team_recs, model, values, use, priced_rows):
     return {"items": items, "clusters": clusters, "total": total}
 
 
+# ---- gap checks: things price_team cannot see ---------------------------------------
+
+def _no_designation(rec):
+    """True when the report gives no game status and no limited/DNP practice."""
+    st = (rec.get("status") or "").strip().lower()
+    prac = rec.get("practice") or ""
+    return st in ("", "none") and (not prac or prac.startswith("Full"))
+
+
+_RESTORED_RE = re.compile(r"\b(back|restor\w*|return\w*|cleared|activated|off (the )?(report|ir))\b", re.I)
+
+
+def _find_rec(by_name, recs, name):
+    """Exact normalized match, else a nickname-tolerant one: same last name and first
+    initial, and only if exactly one player on the team fits ("JuJu" = "Julius" Brents)."""
+    rec = by_name.get(F.norm(name))
+    if rec is not None:
+        return rec
+    last, first = _last_name(name), (name.strip()[:1] or "").lower()
+    hits = [r for r in recs if _last_name(r["name"]) == last and r["name"].strip()[:1].lower() == first]
+    return hits[0] if len(hits) == 1 else None
+
+
+def restored_in_notes(name, notes):
+    """True when the team's notes, at the LAST mention of this player, say he's back
+    (restores have mostly been written into ratings notes, not priced_injuries)."""
+    last = _last_name(name)
+    if not last or not notes:
+        return False
+    ms = list(re.finditer(r"\b" + re.escape(last) + r"\b", notes, re.I))
+    if not ms:
+        return False
+    m = ms[-1]
+    window = notes[max(0, m.start() - 60): m.end() + 70]
+    return bool(_RESTORED_RE.search(window))
+
+
+def restore_checks(carried_rows, team_recs, this_week_rows=(), notes=""):
+    """Earlier-week calls that still hold a player OUT of the rating while this week's
+    report says he is healthy: off the report entirely, or no designation + full practice.
+    price_team only walks players ON the report, so without this check a healed player's
+    value never comes back (HOU Danielle Hunter sat at -0.3 for two weeks this way).
+    Skipped when the restore is already recorded: a row this week that isn't OUT for him
+    (e.g. PLAYING / restored), or the team notes' last mention of him says he's back."""
+    by_name = {F.norm(r["name"]): r for r in team_recs}
+    settled = {F.norm(n) for r in this_week_rows if (r.get("priced") or "").upper() != "OUT"
+               for n in r["player"].split(" + ")}
+    out = []
+    for r in carried_rows:
+        if not r.get("carried"):
+            continue
+        for n in r["player"].split(" + "):
+            n = n.strip()
+            if F.norm(n) in settled or restored_in_notes(n, notes):
+                continue
+            rec = _find_rec(by_name, team_recs, n)
+            if rec is None:
+                why = "not on this week's report (likely healthy)"
+            elif _no_designation(rec):
+                why = "no game designation" + (", full practice" if rec.get("practice") else "")
+            else:
+                continue      # still hurt: price_team handles him (and any hand-back)
+            out.append({"player": n, "week": r["week"], "impact": r.get("impact", ""), "why": why})
+    return out
+
+
+def _last_name(name):
+    parts = [p for p in re.sub(r"\b(Jr|Sr)\.?|\b(II|III|IV)\b", "", name).split() if p]
+    return parts[-1].lower() if parts else ""
+
+
+def unpriced_long_term(team_recs, season_rows, notes):
+    """Starters on IR/PUP/NFI that no call of ours accounts for. p_out_of() skips
+    long-term statuses as 'already in the ratings', which is only true if someone
+    priced them: a call this season (priced_injuries) or a mention in the team's notes.
+    The notes match is by last name, so a shared surname can hide a real gap."""
+    known = {F.norm(n) for r in season_rows for n in r["player"].split(" + ")}
+    low = (notes or "").lower()
+    out = []
+    for r in team_recs:
+        if r["role"] not in ("STARTER", "EFFECTIVE"):
+            continue
+        if (r.get("status") or "").strip().lower() not in LONG_TERM:
+            continue
+        if F.norm(r["name"]) in known:
+            continue
+        last = _last_name(r["name"])
+        if last and re.search(r"\b" + re.escape(last) + r"\b", low):
+            continue
+        out.append(r)
+    return out
+
+
+def qb_check(team_recs, qb_name):
+    """The QB the ratings use, if this week's report lists him with any status.
+    QBs are skipped by price_team (they're priced as a starter swap), so a QB1 on IR
+    would otherwise stay in the rating unnoticed (ATL Penix, Wk14)."""
+    for r in team_recs:
+        if F.norm(r["name"]) == F.norm(qb_name or "") and (r.get("status") or "").strip().lower() not in ("", "none"):
+            return r
+    return None
+
+
+def stored_rows_by_player(rows):
+    """{norm name: row} for this week's stored injury-layer rows (numeric p_out)."""
+    out = {}
+    for r in rows:
+        try:
+            float(r.get("p_out"))
+        except (TypeError, ValueError):
+            continue
+        for n in r["player"].split(" + "):
+            out[F.norm(n)] = r
+    return out
+
+
+def season_priced(year, week):
+    """{team: [rows]} — every call this season up to and including `week`."""
+    import previews
+    out = defaultdict(list)
+    if os.path.exists(previews.PRICED_CSV):
+        with open(previews.PRICED_CSV, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if str(r.get("season")) == str(year) and str(r.get("week", "")).isdigit() \
+                        and int(r["week"]) <= int(week):
+                    out[r["team"]].append(r)
+    return out
+
+
 def price_week(year, week, snap_feed=None, include_final=False):
     """Per game: ratings line, proposed line after the injury layer, and the items."""
     import picks
@@ -222,7 +366,9 @@ def price_week(year, week, snap_feed=None, include_final=False):
     model = availability.Model()
     values = load_values()
     use = usage(year)
-    priced = with_carried(previews.load_priced(year, week), year, week)
+    stored = previews.load_priced(year, week)          # this week's rows exactly as saved
+    priced = with_carried(stored, year, week)
+    season = season_priced(year, week)
     by_team = defaultdict(list)
     for r in snap_feed["records"]:
         by_team[r["team"]].append(r)
@@ -237,9 +383,32 @@ def price_week(year, week, snap_feed=None, include_final=False):
             continue
         snap = previews._snapshot(L, rows, hfa, dh)
         game = {"L": L, "snap": snap, "teams": {}}
+        names = {c["team"]["abbreviation"]: c["team"].get("displayName", "")
+                 for c in e["competitions"][0]["competitors"]}
         for side in ("away", "home"):
             ab = L[f"{side}_abbr"]
-            game["teams"][side] = price_team(by_team.get(ab, []), model, values, use, priced.get(ab, []))
+            recs = by_team.get(ab, [])
+            t = price_team(recs, model, values, use, priced.get(ab, []))
+            # what we actually saved for this week (the numbers previews use)
+            srows = stored.get(ab, [])
+            t["stored_layer"] = previews.injury_layer(srows)
+            t["has_stored"] = any(stored_rows_by_player([r]) for r in srows)
+            sp = stored_rows_by_player(srows)
+            seen = set()
+            for it in t["items"]:
+                k = F.norm(it["rec"]["name"])
+                if k in sp:
+                    p = float(sp[k]["p_out"])
+                    it["stored_p_out"] = p + 1 if p < 0 else p     # baked hand-backs store p_out - 1
+                    seen.add(k)
+            t["stored_only"] = [r for k, r in sp.items() if k not in seen]
+            # gap checks
+            team_row = rows.get(names.get(ab, ""), {})
+            t["restore"] = restore_checks([r for r in priced.get(ab, []) if r.get("carried")], recs,
+                                          srows, team_row.get("notes", ""))
+            t["unpriced_ir"] = unpriced_long_term(recs, season.get(ab, []), team_row.get("notes", ""))
+            t["qb_flag"] = qb_check(recs, team_row.get("qb_name"))
+            game["teams"][side] = t
         swing_home = -game["teams"]["home"]["total"]
         swing_away = -game["teams"]["away"]["total"]
         base = previews._line_if(snap, "home", 0.0)
@@ -247,6 +416,13 @@ def price_week(year, week, snap_feed=None, include_final=False):
         game["base"] = base
         game["proposed"] = previews._round_half(raw)
         game["raw"] = round(raw, 2)
+        sh, sa = game["teams"]["home"]["stored_layer"], game["teams"]["away"]["stored_layer"]
+        if game["teams"]["home"]["has_stored"] or game["teams"]["away"]["has_stored"]:
+            sraw = -(snap["home_total"] - sh - (snap["away_total"] - sa) + snap["hfa"])
+            game["stored"] = previews._round_half(sraw)
+            game["stored_raw"] = round(sraw, 2)
+        else:
+            game["stored"] = game["stored_raw"] = None
         out.append(game)
     return out, snap_feed
 
@@ -261,21 +437,45 @@ def print_week(games, feed, year, week):
         moved = g["proposed"] != g["base"]
         head = (f'{aa} @ {ha}: ratings line {previews.fmt_line(g["base"], ha, aa)}'
                 f' -> with injury layer {previews.fmt_line(g["proposed"], ha, aa)} (raw {g["raw"]:+.2f})')
-        if moved:
+        if g.get("stored") is not None:
+            head += (f'\n   STORED layer (what previews use): {previews.fmt_line(g["stored"], ha, aa)}'
+                     f' (raw {g["stored_raw"]:+.2f})')
+        elif moved:
             head += "   << MOVES PAST ROUNDING: Sean's call"
         print(head)
         for side in ("away", "home"):
             t = g["teams"][side]
+            ab = L[side + "_abbr"]
+            if t.get("qb_flag"):
+                print(f'   ⚠ QB IN RATINGS IS ON THE REPORT: {F.describe(t["qb_flag"])} '
+                      f'-> check qb_depth / swap the starter')
             for it in t["items"]:
                 r = it["rec"]
                 baked = " (already OUT in ratings)" if it["baked"] else ""
                 ov = " [override]" if it["override"] else ""
+                st = ""
+                if "stored_p_out" in it and abs(it["stored_p_out"] - it["p_out"]) >= 0.005:
+                    st = f'  | STORED {100 * it["stored_p_out"]:.0f}% (model {100 * it["p_out"]:.0f}%)'
                 print(f'   {F.describe(r)}\n      {it["role_key"]} {it["value"]}{ov} x '
                       f'{100 * it["p_out"]:.0f}% to miss{baked} -> adjust {-it["adjust"]:+.2f}   '
-                      f'({it["why"]})')
+                      f'({it["why"]}){st}')
             for c in t["clusters"]:
-                print(f'   cluster {L[side + "_abbr"]} {c["unit"]}: {", ".join(c["players"])} -> adjust {-c["adjust"]:+.2f}')
+                print(f'   cluster {ab} {c["unit"]}: {", ".join(c["players"])} -> adjust {-c["adjust"]:+.2f}')
+            for r in t.get("stored_only", []):
+                print(f'   stored only {ab} {r["player"]}: p_out {r["p_out"]} x {r["value"]}  ({(r.get("impact") or "")[:90]})')
+            for x in t.get("restore", []):
+                print(f'   ⚠ RESTORE? {ab} {x["player"]}: out in the rating since Wk{x["week"]} '
+                      f'({x["impact"][:40]}) but {x["why"]}')
+            for r in t.get("unpriced_ir", []):
+                print(f'   ⚠ UNPRICED LONG-TERM: {F.describe(r)} -> no call or note covers him; is he in the rating?')
         print()
+    flags = [(g["L"][s + "_abbr"], k) for g in games for s in ("away", "home")
+             for k in ("restore", "unpriced_ir") if g["teams"][s].get(k)]
+    qbs = [g["L"][s + "_abbr"] for g in games for s in ("away", "home") if g["teams"][s].get("qb_flag")]
+    if flags or qbs:
+        print(f"GAP CHECKS: {len(qbs)} QB flag(s) {qbs}; "
+              f"{sum(1 for _, k in flags if k == 'restore')} team(s) with possible restores; "
+              f"{sum(1 for _, k in flags if k == 'unpriced_ir')} team(s) with unpriced long-term starters.")
 
 
 ORD = {1: "1st", 2: "2nd", 3: "3rd"}

@@ -191,7 +191,7 @@ and the defense's pass rush is thinned through the first half.
 ## Quarterback
 
 
-Michael Penix Jr. (−1.0) is the starter. The Week 8 cut was mostly one game in torrential rain. Over the full season (55.9 QBR, 90.9 passer rating) he grades closer to −1.0.
+Andy Dalton (−2.5) starts in Week 14 at Cleveland. Michael Penix Jr. (−1.0) went on injured reserve on December 9 with a Grade 2 AC joint sprain in his left (throwing) shoulder, suffered on the opening drive against Detroit. He doesn't need surgery, but the earliest he can return is Week 18. That costs Atlanta 1.5 points. Dalton, 39, went 23 of 40 for 253 yards with a touchdown and two interceptions in relief against the Lions.
 
 ## What moved the number
 
