@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–2 (W 26–23 vs BAL, L 10–13 at PIT, L 19–22 at WSH)
+
+Houston didn't cover any of the three. It beat Baltimore 26–23 as a 6.5-point favorite, then lost at Pittsburgh and at Washington as a favorite both times.
+
+**What changed:**
+- **Offense 0.7 → 0.3 (−0.4):** both starting tackles out in Week 14, including LT Aireontae Ersery (groin).
+- **Defense 0.3 → 0.5 (+0.2):** DE Danielle Hunter (hamstring) back from a two-game absence, partly offset by another injury.
+- **QB Stroud held.**
+- **New total 2.8 → 2.6.**
+
 ## Week 11: vs Indianapolis (W 26–3)
 
 Houston controlled this one from start to finish, out-gaining Indianapolis by 187 yards. C.J. Stroud went 21/27 for 194 yards and 3 TD, and the defense held the Colts to a field goal. Indianapolis's QB play was historically bad (14.1 QBR), so the defense gets credit, but not too much.

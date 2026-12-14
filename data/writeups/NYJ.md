@@ -1,3 +1,11 @@
+## Weeks 12–14: 1–1 (W 23–12 at MIA, bye, L 22–24 vs DEN)
+
+Geno Smith was efficient in the 23–12 win at Miami (14/22, 243 yards), and the Jets covered as 3-point underdogs in a 22–24 loss to Denver. The defense has been better over the last three games, but against soft offenses (Chargers, Dolphins, Broncos). Over six games it ranks 22nd in EPA per play.
+
+**What changed:**
+- **Nothing. QB Smith, offense and defense held.**
+- **Total stays −1.7.**
+
 ## Week 11: at LA Chargers (W 27–24)
 
 **Geno Smith** came back from his ankle injury and was efficient: 17/21, 176 yards, 3 TD, 0 INT (90.8 QBR). The Jets won outright as 3-point underdogs despite being out-gained by 80 yards. 1st string DTs **T'Vondre Sweat (knee)** and **David Onyemata (groin)** have both gone on IR.

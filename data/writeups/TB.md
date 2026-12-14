@@ -1,3 +1,12 @@
+## Weeks 12–14: 2–1 (L 20–38 vs CAR, W 20–12 vs LAC, W 33–32 at BAL)
+
+A bad home loss to Carolina, then two wins, including a 33–32 escape at Baltimore as a 2.5-point underdog.
+
+**What changed:**
+- **Defense 0.4 → 0.5 (+0.1):** OLB Yaya Diaby (MCL) back.
+- **QB Mayfield and offense held.**
+- **New total 1.3 → 1.4.**
+
 ## Week 11: at Detroit (L 21–31)
 
 Baker Mayfield played through his foot injury (20/33, 187 yards, 2 TD, 0 INT), but Tampa Bay was out-gained by 112 yards. 1st string DE **Yaya Diaby** returned.

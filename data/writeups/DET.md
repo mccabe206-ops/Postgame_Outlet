@@ -1,3 +1,13 @@
+## Weeks 12–14: 2–1 (L 35–39 vs CHI, W 20–12 at ATL, W 31–24 vs TEN)
+
+A Thanksgiving shootout loss to Chicago, then two wins that didn't impress. Detroit beat Tennessee by 7 as a 9.5-point favorite.
+
+**What changed:**
+- **Offense 1.5 → 1.3 (−0.2):** LT Penei Sewell (knee) out.
+- **Defense −2.0 → −2.1 (−0.1):** OLB Malcolm Rodriguez (ankle) on IR.
+- **QB Goff held.**
+- **New total 2.0 → 1.7.**
+
 ## Week 11: vs Tampa Bay (W 31–21)
 
 Jared Goff was sharp (20/28, 279 yards, 2 TD, 91.0 QBR), and Detroit out-gained Tampa Bay by 112 yards. Before Thanksgiving, 1st string CB **Ennis Rakestraw Jr. (shoulder)** was ruled out.

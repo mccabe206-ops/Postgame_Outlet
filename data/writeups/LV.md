@@ -1,3 +1,12 @@
+## Weeks 12–14: 1–1 (W 16–13 at CLE, bye, L 18–41 vs LAC)
+
+A 16–13 win at Cleveland as a 6.5-point underdog, then a 41-point beating at home by the Chargers.
+
+**What changed:**
+- **Offense −0.4 → 0.1 (+0.5):** TE Brock Bowers (ankle) back.
+- **QB Mendoza and defense held.**
+- **New total −4.1 → −3.6.**
+
 ## Week 11: at Denver (L 24–38)
 
 Fernando Mendoza threw 3 TD (18/37, 267 yards, 1 INT), and Las Vegas played Denver close to even on yardage. 1st string TE **Brock Bowers (ankle/quad)** was questionable all week.

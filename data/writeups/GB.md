@@ -1,3 +1,11 @@
+## Weeks 12–14: 1–2 (L 13–26 at LAR, W 33–20 at NO, L 37–40 vs BUF)
+
+A flat 13–26 loss at the Rams, a comfortable win at New Orleans, and a 37–40 home loss to Buffalo.
+
+**What changed:**
+- **Nothing. QB Love, offense and defense held.**
+- **Total stays 2.9.**
+
 ## Week 11: bye
 
 Green Bay had a bye. Before their Week 12 game at the Rams, **Micah Parsons** was activated from PUP and made his 2026 debut. 1st string RB Josh Jacobs (finger) and 1st string LB Zaire Franklin (shin) were still out, as priced.

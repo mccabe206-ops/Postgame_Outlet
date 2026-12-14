@@ -199,9 +199,7 @@ and an offense that just lost its best receiver for the season.
 
 ## Quarterback
 
-Jayden Daniels (+1.7) is the selected quarterback, back from a dislocated left (non-throwing) elbow since
-Week 5. The full restore to +2.0 is on hold. His Week 6 box score at San Francisco was clean, but on film
-he didn't look like himself. Marcus Mariota (right MCL sprain, no IR) is QB2 at −2.0. Re-graded Dec. 14: up 0.2 to +1.7 after the 22–19 win over Houston.
+Jayden Daniels (+1.7) moves up 0.2. Washington has won three of its last four, beating Houston 22–19 as a 3-point underdog in Week 14, and the offense ranks 13th in EPA per play over that stretch. He's done it without WR Terry McLaurin (knee, season) and, in Week 14, WR1 Antonio Williams (knee). The full restore to +2.0 for his elbow is still on hold.
 
 ## What moved the number
 

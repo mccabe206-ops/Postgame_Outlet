@@ -1,3 +1,12 @@
+## Weeks 12–14: 2–1 (W 19–9 vs NO, L 10–27 at CLE, W 30–20 vs KC)
+
+A quiet 19–9 win over New Orleans and a flat 10–27 loss at Cleveland as a 7-point favorite, then a 30–20 win over Kansas City as a home underdog.
+
+**What changed:**
+- **Offense 0.8 → 0.6 (−0.2):** results review. The offense scored 19, 10 and 30 in the stretch.
+- **QB Burrow and defense held.**
+- **New total 5.2 → 5.0.**
+
 ## Week 11: at Washington (L 20–22)
 
 Cincinnati out-gained Washington by 116 yards and still lost. Joe Burrow went 28/40 for 300 yards, 2 TD, 0 INT. 1st string LBs **Oren Burks (groin)** and **Jalen Davis (hamstring)** are both on IR.

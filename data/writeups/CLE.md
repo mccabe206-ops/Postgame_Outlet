@@ -1,3 +1,13 @@
+## Weeks 12–14: 2–1 (L 13–16 vs LV, W 27–10 vs CIN, W 27–13 vs ATL)
+
+The season turned when Shedeur Sanders took over. Cleveland lost 13–16 to Las Vegas with Deshaun Watson, then beat Cincinnati 27–10 as a 7-point underdog and Atlanta 27–13, with Sanders going 30 of 33 against the Falcons. Watson tore his ACL and is out for the season.
+
+**What changed:**
+- **QB Watson (−1.5) → Sanders (−1.0):** Sanders starts the rest of the season, a half point above Watson.
+- **Offense −0.5 → −0.6 (−0.1):** RB Quinshon Judkins (concussion) out.
+- **Defense 0.3 → 0.5 (+0.2):** held Cincinnati to 10 and Atlanta to 13.
+- **New total −1.7 → −1.1.**
+
 ## Week 13: vs Cincinnati (pre-game)
 
 **Deshaun Watson is out** with a knee injury, so **Shedeur Sanders** makes his second start of the season. Cleveland lost 13–16 to Las Vegas in Week 12 despite out-gaining the Raiders by 102 yards, with Watson throwing for 270.
