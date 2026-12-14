@@ -210,7 +210,7 @@ offensive showing. The defense remains below average.
 
 ## Quarterback
 
-Caleb Williams (+3.5) ranks sixth in the season composite (76.9 QBR). He threw four interceptions in the 27–24 win over Tampa Bay but still moved the offense (279 yards, 2 TD), and one game isn't enough to move him. Chicago is on bye.
+Caleb Williams (+4.0) ranks sixth in the season composite (76.9 QBR). He threw four interceptions in the 27–24 win over Tampa Bay but still moved the offense (279 yards, 2 TD), and one game isn't enough to move him. Chicago is on bye. Re-graded Dec. 14: up 0.5 to +4.0. He's played through a right middle-finger ligament injury with the Bears at 11–2.
 
 ## What moved the number
 

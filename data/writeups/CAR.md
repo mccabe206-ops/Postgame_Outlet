@@ -166,7 +166,7 @@ are trending up, while the defense is now the drag.
 
 ## Quarterback
 
-Bryce Young (+1.3) is up 0.3 after his best game in weeks against Denver's elite defense: 28/39 for 276 yards and 3 TD (84.6 QBR) in a five-point loss.
+Bryce Young (+1.5) is up 0.3 after his best game in weeks against Denver's elite defense: 28/39 for 276 yards and 3 TD (84.6 QBR) in a five-point loss. Re-graded Dec. 14: up 0.2 to +1.5 after Carolina hung 52 on New Orleans.
 
 ## What moved the number
 

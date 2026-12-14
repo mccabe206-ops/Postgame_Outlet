@@ -183,7 +183,7 @@ dangerous pass rush. Week 2 changed the quarterback component.
 
 ## Quarterback
 
-J.J. McCarthy (−1.7) moves up 0.3. He still misses open throws, but his scrambling keeps drives alive, and the Giants won 23–18 over Jacksonville despite being out-gained. It was his third straight solid start.
+J.J. McCarthy (−1.9) moves up 0.3. He still misses open throws, but his scrambling keeps drives alive, and the Giants won 23–18 over Jacksonville despite being out-gained. It was his third straight solid start. Re-graded Dec. 14: down 0.2 to −1.9 after the 10–38 loss at Seattle.
 
 ## What moved the number
 

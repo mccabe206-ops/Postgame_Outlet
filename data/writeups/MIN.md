@@ -169,7 +169,7 @@ defense. Carson Wentz's Week 1–2 appearances remain historical context.
 
 ## Quarterback
 
-Kirk Cousins (0.0) is the projected starter after a deadline trade from Las Vegas. He knows Kevin O'Connell's offense and inherits Justin Jefferson and Jordan Addison; he's graded half a point below his Las Vegas number for the short prep. Kyler Murray (hamstring) is doubtful. Carson Wentz (−2.0) drops after an 8-of-25, 81-yard day against Buffalo.
+Kirk Cousins (+0.3) is the projected starter after a deadline trade from Las Vegas. He knows Kevin O'Connell's offense and inherits Justin Jefferson and Jordan Addison; he's graded half a point below his Las Vegas number for the short prep. Kyler Murray (hamstring) is doubtful. Carson Wentz (−2.0) drops after an 8-of-25, 81-yard day against Buffalo. Re-graded Dec. 14: up 0.3 to +0.3 as he settles into the offense; Minnesota won 10–9 at New England.
 
 ## What moved the number
 

@@ -202,7 +202,7 @@ structure are real even when the process is sloppy and the WR1 is gone.
 
 ## Quarterback
 
-Tommy DeVito (−3.2) is priced as the starter while Drake Maye (+3.0) recovers from the ankle injury he suffered on the opening drive in Munich. Maye is getting more tests, and the severity isn't known yet. DeVito has real NFL starts and looks okay at times, but he's a backup. He moves up 0.3 after going 17/22 for 188 yards and two touchdowns in the 35–10 win at the Chargers. Maye's +3.0 comes back the week he does.
+Tommy DeVito (−3.0) is priced as the starter while Drake Maye (+3.0) recovers from the ankle injury he suffered on the opening drive in Munich. Maye is getting more tests, and the severity isn't known yet. DeVito has real NFL starts and looks okay at times, but he's a backup. He moves up 0.3 after going 17/22 for 188 yards and two touchdowns in the 35–10 win at the Chargers. Maye's +3.0 comes back the week he does. Re-graded Dec. 14: up 0.2 to −3.0.
 
 ## Quarterback: through Week 1 2026 (historical)
 

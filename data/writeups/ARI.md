@@ -202,7 +202,7 @@ are better than a bottom-of-the-league read, even with a stopgap quarterback.
 
 ## Quarterback
 
-Kedon Slovis (−5.5) makes his first NFL start in Week 13 against Philadelphia. Coach Mike LaFleur named him the starter on Friday, with Carson Beck (−3.5) out again with a back injury; Beck is expected back after the Week 14 bye. Slovis has thrown 13 passes since entering the league in 2024, so he sits a half point below Josh Johnson (−5.0), who started the last two games. Gardner Minshew (torn UCL) is out for the season.
+Kedon Slovis (−4.5) makes his first NFL start in Week 13 against Philadelphia. Coach Mike LaFleur named him the starter on Friday, with Carson Beck (−3.5) out again with a back injury; Beck is expected back after the Week 14 bye. Slovis has thrown 13 passes since entering the league in 2024, so he sits a half point below Josh Johnson (−5.0), who started the last two games. Gardner Minshew (torn UCL) is out for the season. Re-graded Dec. 14: up 1.0 to −4.5 coming out of the bye.
 
 ## What moved the number
 

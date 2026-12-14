@@ -172,7 +172,7 @@ Miami grades near the floor on all three lines — the aftermath of a roster tea
 
 ## Quarterback
 
-Kyle McCord (−3.8) held his own in his first NFL start: 17/32, 209 yards, no turnovers, and a two-point loss at Indianapolis. He showed he belongs in the league as a backup, so he moved off the bottom of the board. Since then it's gone the other way. He had an 18.5 QBR against the Jets and ranks last of 41 qualified QBs in EPA per dropback, so he drops 0.3. Malik Willis (core muscle, IR) can't return before Dec. 13; he starts again at −1.5 when he's back.
+Kyle McCord (−3.5) held his own in his first NFL start: 17/32, 209 yards, no turnovers, and a two-point loss at Indianapolis. He showed he belongs in the league as a backup, so he moved off the bottom of the board. Since then it's gone the other way. He had an 18.5 QBR against the Jets and ranks last of 41 qualified QBs in EPA per dropback, so he drops 0.3. Malik Willis (core muscle, IR) can't return before Dec. 13; he starts again at −1.5 when he's back. Re-graded Dec. 14: back up 0.3 to −3.5 after a 23–29 cover against Chicago.
 
 ## Quarterback: through Week 1 2026 (historical)
 

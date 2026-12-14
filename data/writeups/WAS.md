@@ -189,9 +189,9 @@ and an offense that just lost its best receiver for the season.
 
 ## Quarterback
 
-Jayden Daniels (+1.5) is the selected quarterback, back from a dislocated left (non-throwing) elbow since
+Jayden Daniels (+1.7) is the selected quarterback, back from a dislocated left (non-throwing) elbow since
 Week 5. The full restore to +2.0 is on hold. His Week 6 box score at San Francisco was clean, but on film
-he didn't look like himself. Marcus Mariota (right MCL sprain, no IR) is QB2 at −2.0.
+he didn't look like himself. Marcus Mariota (right MCL sprain, no IR) is QB2 at −2.0. Re-graded Dec. 14: up 0.2 to +1.7 after the 22–19 win over Houston.
 
 ## What moved the number
 

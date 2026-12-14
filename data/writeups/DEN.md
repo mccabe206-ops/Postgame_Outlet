@@ -223,7 +223,7 @@ quarterback — but the defense's Week 1 showing trimmed the number.
 
 ## Quarterback
 
-Bo Nix (−1.0) is the selected quarterback, down another half-point even after a win. He threw for 107 yards against Seattle (4.0 per attempt, 45.1 PFF passing, 28.8 QBR), his third straight game with a QBR under 45 and his second straight under 125 passing yards. The defense is carrying this team.
+Bo Nix (−0.5) is the selected quarterback, down another half-point even after a win. He threw for 107 yards against Seattle (4.0 per attempt, 45.1 PFF passing, 28.8 QBR), his third straight game with a QBR under 45 and his second straight under 125 passing yards. The defense is carrying this team. Re-graded Dec. 14: up 0.5 to −0.5.
 
 ## What moved the number
 

@@ -194,7 +194,7 @@ Jacksonville grades as a clear riser led by its quarterback, with a receiver roo
 
 ## Quarterback
 
-Trevor Lawrence (+4.2) ranks fifth in the season composite (111.7 passer rating, 18 TD/4 INT). He was efficient in the 33–10 win at Baltimore: 16/26 for 242 yards, a TD and no interceptions.
+Trevor Lawrence (+3.5) ranks fifth in the season composite (111.7 passer rating, 18 TD/4 INT). He was efficient in the 33–10 win at Baltimore: 16/26 for 242 yards, a TD and no interceptions. Re-graded Dec. 14: down 0.7 to +3.5.
 
 ## What moved the number
 

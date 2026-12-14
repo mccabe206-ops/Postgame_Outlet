@@ -168,7 +168,7 @@ Mahomes' knee looks fine.
 
 ## Quarterback
 
-Patrick Mahomes (+4.3) has strung together two straight dominant games, including 348 yards, 5 TD and 0 INT at Atlanta without Kenneth Walker III. He moves up 0.3. He's still graded below the elite tier because his availability risk is priced in.
+Patrick Mahomes (+4.0) has strung together two straight dominant games, including 348 yards, 5 TD and 0 INT at Atlanta without Kenneth Walker III. He moves up 0.3. He's still graded below the elite tier because his availability risk is priced in. Re-graded Dec. 14: down 0.3 to +4.0 after the 20–30 loss at Cincinnati.
 
 ## What moved the number
 

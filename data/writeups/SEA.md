@@ -215,7 +215,7 @@ into the season.
 
 ## Quarterback
 
-Sam Darnold (1.3) is back as the starter after missing two games with a quad injury and a cracked rib. He came off the injury report Friday. Drew Lock (0.0) won both of his starts and goes back to being one of the league's better backups.
+Sam Darnold (+1.5) is back as the starter after missing two games with a quad injury and a cracked rib. He came off the injury report Friday. Drew Lock (0.0) won both of his starts and goes back to being one of the league's better backups. Re-graded Dec. 14: up 0.2 to +1.5 after the 38–10 win over the Giants.
 
 ## Week 1 rating notes (historical)
 

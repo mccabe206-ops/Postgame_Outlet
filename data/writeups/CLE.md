@@ -188,7 +188,7 @@ Cleveland grades poorly, and it is almost entirely the quarterback. The defense 
 
 ## Quarterback
 
-Shedeur Sanders (−2.2) starts in Week 13 with Deshaun Watson (−1.5) out with a knee injury. Sanders had a promising first start in Week 9 at New Orleans (297 yards, 2 TD, 0 INT). Watson goes back to QB1 at −1.5 when he's cleared.
+Shedeur Sanders (−0.5) starts in Week 13 with Deshaun Watson (−1.5) out with a knee injury. Sanders had a promising first start in Week 9 at New Orleans (297 yards, 2 TD, 0 INT). Watson goes back to QB1 at −1.5 when he's cleared. Re-graded Dec. 14: up 1.7 to −0.5, now graded as a starter rather than a fill-in, after the 27–13 win over Atlanta.
 
 ## Quarterback: through Week 1 2026 (historical)
 

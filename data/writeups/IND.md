@@ -207,7 +207,7 @@ skill group is above average, but Week 1 pulled the quarterback and defense belo
 
 ## Quarterback
 
-Anthony Richardson Sr. (−2.0) is the starter after the Colts released Daniel Jones on Nov. 27. It's an even swap at the same price. Richardson hasn't started since 2024, and his accuracy is the question, but his arm and legs give the offense a ceiling Jones didn't (Jones had a 14.1 QBR in the 3–26 loss at Houston). Rookie Riley Leonard (−5.5) is the backup.
+Anthony Richardson Sr. (−1.5) is the starter after the Colts released Daniel Jones on Nov. 27. It's an even swap at the same price. Richardson hasn't started since 2024, and his accuracy is the question, but his arm and legs give the offense a ceiling Jones didn't (Jones had a 14.1 QBR in the 3–26 loss at Houston). Rookie Riley Leonard (−5.5) is the backup. Re-graded Dec. 14: up 0.5 to −1.5 after the 27–0 win at Philadelphia.
 
 ## Quarterback: through Week 1 2026 (historical)
 

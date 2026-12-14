@@ -229,7 +229,7 @@ confidence.
 
 ## Quarterback
 
-Brock Purdy (5.0) returns from his left ankle sprain to start against the Giants. He was a full participant Friday, and Kyle Shanahan cleared him. He didn't travel with the team because his second child was being born, so he's flying in separately; Mac Jones (−2.0) starts if Purdy doesn't make it.
+Brock Purdy (+5.5) returns from his left ankle sprain to start against the Giants. He was a full participant Friday, and Kyle Shanahan cleared him. He didn't travel with the team because his second child was being born, so he's flying in separately; Mac Jones (−2.0) starts if Purdy doesn't make it. Re-graded Dec. 14: up 0.5 to +5.5 after the 27–12 win over the Rams in his second game back.
 
 ## Quarterback: through Week 1 2026 (historical)
 

@@ -191,7 +191,7 @@ but Week 1 pulled the offense back to the pack.
 
 ## Quarterback
 
-Justin Herbert (−2.5) cleared the concussion protocol and starts at Tampa Bay. He missed Week 12, when DJ Uiagalelei (−4.0) started a 35–10 loss to New England. Herbert's grade stays low: he's been one of the league's worst passers under pressure this season, behind a line that allowed six sacks in his last start.
+Justin Herbert (−1.5) cleared the concussion protocol and starts at Tampa Bay. He missed Week 12, when DJ Uiagalelei (−4.0) started a 35–10 loss to New England. Herbert's grade stays low: he's been one of the league's worst passers under pressure this season, behind a line that allowed six sacks in his last start. Re-graded Dec. 14: up 1.0 to −1.5. The Chargers fired their offensive coordinator, and the bet is that Herbert drifts back toward the passer he was before this season; LA won 41–18 at Las Vegas.
 
 ## Quarterback: through Week 1 2026 (historical)
 

@@ -191,7 +191,7 @@ and the defense's pass rush is thinned through the first half.
 ## Quarterback
 
 
-Andy Dalton (−2.5) starts in Week 14 at Cleveland. Michael Penix Jr. (−1.0) went on injured reserve on December 9 with a Grade 2 AC joint sprain in his left (throwing) shoulder, suffered on the opening drive against Detroit. He doesn't need surgery, but the earliest he can return is Week 18. That costs Atlanta 1.5 points. Dalton, 39, went 23 of 40 for 253 yards with a touchdown and two interceptions in relief against the Lions.
+Andy Dalton (−3.0) starts in Week 14 at Cleveland. Michael Penix Jr. (−1.0) went on injured reserve on December 9 with a Grade 2 AC joint sprain in his left (throwing) shoulder, suffered on the opening drive against Detroit. He doesn't need surgery, but the earliest he can return is Week 18. That costs Atlanta 1.5 points. Dalton, 39, went 23 of 40 for 253 yards with a touchdown and two interceptions in relief against the Lions. Re-graded Dec. 14: down 0.5 to −3.0 after the 13–27 loss at Cleveland.
 
 ## What moved the number
 

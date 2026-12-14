@@ -187,7 +187,7 @@ keeps thinning out, though the skill group keeps the offense afloat.
 
 ## Quarterback
 
-Spencer Rattler (−3.0) starts in Week 13 against Green Bay. Tyler Shough (−0.5) is out with an AC joint injury in his shoulder. That costs the Saints 2.5 points. Rattler is a developing backup, and he'll be playing behind a line that has struggled to protect all season.
+Spencer Rattler (−2.5) starts in Week 13 against Green Bay. Tyler Shough (−0.5) is out with an AC joint injury in his shoulder. That costs the Saints 2.5 points. Rattler is a developing backup, and he'll be playing behind a line that has struggled to protect all season. Re-graded Dec. 14: up 0.5 to −2.5 after the offense put up 35 at Carolina.
 
 ## Quarterback: through Week 1 2026 (historical)
 
