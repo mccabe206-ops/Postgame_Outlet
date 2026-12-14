@@ -144,7 +144,7 @@ def p_out_of(rec, model):
 _BAKED_RE = re.compile(r"\bin [A-Z]{2,3} (Off|Def)\b")
 
 
-def with_carried(priced, year, week):
+def with_carried(priced, year, week, path=None):
     """This week's calls plus earlier-week calls that are still baked into the ratings.
 
     A hand call like "in JAX Off (-0.5)" from Week 12 stays in the rating until Sean restores it,
@@ -152,9 +152,10 @@ def with_carried(priced, year, week):
     handed back if he's now likely to play). Only the latest HAND call per player counts (auto
     injury-layer rows, the ones with p_out, never bake anything into ratings)."""
     import previews
+    path = path or previews.PRICED_CSV
     latest = {}
-    if os.path.exists(previews.PRICED_CSV):
-        with open(previews.PRICED_CSV, newline="", encoding="utf-8") as f:
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 if str(r.get("season")) != str(year) or not str(r.get("week", "")).isdigit():
                     continue
@@ -484,19 +485,26 @@ def print_week(games, feed, year, week):
 ORD = {1: "1st", 2: "2nd", 3: "3rd"}
 
 
-def write_rows(games, year, week, path=None):
+def write_rows(games, year, week, path=None, teams=None):
     """Append approved injury-layer rows (p_out + value) to priced_injuries.csv for
     every proposed item that isn't already covered by a call this week. Baked-in
-    players are skipped (their call stands). Returns rows written."""
+    players are skipped (their call stands). `teams` limits it to those abbrs.
+    Returns rows written."""
     import previews
     path = path or previews.PRICED_CSV
-    priced = previews.load_priced(year, week)          # this week's calls only (carried ones are in games)
+    priced = defaultdict(list)                         # this week's calls only (carried ones are in games)
+    with open(path, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if str(r.get("season")) == str(year) and str(r.get("week")) == str(week):
+                priced[r["team"]].append(r)
     with open(path, newline="", encoding="utf-8") as f:
         header = next(csv.reader(f))
     new = []
     for g in games:
         for side in ("away", "home"):
             ab = g["L"][f"{side}_abbr"]
+            if teams is not None and ab not in teams:
+                continue
             have = {F.norm(n) for r in priced.get(ab, []) for n in r["player"].split(" + ")}
             for it in g["teams"][side]["items"]:
                 r = it["rec"]
@@ -524,6 +532,107 @@ def write_rows(games, year, week, path=None):
     return len(new)
 
 
+# ---- final-report refresh: stored rows follow the official game status ---------------
+
+FINAL_WINDOW_H = 40     # a pull this close to kickoff is after every team's final report
+_LOCK_RE = re.compile(r"\bSean call\b|\bLOCK(ED)?\b", re.I)
+_FINAL_PREFIX_RE = re.compile(r"^FINAL \S+: .*? \| ")
+
+
+def is_locked(row):
+    """A hand-set availability call ("Sean call", "LOCK") that only an official Out/Doubtful beats."""
+    return bool(_LOCK_RE.search(f'{row.get("impact") or ""} {row.get("note") or ""}'))
+
+
+def _utc(s):
+    from datetime import datetime, timezone
+    s = (s or "").replace("Z", "")
+    for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M", "%Y%m%dT%H%M%S"):
+        try:
+            return datetime.strptime(s[:19] if "-" in s else s, fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    return None
+
+
+def has_final_report(team_recs, kickoff, pulled_at):
+    """True when this snapshot carries the team's final report: nfl.com shows a game
+    status for someone, or the pull is within FINAL_WINDOW_H hours of kickoff (a team
+    can issue a final report with no designations at all)."""
+    if any((r.get("nfl") or {}).get("game_status") for r in team_recs):
+        return True
+    k, p = _utc(kickoff), _utc(pulled_at)
+    return bool(k and p and 0 <= (k - p).total_seconds() / 3600 <= FINAL_WINDOW_H)
+
+
+def refresh_final(games, feed, year, week, path=None, model=None):
+    """Overwrite this week's stored injury-layer rows (numeric p_out) with the final
+    report: cleared players go to 0, ruled-out players to 1 (or 0 hand-back when the
+    rating already has them out), Questionables to the model's final-practice rate.
+    Rows marked "Sean call"/"LOCK" are kept unless the official status is Out/Doubtful.
+    Hand rating calls (no p_out) are never touched. Returns a list of changes."""
+    import previews
+    path = path or previews.PRICED_CSV
+    model = model or availability.Model()
+    with open(path, newline="", encoding="utf-8") as f:
+        rd = csv.DictReader(f)
+        header, rows = rd.fieldnames, list(rd)
+    by_team = defaultdict(list)
+    for r in feed["records"]:
+        by_team[r["team"]].append(r)
+    this_week = defaultdict(list)
+    for r in rows:
+        if str(r.get("season")) == str(year) and str(r.get("week")) == str(week):
+            this_week[r["team"]].append(r)
+    hand = {t: [r for r in rs if not stored_rows_by_player([r])]
+            for t, rs in with_carried(this_week, year, week, path).items()}
+    changes, final_teams = [], set()
+    for g in games:
+        kick = g["L"].get("kickoff_iso") or g["L"].get("kickoff")
+        for side in ("away", "home"):
+            ab = g["L"][f"{side}_abbr"]
+            recs = by_team.get(ab, [])
+            if not has_final_report(recs, kick, feed.get("pulled_at")):
+                continue
+            final_teams.add(ab)
+            for row in rows:
+                if (str(row.get("season")), str(row.get("week")), row.get("team")) != (str(year), str(week), ab) \
+                        or not stored_rows_by_player([row]):
+                    continue
+                name = row["player"]
+                rec = next((r for r in recs if _same_player(r["name"], name)), None)
+                official = ((rec or {}).get("nfl") or {}).get("game_status") or ""
+                if is_locked(row) and official.lower() not in ("out", "doubtful"):
+                    continue
+                if rec is None:
+                    p, why = 0.0, "not on the final report"
+                else:
+                    p, why = p_out_of(rec, model)
+                    if p is None:
+                        p, why = 1.0, why.split(":")[0] + " (moved to a long-term list)"
+                baked = baked_fraction(hand.get(ab, []), {"name": name})
+                new = round(p - baked, 2)
+                old = float(row["p_out"])
+                if abs(new - old) < 0.005:
+                    continue
+                row["p_out"] = f"{new:.2f}"
+                row["priced"] = "OUT" if p >= 0.95 else ("IN" if p == 0 else "UNCERTAIN")
+                old_pct = 100 * (old + 1 if old < 0 else old)
+                row["impact"] = (f'FINAL {str(feed.get("pulled_at"))[:10]}: {why}; was {old_pct:.0f}% to miss | '
+                                 + _FINAL_PREFIX_RE.sub("", row.get("impact") or ""))
+                changes.append({"team": ab, "player": name, "old": old, "new": new, "why": why,
+                                "official": official or "no designation",
+                                "points": round((new - old) * float(row.get("value") or 0), 3)})
+    if changes:
+        with open(path, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=header, lineterminator="\n")
+            w.writeheader()
+            w.writerows(rows)
+    added = write_rows([g for g in games if "teams" in g], year, week, path, teams=final_teams) \
+        if final_teams else 0
+    return changes, added
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -533,12 +642,21 @@ def main(argv=None):
     w.add_argument("--replay", action="store_true", help="include games already played")
     w.add_argument("--write", action="store_true",
                    help="append the proposals to priced_injuries.csv (after Sean approves)")
+    w.add_argument("--refresh-final", action="store_true",
+                   help="overwrite stored injury-layer rows from each team's final report (scheduled job)")
     a = ap.parse_args(argv)
     if a.week is None or a.year is None:
         import picks
         cw, cy = picks.current_week_year()
         a.week, a.year = a.week or cw, a.year or cy
     games, feed = price_week(a.year, a.week, include_final=a.replay)
+    if a.refresh_final:
+        changes, added = refresh_final(games, feed, a.year, a.week)
+        for c in changes:
+            print(f'FINAL-REPORT UPDATE {c["team"]} {c["player"]} ({c["official"]}): stored p_out '
+                  f'{c["old"]:+.2f} -> {c["new"]:+.2f} ({c["why"]}); line effect {-c["points"]:+.3f} for {c["team"]}')
+        print(f"final-report refresh: {len(changes)} stored row(s) updated, {added} new row(s) added")
+        games, feed = price_week(a.year, a.week, include_final=a.replay)
     print_week(games, feed, a.year, a.week)
     if a.write:
         print(f"wrote {write_rows(games, a.year, a.week)} injury-layer rows to priced_injuries.csv")

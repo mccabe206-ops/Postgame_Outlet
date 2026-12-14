@@ -66,7 +66,9 @@ PBP_TEXT = ("game_id", "season_type", "posteam", "defteam", "home_team", "away_t
             "play_type", "game_date", "td_team", "passer_player_id",
             "passer_player_name", "rusher_player_id", "rusher_player_name",
             "receiver_player_id", "receiver_player_name", "td_player_id",
-            "td_player_name", "fantasy_player_id", "two_point_conv_result")
+            "td_player_name", "fantasy_player_id", "two_point_conv_result",
+            "field_goal_result", "fumble_recovery_1_team", "forced_fumble_player_1_team",
+            "penalty_team", "fixed_drive_result")
 PBP_INT = ("season", "week", "play_id", "drive", "qtr", "down")
 PBP_REAL = ("yardline_100", "ydstogo", "pass_attempt", "rush_attempt", "complete_pass",
             "incomplete_pass", "air_yards", "yards_after_catch", "yards_gained",
@@ -75,7 +77,9 @@ PBP_REAL = ("yardline_100", "ydstogo", "pass_attempt", "rush_attempt", "complete
             "qb_kneel", "qb_spike", "qb_dropback", "two_point_attempt", "fumble_lost",
             "penalty", "score_differential", "wp", "vegas_wp", "spread_line",
             "total_line", "posteam_score", "defteam_score", "epa", "success", "cpoe",
-            "xpass", "pass_oe", "shotgun", "no_huddle", "order_sequence")
+            "xpass", "pass_oe", "shotgun", "no_huddle", "order_sequence",
+            "fumble", "fumble_forced", "fumble_not_forced",
+            "kick_distance", "return_yards", "penalty_yards", "punt_blocked", "field_goal_attempt")
 PBP_COLS = PBP_TEXT + PBP_INT + PBP_REAL
 PBP_INDEXES = [("season", "week", "posteam"), ("season", "week", "defteam"),
                ("receiver_player_id",), ("rusher_player_id",), ("passer_player_id",),

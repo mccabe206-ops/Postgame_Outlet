@@ -163,3 +163,68 @@ class PreviewLayerTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FinalRefreshTests(unittest.TestCase):
+    HEADER = "season,week,team,player,position,string,priced,impact,swing_if_wrong,note,sleeper_ack,p_out,value\n"
+    GAMES = [{"L": {"away_abbr": "NO", "home_abbr": "CIN", "kickoff_iso": "2026-12-15T01:15Z"}}]
+
+    def run_refresh(self, body, records, pulled="2026-12-13T12:00Z"):
+        fd, path = tempfile.mkstemp(suffix=".csv")
+        os.write(fd, (self.HEADER + body).encode())
+        os.close(fd)
+        self.addCleanup(os.remove, path)
+        feed = {"pulled_at": pulled, "records": records}
+        changes, _ = pricing.refresh_final(self.GAMES, feed, 2026, 14, path=path, model=model())
+        with open(path, newline="") as f:
+            rows = {r["player"]: r for r in pricing.csv.DictReader(f)}
+        return changes, rows
+
+    def nfl(self, name, status, practice="Full Participation in Practice", pos="WR"):
+        r = rec(name, "RWR", status, practice, position=pos)
+        r["nfl"] = {"game_status": status, "practice": practice}
+        return r
+
+    def test_cleared_on_final_report_goes_to_zero(self):
+        body = '2026,14,CIN,Ja Chase,RWR,1st,UNCERTAIN,"WR1 0.3; Q",,x,Y,0.21,0.3\n'
+        recs = [self.nfl("Ja Chase", ""), self.nfl("Other Guy", "Out")]
+        changes, rows = self.run_refresh(body, recs)
+        self.assertEqual(rows["Ja Chase"]["p_out"], "0.00")
+        self.assertEqual(rows["Ja Chase"]["priced"], "IN")
+        self.assertTrue(rows["Ja Chase"]["impact"].startswith("FINAL 2026-12-13"))
+        self.assertEqual(len(changes), 1)
+
+    def test_off_the_report_entirely_goes_to_zero(self):
+        body = '2026,14,CIN,Gone Guy,LT,1st,UNCERTAIN,"LT 0.2; Q",,x,Y,0.27,0.2\n'
+        _, rows = self.run_refresh(body, [self.nfl("Other Guy", "Out")])
+        self.assertEqual(rows["Gone Guy"]["p_out"], "0.00")
+
+    def test_sean_call_kept_unless_officially_out(self):
+        body = '2026,14,CIN,Ja Chase,RWR,1st,IN,"WR1 0.3; Sean call 12/14: priced IN",,x,Y,0.00,0.3\n'
+        recs = [self.nfl("Ja Chase", "Questionable", "Did Not Participate In Practice")]
+        changes, rows = self.run_refresh(body, recs)
+        self.assertEqual((changes, rows["Ja Chase"]["p_out"]), ([], "0.00"))
+        recs = [self.nfl("Ja Chase", "Out", "Did Not Participate In Practice")]
+        _, rows = self.run_refresh(body, recs)
+        self.assertEqual(rows["Ja Chase"]["p_out"], "1.00")
+
+    def test_baked_hand_back_zeroed_when_ruled_out(self):
+        body = ('2026,12,CIN,Ja Chase,SWR,1st,OUT,in CIN Off (-0.5),0.5,x,,,\n'
+                '2026,14,CIN,Ja Chase,SWR,1st,UNCERTAIN,"already OUT in CIN rating; hands back",,x,Y,-0.75,0.5\n')
+        recs = [self.nfl("Ja Chase", "Out", "Limited Participation in Practice")]
+        changes, rows = self.run_refresh(body, recs)
+        self.assertEqual(rows["Ja Chase"]["p_out"], "0.00")
+        self.assertAlmostEqual(changes[0]["points"], 0.375)
+
+    def test_not_final_yet_is_left_alone(self):
+        body = '2026,14,CIN,Ja Chase,RWR,1st,UNCERTAIN,"WR1 0.3; Q",,x,Y,0.21,0.3\n'
+        recs = [self.nfl("Ja Chase", "")]
+        changes, rows = self.run_refresh(body, recs, pulled="2026-12-11T12:00Z")
+        self.assertEqual((changes, rows["Ja Chase"]["p_out"]), ([], "0.21"))
+        changes, rows = self.run_refresh(body, recs, pulled="2026-12-14T08:00Z")   # inside 40h of kickoff
+        self.assertEqual(rows["Ja Chase"]["p_out"], "0.00")
+
+    def test_hand_rating_calls_never_touched(self):
+        body = '2026,14,CIN,Hand Call,RG,1st,OUT,in CIN Off (-0.1),0.1,x,,,\n'
+        changes, rows = self.run_refresh(body, [self.nfl("Hand Call", ""), self.nfl("X", "Out")])
+        self.assertEqual((changes, rows["Hand Call"]["priced"]), ([], "OUT"))
