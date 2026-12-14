@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–2 (W 39–38 at DAL, L 38–39 at ARI, L 0–27 vs IND)
+
+Two one-point games with Joe Milton: a win at Dallas and a loss at Arizona. Then the Eagles were shut out 27–0 at home by Indianapolis.
+
+**What changed:**
+- **Offense −2.0 → −2.2 (−0.2):** TE1 Dallas Goedert (shoulder) out.
+- **Defense −1.6 → −2.1 (−0.5):** MLB Jeremiah Trotter Jr. (concussion), CB Riq Woolen (quad) and fill-in CB Jonathan Jones (ankle) out, plus −0.2 in the results review.
+- **QB Milton held.**
+- **New total −6.6 → −7.3.**
+
 ## Week 11: vs Pittsburgh (W 19–16)
 
 Joe Milton managed the game (11/21, 141 yards), and Philadelphia won despite being out-gained by 41 yards. 1st string LB **Zack Baun (back)** went to IR, and 1st string WR **DeVonta Smith (hamstring)** returned. Before Thanksgiving, OLB **Arnold Ebiketie (oblique)** and CB **Jonathan Jones (ankle)** were ruled out.

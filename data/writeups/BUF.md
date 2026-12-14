@@ -1,3 +1,12 @@
+## Weeks 12–14: 2–1 (W 13–10 vs KC, L 24–26 at NE, W 40–37 at GB)
+
+A 13–10 grinder over Kansas City, an upset loss at New England as an 8.5-point favorite, and a 40–37 shootout win at Green Bay. Buffalo is still No. 2 on the board.
+
+**What changed:**
+- **Defense −0.5 → −0.6 (−0.1):** OLB Greg Rousseau (knee) out.
+- **QB Allen and offense held.**
+- **New total 7.2 → 7.1.**
+
 ## Week 11: vs Miami (W 26–9)
 
 A comfortable, expected win. Buffalo out-gained Miami by 220 yards even though Josh Allen threw 2 INT (27/45, 304 yards, 1 TD). Before Thanksgiving, 1st string CB **Christian Benford** (already priced) and OLB **Mike Danna** were ruled out.

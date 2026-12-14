@@ -1,3 +1,13 @@
+## Weeks 12–14: 0–2 (L 23–26 at HOU, bye, L 32–33 vs TB)
+
+Two close losses with Jacoby Brissett: a cover at Houston as a 6.5-point underdog, then a one-point home loss to Tampa Bay.
+
+**What changed:**
+- **Offense 0.5 → 0.2 (−0.3):** WR1 Rashod Bateman (illness) doubtful for Week 14.
+- **Defense −0.5 → −0.6 (−0.1):** OLB Trey Hendrickson (elbow) out.
+- **QB Brissett held.**
+- **New total −1.5 → −1.9.**
+
 ## Week 11: at Carolina (L 33–35)
 
 An unlucky loss. Baltimore out-gained Carolina by 43 yards but lost the turnover battle by three. Jacoby Brissett went 24/37 for 276 yards, 1 TD, 1 INT, and the offense scored 33.

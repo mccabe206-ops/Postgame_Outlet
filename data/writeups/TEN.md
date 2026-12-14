@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–2 (L 20–37 at JAX, W 27–20 vs WSH, L 24–31 at DET)
+
+Cam Ward keeps getting better. He was 27/36 for 253 yards with no interceptions at Jacksonville, then Tennessee beat Washington 27–20 and covered as a 9.5-point underdog at Detroit.
+
+**What changed:**
+- **QB Ward −1.0 → −0.7 (+0.3):** trending up.
+- **Offense −1.6 → −1.8 (−0.2):** LT Dan Moore Jr. out.
+- **Defense held at −2.0:** CB Cor'Dale Flott (neck) back, offsetting another injury.
+- **New total −4.6 → −4.5.**
+
 ## Week 11: at Dallas (L 30–51)
 
 Cam Ward was efficient (21/30, 248 yards, 2 TD, 0 INT) and the offense scored 30, but the defense allowed 51. 1st string CB **Cor'Dale Flott (neck)** is out. 1st string WR **Carnell Tate** returned from his shoulder injury, which offsets 1st string WR Wan'Dale Robinson going to IR.
@@ -183,7 +193,7 @@ all read below the line.
 
 ## Quarterback
 
-Cam Ward (−1.0) makes his share of mistakes, but he keeps showing starting-QB ability. He went 28/39 for 231 yards and 2 TD against Jacksonville. The 2025 No. 1 overall pick moves up 0.2.
+Cam Ward (−0.7) moves up 0.3. He went 27/36 for 253 yards with no interceptions at Jacksonville (81.4 QBR), and Tennessee covered in Weeks 13 and 14: a 27–20 win over Washington and a 24–31 loss at Detroit as a 9.5-point underdog. The 2025 No. 1 overall pick keeps showing starting-QB ability.
 
 ## What moved the number
 

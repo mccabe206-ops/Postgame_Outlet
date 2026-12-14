@@ -1,3 +1,12 @@
+## Weeks 12–14: 2–1 (W 35–10 at LAC, W 26–24 vs BUF, L 9–10 vs MIN)
+
+Tommy DeVito has New England playing above its rating. The Patriots won 35–10 at the Chargers, upset Buffalo as 8.5-point underdogs, and lost 9–10 to Minnesota. They covered all three.
+
+**What changed:**
+- **QB DeVito −3.5 → −3.0 (+0.5):** managing games well (17/22, 188 yards, 2 TD at the Chargers).
+- **Offense and defense held.**
+- **New total −4.2 → −3.7.**
+
 ## Week 11: bye
 
 New England had a bye. Tommy DeVito remains the starter while Drake Maye recovers.
@@ -202,7 +211,7 @@ structure are real even when the process is sloppy and the WR1 is gone.
 
 ## Quarterback
 
-Tommy DeVito (−3.5) is priced as the starter while Drake Maye (+3.0) recovers from the ankle injury he suffered on the opening drive in Munich. Maye is getting more tests, and the severity isn't known yet. DeVito has real NFL starts and looks okay at times, but he's a backup. Maye's +3.0 comes back the week he does.
+Tommy DeVito (−3.0) is priced as the starter while Drake Maye (+3.0) recovers from his ankle injury. DeVito has kept New England competitive: a 35–10 win at the Chargers (17/22, 188 yards, 2 TD), a 26–24 upset of Buffalo and a 9–10 loss to Minnesota, covering all three. He's up 0.5 since Week 11. Maye's +3.0 comes back the week he does.
 
 ## Quarterback: through Week 1 2026 (historical)
 

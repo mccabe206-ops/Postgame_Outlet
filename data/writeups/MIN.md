@@ -1,3 +1,13 @@
+## Weeks 12–14: 3–0 (W 28–14 vs ATL, W 30–17 vs CAR, W 10–9 at NE)
+
+Three straight wins since Kirk Cousins settled in, the last a 10–9 grinder at New England.
+
+**What changed:**
+- **QB Cousins 0.0 → 0.3 (+0.3):** settling into Kevin O'Connell's offense.
+- **Offense 0.0 → 0.2 (+0.2):** results review.
+- **Defense held.**
+- **New total 1.7 → 2.2.**
+
 ## Week 11: at San Francisco (L 10–35)
 
 Kirk Cousins went 26/38 for 235 yards with no TD and an INT. The yardage was close, but two turnovers made the score lopsided.
@@ -169,7 +179,7 @@ defense. Carson Wentz's Week 1–2 appearances remain historical context.
 
 ## Quarterback
 
-Kirk Cousins (0.0) is the projected starter after a deadline trade from Las Vegas. He knows Kevin O'Connell's offense and inherits Justin Jefferson and Jordan Addison; he's graded half a point below his Las Vegas number for the short prep. Kyler Murray (hamstring) is doubtful. Carson Wentz (−2.0) drops after an 8-of-25, 81-yard day against Buffalo.
+Kirk Cousins (+0.3) moves up 0.3. Since arriving in the deadline trade from Las Vegas, he's led Minnesota to three straight wins: 28–14 over Atlanta, 30–17 over Carolina and 10–9 at New England. He knows Kevin O'Connell's offense, and his efficiency has been strong on a small sample (74 dropbacks in Minnesota).
 
 ## What moved the number
 

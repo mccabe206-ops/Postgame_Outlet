@@ -23,6 +23,8 @@ home_off: -1.6
 home_def: -0.9
 home_total: -6.5
 hfa: 1.5
+final_score: NE 35, LAC 10
+model_result: loss
 ---
 ## Why the number
 Our number is **NE -1**, and the market is at **NE -3**. That's a 2-point lean to the Chargers, getting the full 3.

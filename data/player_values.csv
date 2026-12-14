@@ -1,0 +1,26 @@
+kind,key,value,note
+default,WR1,0.3,Top target on the team (targets rank); past calls: Evans 0.3, Higgins ~0.3
+default,WR2,0.2,Past calls: Waddle 0.2, DeVonta Smith 0.2, Wan'Dale Robinson 0.2
+default,WR3,0.1,Third receiver / slot
+default,TE1,0.2,Starting TE; stars get an override (Bowers 0.5)
+default,RB1,0.1,Lead back; replaceable unless overridden
+default,LT,0.2,Blind-side tackle; past calls: Kelvin Banks 0.2
+default,OL,0.1,Other starting linemen (RT/G/C); stars get an override (Nelson 0.3)
+default,EDGE,0.1,Starting edge rusher (DE/OLB on the edge); stars get an override (Hunter 0.3)
+default,DT,0.1,Starting interior DL; past calls: Madubuike 0.2 (override), Reed 0.1
+default,LB1,0.2,Top-snap linebacker (green dot); past calls: Cashman 0.2, Okereke 0.2, Baun 0.2
+default,LB,0.1,Other starting linebackers
+default,CB,0.1,Starting corner; past calls: Ward 0.1, Davis 0.1, Rodgers 0.1, D.J. Reed 0.2 (override)
+default,S,0.1,Starting safety; past calls: Winfield 0.2 (override), Elliott 0.1
+default,EFFECTIVE,0.1,A backup already starting for an injured starter; losing him means the 3rd string plays
+rule,cluster,0.1,Extra when 2+ starters in the same unit (OL / DL / LB / DB / WR) are likely out
+player,LV|Brock Bowers,0.5,Sean's call (Wk11-12)
+player,JAX|Parker Washington,0.5,Sean's call (Wk12): JAX Off -0.5
+player,SF|Mike Evans,0.3,Sean's pre-set
+player,HOU|Danielle Hunter,0.3,Sean's call
+player,SEA|Quenton Nelson,0.3,Sean's call (Wk9)
+player,BAL|Nnamdi Madubuike,0.2,Past call
+player,TB|Antoine Winfield Jr.,0.2,Past call
+player,DET|D.J. Reed,0.2,Past call
+player,NYJ|T'Vondre Sweat,0.2,Past call
+player,CIN|Tee Higgins,0.3,Proposed (WR1b next to Chase)

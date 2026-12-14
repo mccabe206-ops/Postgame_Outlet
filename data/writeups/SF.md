@@ -1,3 +1,13 @@
+## Weeks 12–14: 3–0 (W 20–17 vs SEA, W 33–23 at NYG, W 27–12 vs LAR)
+
+San Francisco won with Mac Jones while Brock Purdy's ankle healed, then won both games after he returned, covering all three. The 49ers are 12–1 and first in EPA per play on offense.
+
+**What changed:**
+- **QB Purdy 5.0 → 5.5 (+0.5).**
+- **Offense 1.0 → 1.5 (+0.5):** WR Mike Evans (Achilles tendinitis) playing, and the offense is humming with Purdy back.
+- **Defense held.**
+- **New total 7.4 → 8.4.**
+
 ## Week 12: vs Seattle (game-day)
 
 **Mike Evans is expected to play** for the first time since early October, per Adam Schefter. He's Questionable with Achilles tendinitis but practiced on a limited basis Thursday and Friday. With Mac Jones starting for Brock Purdy, a healthy Evans matters even more. If he's inactive, the offense goes back to +1.0.
@@ -229,7 +239,7 @@ confidence.
 
 ## Quarterback
 
-Brock Purdy (5.0) returns from his left ankle sprain to start against the Giants. He was a full participant Friday, and Kyle Shanahan cleared him. He didn't travel with the team because his second child was being born, so he's flying in separately; Mac Jones (−2.0) starts if Purdy doesn't make it.
+Brock Purdy (+5.5) is back to full strength. San Francisco has won both games since he returned from his left ankle sprain, 33–23 at the Giants and 27–12 over the Rams, and the 49ers rank first in EPA per play on offense. He moves up 0.5. Mac Jones (−2.0) is one of the league's better backups.
 
 ## Quarterback: through Week 1 2026 (historical)
 

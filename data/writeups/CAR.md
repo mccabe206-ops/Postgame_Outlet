@@ -1,3 +1,13 @@
+## Weeks 12–14: 2–1 (W 38–20 at TB, L 17–30 at MIN, W 52–35 vs NO)
+
+Bryce Young was excellent at Tampa Bay (22/29, 304 yards, 2 TD, 86.5 QBR), and Carolina put up 52 on New Orleans in Week 14.
+
+**What changed:**
+- **QB Young 1.3 → 1.5 (+0.2).**
+- **Defense −1.0 → −0.8 (+0.2):** LB Bobby Okereke (foot) and CB Will Lee III (hamstring) back, partly offset by OLB Patrick Jones II (ankle) out.
+- **Offense held.**
+- **New total −0.3 → 0.1.**
+
 ## Week 11: vs Baltimore (W 35–33)
 
 A fortunate win. Carolina was out-gained by 43 yards and won the turnover battle by three. Bryce Young went 22/30 for 254 yards, 2 TD, 1 INT.
@@ -166,7 +176,7 @@ are trending up, while the defense is now the drag.
 
 ## Quarterback
 
-Bryce Young (+1.3) is up 0.3 after his best game in weeks against Denver's elite defense: 28/39 for 276 yards and 3 TD (84.6 QBR) in a five-point loss.
+Bryce Young (+1.5) moves up 0.2. He was 22/29 for 304 yards and 2 TD (86.5 QBR) in the 38–20 win at Tampa Bay, and Carolina put up 52 on New Orleans in Week 14. His EPA per dropback (+0.062) ranks among the better marks in the league.
 
 ## What moved the number
 

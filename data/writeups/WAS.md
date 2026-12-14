@@ -1,3 +1,13 @@
+## Week 14 review: vs Houston (W 22–19)
+
+Washington beat Houston outright as a 3-point underdog, its third win in four games. Over that stretch it won at Arizona 27–17, lost at Tennessee 20–27, and beat Houston. This is a better football team than it was in October. Over the last four games the offense ranks 13th in EPA per play (20th for the season), and the defense ranks 15th. Washington is 8–5 against the spread.
+
+**What changed:**
+- **QB Daniels +1.5 → +1.7 (+0.2).**
+- **Offense −1.7 → −1.0 (+0.7):** playing better football. This is set with WR1 Antonio Williams (knee) still out; he gets added back on top when he returns.
+- **Defense −1.4 → −1.0 (+0.4):** solid for a month. DE Charles Omenihu (calf) is still out.
+- **New total −1.6 → −0.3.**
+
 ## Week 11: vs Cincinnati (W 22–20)
 
 A lucky win on the scoreboard: Washington was out-gained by 116 yards and won as a 6.5-point underdog. Jayden Daniels went 23/35 for 289 yards. The defense has been playing better, and it held Joe Burrow to 20 points.
@@ -189,9 +199,7 @@ and an offense that just lost its best receiver for the season.
 
 ## Quarterback
 
-Jayden Daniels (+1.5) is the selected quarterback, back from a dislocated left (non-throwing) elbow since
-Week 5. The full restore to +2.0 is on hold. His Week 6 box score at San Francisco was clean, but on film
-he didn't look like himself. Marcus Mariota (right MCL sprain, no IR) is QB2 at −2.0.
+Jayden Daniels (+1.7) moves up 0.2. Washington has won three of its last four, beating Houston 22–19 as a 3-point underdog in Week 14, and the offense ranks 13th in EPA per play over that stretch. He's done it without WR Terry McLaurin (knee, season) and, in Week 14, WR1 Antonio Williams (knee). The full restore to +2.0 for his elbow is still on hold.
 
 ## What moved the number
 

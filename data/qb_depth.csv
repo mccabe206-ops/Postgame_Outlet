@@ -1,12 +1,13 @@
 team,string,qb_name,value,notes,age,exp
 Minnesota Vikings,4,Max Brosmer,-5.0,"Practice squad; QB3 after McCarthy trade 9/28 — value placeholder, verify",25,2
-Atlanta Falcons,2,Andy Dalton,-2.5,"QB2 behind Penix (Tua released; Sean 12/6). Named the starter if Penix (back) can't go. 39-year-old vet, backup band",39,16
+Atlanta Falcons,1,Andy Dalton,-2.5,"QB1 Wk14+ (Penix IR 12/9, Grade 2 left AC sprain, earliest Wk18). 39-year-old vet, backup band; 23/40 253 1TD 2INT in relief at DET",39,16
+Atlanta Falcons,2,Michael Penix Jr.,-1.0,"QB1 when healthy; IR 12/9 (left shoulder AC sprain, no surgery), earliest Wk18. Restore -1.0 on return",26,3
 Indianapolis Colts,2,Riley Leonard,-5.5,Rookie; QB2 after Daniel Jones release 11/27 (Richardson promoted to QB1),,
 Kansas City Chiefs,2,Justin Fields,-1.5,Former starter | Band re-grade 9/29 (-2.5->-1.5): backup band now -1.5..-4.0 (Sean: backups were underrated),27,5
 Cincinnati Bengals,2,Joe Flacco,-2.0,Proven veteran | Band re-grade 9/29 (-3.0->-2.0): backup band now -1.5..-4.0 (Sean: backups were underrated),41,18
 Washington Commanders,2,Marcus Mariota,-2.0,"INJURED (right MCL sprain, no IR) — back to QB2 behind Daniels (restored Wk5); was Wk1-4 fill-in starter",,
 San Francisco 49ers,2,Mac Jones,-2.0,QB2; started Wk12 while Purdy was out (ankle). Also listed Questionable Wk13 (ankle),26,4
-Cleveland Browns,2,Deshaun Watson,-1.5,"INJURED — knee, OUT Wk13 (11/30); QB1 at -1.5 on return; Shedeur Sanders QB1 -2.2 meanwhile",,
+Cleveland Browns,2,Deshaun Watson,-1.5,"OUT FOR SEASON — torn ACL (IR). Was QB1 at -1.5; Shedeur Sanders (-1.0) is QB1 (Sean 12/14)",,
 New York Giants,2,Jaxson Dart,-0.5,"INJURED (left knee surgery, meniscus) — IR, out at least rest of regular season (AP); McCarthy (ratings QB1, -3.0) starting Wk7; restore Dart if/when he returns",23,1
 Baltimore Ravens,3,Lamar Jackson,4.0,"INJURED — IR (right thumb fracture-dislocation, surgery 11/2026), likely out for season; Brissett QB1 (-2.0) from 11/12",,
 Carolina Panthers,2,Kenny Pickett,-3.0,Former 1st-rounder | Band re-grade 9/29 (-3.5->-3.0): backup band now -1.5..-4.0 (Sean: backups were underrated),28,4
@@ -37,7 +38,7 @@ Dallas Cowboys,3,Sam Howell,-4.5,Has starting experience,,
 Philadelphia Eagles,4,Cole Payton,-5.5,"Rookie — QB3 behind Milton + McKee (Dalton cut ~10/13); value placeholder, verify",,
 Chicago Bears,3,Tyson Bagent,-1.5,Benched in Wk5 (L 7-31 at GB: 87 yds/2 INT); rated equal to Keenum (Sean 10/13),,
 New Orleans Saints,3,Zach Wilson,-5.0,Former #2 overall,,
-Arizona Cardinals,2,Carson Beck,-3.5,"QB1 when healthy; back spasms, out Wk12 (LaFleur: could return Wk13). Josh Johnson QB1 -5.0 meanwhile",,
+Arizona Cardinals,2,Carson Beck,-4.5,"Back spasms; LaFleur: high probability back after Wk14 bye, Wk15 starter not named. -3.5->-4.5 (Sean 12/14): old grade was 100% draft pedigree; 2026 tape 23 dropbacks -0.588 EPA, 21.7% sack rate. Level with Slovis, so the Wk15 line doesn't depend on who starts",,
 Baltimore Ravens,4,Tyler Huntley,-1.5,"INJURED — turf toe (Wk8), doubtful TNF, could miss 4+ wks; restore as QB1 at -1.5 when healthy",,
 New York Giants,3,Jameis Winston,-3.5,"Benched for McCarthy Wk7 (Harbaugh); Wk6 34.9 PFF, 2 INT, 4 sacks, benched Q4 vs NO",,
 Cleveland Browns,3,Dillon Gabriel,-5.0,Rookie,,

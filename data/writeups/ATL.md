@@ -1,3 +1,13 @@
+## Weeks 12–14: 0–3 (L 14–28 at MIN, L 12–20 vs DET, L 13–27 at CLE)
+
+Three losses, and Michael Penix Jr. is gone until Week 18 at the earliest with a Grade 2 AC sprain in his throwing shoulder. Andy Dalton was solid in his first start (23/41, 250 yards, 2 TD, 0 INT), but Atlanta lost 13–27 at Cleveland.
+
+**What changed:**
+- **QB Penix (−1.0) → Dalton (−3.0):** Penix on IR; Dalton, 39, starts the rest of the way.
+- **Defense −1.3 → −1.5 (−0.2):** NB Billy Bowman Jr. (hamstring) out and DT Da'Shawn Hand (quad) on IR.
+- **Offense held.**
+- **New total −1.5 → −3.7.**
+
 ## Week 11: bye
 
 Atlanta had a bye. No new injuries changed the rating.
@@ -190,8 +200,7 @@ and the defense's pass rush is thinned through the first half.
 
 ## Quarterback
 
-
-Michael Penix Jr. (−1.0) is the starter. The Week 8 cut was mostly one game in torrential rain. Over the full season (55.9 QBR, 90.9 passer rating) he grades closer to −1.0.
+Andy Dalton (−3.0) starts the rest of the way. Michael Penix Jr. (−1.0) went on injured reserve on Dec. 9 with a Grade 2 AC joint sprain in his left (throwing) shoulder; he doesn't need surgery, and the earliest he can return is Week 18. Dalton, 39, was solid in his first start at Cleveland (23/41, 250 yards, 2 TD, 0 INT), but Atlanta lost 13–27, and he moved down 0.5.
 
 ## What moved the number
 

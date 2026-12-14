@@ -23,6 +23,8 @@ home_off: 0.8
 home_def: -0.6
 home_total: 5.2
 hfa: 1.5
+final_score: NO 9, CIN 19
+model_result: loss
 ---
 ## Why the number
 Our number is **CIN -9**, and the market is at **CIN -9.5**. No real disagreement.

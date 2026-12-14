@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–1 (L 30–34 vs NYG, bye, W 27–0 at PHI)
+
+Anthony Richardson Sr. took over after Daniel Jones was released. The Colts lost a 30–34 shootout to the Giants, then shut out Philadelphia 27–0 on the road as 3-point underdogs.
+
+**What changed:**
+- **QB Richardson −2.0 → −1.5 (+0.5):** the arm and legs are giving the offense a ceiling.
+- **Defense −2.0 → −2.1 (−0.1):** DE Arden Key (ankle) out.
+- **Offense held.**
+- **New total −4.3 → −3.9.**
+
 ## Week 11: at Houston (L 3–26)
 
 Daniel Jones went 12/27 for 144 yards with an interception (14.1 QBR), and the Colts were out-gained by 187 yards. On Nov. 27 Indianapolis released Jones and named **Anthony Richardson Sr.** the starter. 1st string CB **Sauce Gardner**, CB **Taylor-Britt** and 1st string LT **Bernhard Raimann** were all full participants this week and are expected back.
@@ -207,7 +217,7 @@ skill group is above average, but Week 1 pulled the quarterback and defense belo
 
 ## Quarterback
 
-Anthony Richardson Sr. (−2.0) is the starter after the Colts released Daniel Jones on Nov. 27. It's an even swap at the same price. Richardson hasn't started since 2024, and his accuracy is the question, but his arm and legs give the offense a ceiling Jones didn't (Jones had a 14.1 QBR in the 3–26 loss at Houston). Rookie Riley Leonard (−5.5) is the backup.
+Anthony Richardson Sr. (−1.5) moves up 0.5. He took over after the Colts released Daniel Jones on Nov. 27, and Indianapolis shut out Philadelphia 27–0 on the road in Week 14. Accuracy is still the question, but his arm and legs give the offense a ceiling. Rookie Riley Leonard (−5.5) is the backup.
 
 ## Quarterback: through Week 1 2026 (historical)
 

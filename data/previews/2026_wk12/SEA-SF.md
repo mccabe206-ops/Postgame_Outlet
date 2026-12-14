@@ -23,6 +23,8 @@ home_off: 1.0
 home_def: 1.4
 home_total: 0.4
 hfa: 1.5
+final_score: SEA 17, SF 20
+model_result: win
 ---
 ## Why the number
 Our number is **SEA -1**, and the market is at **SEA -1.5**. That's in line with the market. The line has already swung more than 4 points on the Purdy news.

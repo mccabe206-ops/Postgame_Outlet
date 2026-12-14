@@ -1,3 +1,13 @@
+## Weeks 12–14: 0–3 (L 12–23 vs NYJ, L 10–41 at DEN, L 23–29 vs CHI)
+
+Kyle McCord's first two games of the stretch were the low point of the season: a 12–23 loss to the Jets (18.5 QBR) and a 10–41 loss at Denver, out-gained by 220 yards. Then Miami gave 11–2 Chicago all it wanted and covered as a 16.5-point underdog.
+
+**What changed:**
+- **Offense −1.6 → −1.8 (−0.2):** RT Austin Jackson (elbow/knee) and RB Ollie Gordon II (ankle) doubtful.
+- **Defense −1.6 → −1.8 (−0.2):** OLB Trey Moore (ankle) doubtful; NB Chris Johnson (shoulder) on IR.
+- **QB McCord held at −3.5:** down 0.3 in the results review, back up 0.3 after the Chicago game.
+- **New total −6.7 → −7.1.**
+
 ## Week 11: at Buffalo (L 9–26)
 
 Kyle McCord had a rough day in Buffalo: 12/33 for 102 yards and an INT. Miami was out-gained by 220 yards. 1st string CB **JuJu Brents (neck)** is out.
@@ -172,7 +182,7 @@ Miami grades near the floor on all three lines — the aftermath of a roster tea
 
 ## Quarterback
 
-Kyle McCord (−3.5) held his own in his first NFL start: 17/32, 209 yards, no turnovers, and a two-point loss at Indianapolis. He showed he belongs in the league as a backup, so he moves off the bottom of the board. Malik Willis (core muscle, IR) can't return before Dec. 13; he starts again at −1.5 when he's back.
+Kyle McCord (−3.5) starts while Malik Willis (core muscle, IR) works his way back. McCord ranks last of 41 qualified QBs in EPA per dropback, but Miami covered as a 16.5-point underdog against Chicago (23–29). He went down 0.3 in the results review and back up 0.3 after that game. Willis starts again at −1.5 when he's activated.
 
 ## Quarterback: through Week 1 2026 (historical)
 

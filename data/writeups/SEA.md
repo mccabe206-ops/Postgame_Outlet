@@ -1,3 +1,13 @@
+## Weeks 12–14: 2–1 (L 17–20 at SF, W 36–10 vs DAL, W 38–10 vs NYG)
+
+Sam Darnold came back from his quad and rib injuries, and after a close loss at San Francisco, Seattle won its next two by a combined 54 points.
+
+**What changed:**
+- **QB Lock (0.0) → Darnold (+1.5):** Darnold back as the starter at 1.3, then moved up 0.2.
+- **Offense 0.2 → 0.1 (−0.1):** RT Abraham Lucas (ankle) out.
+- **Defense 2.8 → 2.7 (−0.1):** DT Jarran Reed (toe) doubtful.
+- **New total 3.0 → 4.3.**
+
 ## Week 12: at San Francisco (game-day)
 
 **Sam Darnold is back.** He came off the injury report Friday after missing two games (quad, cracked rib), and Adam Schefter reports he starts today. Drew Lock won both of his starts, but Darnold is the better quarterback.
@@ -215,7 +225,7 @@ into the season.
 
 ## Quarterback
 
-Sam Darnold (1.3) is back as the starter after missing two games with a quad injury and a cracked rib. He came off the injury report Friday. Drew Lock (0.0) won both of his starts and goes back to being one of the league's better backups.
+Sam Darnold (+1.5) moves up 0.2. Since coming back from his quad and rib injuries, he's led wins of 36–10 over Dallas and 38–10 over the Giants. Seattle's defense (+2.7, the best-rated unit on the board) is still the engine. Drew Lock (0.0) is one of the league's better backups.
 
 ## Week 1 rating notes (historical)
 

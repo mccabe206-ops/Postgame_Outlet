@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–2 (W 26–13 vs GB, L 10–17 vs KC, L 12–27 at SF)
+
+A good win over Green Bay, then 10 and 12 points in losses to Kansas City and San Francisco.
+
+**What changed:**
+- **QB Stafford 3.8 → 3.5 (−0.3).**
+- **Offense 0.6 → 0.7 (+0.1):** LG Steve Avila (hamstring) back.
+- **Defense 0.2 → −0.2 (−0.4):** LB1 Omar Speights (knee) out, NB Josh Wallace (hamstring) doubtful, and SS Kam Curl (toe) limited.
+- **New total 4.6 → 4.0.**
+
 ## Week 11: bye
 
 The Rams had a bye. Before their Week 12 game against Green Bay, OL **Coleman Shelton (hamstring)** and TE **Terrance Ferguson (ankle/hamstring)** were ruled out, joining 1st string C Steve Avila (already priced).
@@ -232,7 +242,7 @@ Garrett loss move the number.
 
 ## Quarterback
 
-Matthew Stafford (+3.8) is the starter, down 0.7 in the Week 10 review. His season QBR (63.3) and passer rating (93.2) rank mid-pack among this week's starters, and his 8 interceptions are tied for third-most. The grade still credits his track record, so he sits just above Caleb Williams and just below Patrick Mahomes. He's now working without both Puka Nacua (knee, IR) and Davante Adams (hamstring, IR).
+Matthew Stafford (+3.5) drops 0.3. The Rams scored 10 against Kansas City and 12 at San Francisco in back-to-back losses. His season EPA per dropback (+0.066) ranks 20th of 50, mid-pack, and the grade still leans on his track record.
 
 ## What moved the number
 

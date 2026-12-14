@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–2 (L 10–13 at BUF, W 17–10 at LAR, L 20–30 at CIN)
+
+Three road games and 47 total points. The defense allowed 13, 10 and 30, but the offense hasn't looked like itself.
+
+**What changed:**
+- **QB Mahomes 4.3 → 4.0 (−0.3):** 16/29 for 174 yards at Buffalo, and a quiet stretch overall.
+- **Offense 0.3 → 0.5 (+0.2):** RB Kenneth Walker III (groin) back.
+- **Defense held.**
+- **New total 4.9 → 4.8.**
+
 ## Week 11: vs Arizona (W 34–7)
 
 Patrick Mahomes went 27/39 for 324 yards and 3 TD, and Kansas City out-gained Arizona by 230 yards. It was the result you'd expect against a 40-year-old backup QB. 1st string RB Kenneth Walker III (groin) sat again, as priced.
@@ -168,7 +178,7 @@ Mahomes' knee looks fine.
 
 ## Quarterback
 
-Patrick Mahomes (+4.3) has strung together two straight dominant games, including 348 yards, 5 TD and 0 INT at Atlanta without Kenneth Walker III. He moves up 0.3. He's still graded below the elite tier because his availability risk is priced in.
+Patrick Mahomes (+4.0) drops 0.3. Kansas City has scored 47 points in its last three games, including a 10–13 loss at Buffalo (16/29, 174 yards) and a 20–30 loss at Cincinnati. He's still graded in the top tier because of what he's capable of, but the recent production hasn't matched it.
 
 ## What moved the number
 

@@ -23,6 +23,8 @@ home_off: 0.7
 home_def: 0.3
 home_total: 2.8
 hfa: 1.5
+final_score: BAL 23, HOU 26
+model_result: win
 ---
 ## Why the number
 Our number is **HOU -6**, and the market is at **HOU -6.5**. We're essentially in line with the market.

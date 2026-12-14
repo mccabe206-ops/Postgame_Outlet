@@ -23,6 +23,8 @@ home_off: 0.1
 home_def: 1.2
 home_total: 5.5
 hfa: 1.5
+final_score: TEN 20, JAX 37
+model_result: loss
 ---
 ## Why the number
 Our number is **JAX -11.5**, and the market is at **JAX -14**. That's a 2.5-point lean to Tennessee.

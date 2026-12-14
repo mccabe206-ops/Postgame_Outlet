@@ -1,3 +1,11 @@
+## Weeks 12–14: 0–2 (L 38–39 vs PHI, L 10–36 at SEA, bye)
+
+A one-point home loss to Philadelphia as a 9.5-point favorite, then a 26-point loss at Seattle. Dallas has the offense to score with anyone, but the defense can't get stops.
+
+**What changed:**
+- **Nothing. QB Prescott, offense and defense held.**
+- **Total stays 1.3.**
+
 ## Week 11: vs Tennessee (W 51–30)
 
 Dak Prescott was nearly perfect: 28/33, 325 yards, 4 TD, 0 INT, a 96.7 QBR. Dallas out-gained Tennessee by 134 yards. The defense still gave up 30.

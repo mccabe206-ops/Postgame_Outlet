@@ -1,3 +1,13 @@
+## Weeks 12–14: 3–0 (W 39–35 at DET, W 27–9 vs JAX, W 29–23 at MIA)
+
+Eight straight wins, and Chicago is 11–2. Caleb Williams threw for 345 yards with no interceptions in the 39–35 win at Detroit while playing through a finger ligament injury. The Bears didn't cover at Miami, winning by 6 as a 16.5-point favorite.
+
+**What changed:**
+- **QB Williams 3.5 → 4.0 (+0.5).**
+- **Offense 1.2 → 1.0 (−0.2):** TE1 Colston Loveland (knee) out.
+- **Defense 0.5 → 0.7 (+0.2):** held Jacksonville to 9.
+- **New total 5.2 → 5.7.**
+
 ## Week 11: vs New Orleans (W 21–13)
 
 A workmanlike win, but the yardage was dead even and New Orleans covered the 11.5. Caleb Williams went 15/23 for 181 yards, 2 TD, 1 INT. Before Thanksgiving, 1st string S **Elijah Hicks (concussion)** was ruled out, along with 1st string CB Kyler Gordon (already priced).
@@ -210,7 +220,7 @@ offensive showing. The defense remains below average.
 
 ## Quarterback
 
-Caleb Williams (+3.5) ranks sixth in the season composite (76.9 QBR). He threw four interceptions in the 27–24 win over Tampa Bay but still moved the offense (279 yards, 2 TD), and one game isn't enough to move him. Chicago is on bye.
+Caleb Williams (+4.0) moves up 0.5. He's playing through a right middle-finger ligament injury that he expects to linger for four to six weeks, and Chicago has won eight straight. He threw for 345 yards and 2 TD with no interceptions in the 39–35 win at Detroit (81.6 QBR), and his EPA per dropback ranks 12th of 50 qualifiers.
 
 ## What moved the number
 

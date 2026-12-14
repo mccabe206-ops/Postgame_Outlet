@@ -1,70 +1,70 @@
 {
   "season_year": 2026,
-  "through_week": 11,
-  "generated": "2026-11-27T17:47Z",
+  "through_week": 13,
+  "generated": "2026-12-14T18:26Z",
   "season_record": {
     "mine": {
       "open": {
-        "win": 31,
-        "loss": 24,
+        "win": 36,
+        "loss": 28,
         "push": 0,
         "np": 0
       },
       "close": {
-        "win": 31,
-        "loss": 23,
+        "win": 36,
+        "loss": 27,
         "push": 1,
         "np": 0
       },
       "pick": {
-        "win": 6,
-        "loss": 4,
+        "win": 11,
+        "loss": 9,
         "push": 0,
         "np": 0
       }
     },
     "model": {
       "open": {
-        "win": 84,
-        "loss": 67,
+        "win": 103,
+        "loss": 76,
         "push": 0,
-        "np": 12
+        "np": 14
       },
       "close": {
-        "win": 73,
-        "loss": 76,
-        "push": 4,
-        "np": 10
+        "win": 85,
+        "loss": 91,
+        "push": 5,
+        "np": 12
       },
       "pick": {
-        "win": 4,
-        "loss": 8,
+        "win": 7,
+        "loss": 15,
         "push": 0,
-        "np": 1
+        "np": 2
       }
     },
     "top5": {
       "open": {
-        "win": 31,
-        "loss": 24,
+        "win": 39,
+        "loss": 26,
         "push": 0,
         "np": 0
       },
       "close": {
-        "win": 27,
-        "loss": 27,
-        "push": 1,
+        "win": 30,
+        "loss": 33,
+        "push": 2,
         "np": 0
       },
       "pick": {
-        "win": 2,
-        "loss": 3,
+        "win": 3,
+        "loss": 7,
         "push": 0,
         "np": 0
       }
     }
   },
-  "season_points": 90.5,
+  "season_points": 102.5,
   "weeks": [
     {
       "week": 1,
@@ -1854,6 +1854,332 @@
           "at": "at",
           "line": 4.5,
           "score": "21-31",
+          "result": "loss",
+          "edge": 2.5
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "mine": {
+        "open": {
+          "win": 1,
+          "loss": 3,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 1,
+          "loss": 3,
+          "push": 0,
+          "np": 0
+        },
+        "pick": {
+          "win": 1,
+          "loss": 4,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "model": {
+        "open": {
+          "win": 11,
+          "loss": 3,
+          "push": 0,
+          "np": 2
+        },
+        "close": {
+          "win": 7,
+          "loss": 7,
+          "push": 1,
+          "np": 1
+        },
+        "pick": {
+          "win": 3,
+          "loss": 7,
+          "push": 0,
+          "np": 1
+        }
+      },
+      "top5": {
+        "open": {
+          "win": 4,
+          "loss": 1,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 2,
+          "loss": 2,
+          "push": 1,
+          "np": 0
+        },
+        "pick": {
+          "win": 1,
+          "loss": 4,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "mine_points": 2,
+      "mine_picks": [
+        {
+          "team": "NO",
+          "opp": "CIN",
+          "at": "at",
+          "line": 8.5,
+          "score": "9-19",
+          "result": "loss",
+          "confidence": 5,
+          "points": 0
+        },
+        {
+          "team": "SEA",
+          "opp": "SF",
+          "at": "at",
+          "line": -1.5,
+          "score": "17-20",
+          "result": "loss",
+          "confidence": 4,
+          "points": 0
+        },
+        {
+          "team": "TEN",
+          "opp": "JAX",
+          "at": "at",
+          "line": 13.5,
+          "score": "20-37",
+          "result": "loss",
+          "confidence": 3,
+          "points": 0
+        },
+        {
+          "team": "LV",
+          "opp": "CLE",
+          "at": "at",
+          "line": 6.5,
+          "score": "16-13",
+          "result": "win",
+          "confidence": 2,
+          "points": 2
+        },
+        {
+          "team": "TB",
+          "opp": "CAR",
+          "at": "vs",
+          "line": null,
+          "score": "20-38",
+          "result": null,
+          "confidence": 1,
+          "points": 0
+        }
+      ],
+      "top5_plays": [
+        {
+          "team": "PIT",
+          "opp": "DEN",
+          "at": "vs",
+          "line": 4.5,
+          "score": "27-5",
+          "result": "win",
+          "edge": 3.0
+        },
+        {
+          "team": "MIA",
+          "opp": "NYJ",
+          "at": "vs",
+          "line": 6.5,
+          "score": "12-23",
+          "result": "loss",
+          "edge": 3.0
+        },
+        {
+          "team": "IND",
+          "opp": "NYG",
+          "at": "vs",
+          "line": 3.5,
+          "score": "30-34",
+          "result": "loss",
+          "edge": 2.5
+        },
+        {
+          "team": "LAR",
+          "opp": "GB",
+          "at": "vs",
+          "line": -2.5,
+          "score": "26-13",
+          "result": "win",
+          "edge": 2.0
+        },
+        {
+          "team": "BUF",
+          "opp": "KC",
+          "at": "vs",
+          "line": -3.0,
+          "score": "13-10",
+          "result": "push",
+          "edge": 2.0
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "mine": {
+        "open": {
+          "win": 4,
+          "loss": 1,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 4,
+          "loss": 1,
+          "push": 0,
+          "np": 0
+        },
+        "pick": {
+          "win": 4,
+          "loss": 1,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "model": {
+        "open": {
+          "win": 8,
+          "loss": 6,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 5,
+          "loss": 8,
+          "push": 0,
+          "np": 1
+        },
+        "pick": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "top5": {
+        "open": {
+          "win": 4,
+          "loss": 1,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 1,
+          "loss": 4,
+          "push": 0,
+          "np": 0
+        },
+        "pick": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "mine_points": 10,
+      "mine_picks": [
+        {
+          "team": "NYG",
+          "opp": "SF",
+          "at": "vs",
+          "line": 7.0,
+          "score": "23-33",
+          "result": "loss",
+          "confidence": 5,
+          "points": 0
+        },
+        {
+          "team": "CLE",
+          "opp": "CIN",
+          "at": "vs",
+          "line": 7.0,
+          "score": "27-10",
+          "result": "win",
+          "confidence": 4,
+          "points": 4
+        },
+        {
+          "team": "PIT",
+          "opp": "HOU",
+          "at": "vs",
+          "line": 2.5,
+          "score": "13-10",
+          "result": "win",
+          "confidence": 3,
+          "points": 3
+        },
+        {
+          "team": "CHI",
+          "opp": "JAX",
+          "at": "vs",
+          "line": -3.0,
+          "score": "27-9",
+          "result": "win",
+          "confidence": 2,
+          "points": 2
+        },
+        {
+          "team": "TEN",
+          "opp": "WSH",
+          "at": "vs",
+          "line": 3.5,
+          "score": "27-20",
+          "result": "win",
+          "confidence": 1,
+          "points": 1
+        }
+      ],
+      "top5_plays": [
+        {
+          "team": "MIA",
+          "opp": "DEN",
+          "at": "at",
+          "line": 16.5,
+          "score": "10-41",
+          "result": "loss",
+          "edge": 6.5
+        },
+        {
+          "team": "ATL",
+          "opp": "DET",
+          "at": "vs",
+          "line": 6.5,
+          "score": "12-20",
+          "result": "loss",
+          "edge": 4.5
+        },
+        {
+          "team": "LAR",
+          "opp": "KC",
+          "at": "vs",
+          "line": 1.5,
+          "score": "10-17",
+          "result": "loss",
+          "edge": 3.0
+        },
+        {
+          "team": "ARI",
+          "opp": "PHI",
+          "at": "vs",
+          "line": 3.5,
+          "score": "39-38",
+          "result": "win",
+          "edge": 3.0
+        },
+        {
+          "team": "CAR",
+          "opp": "MIN",
+          "at": "at",
+          "line": 6.5,
+          "score": "17-30",
           "result": "loss",
           "edge": 2.5
         }

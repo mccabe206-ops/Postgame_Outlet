@@ -1,3 +1,12 @@
+## Weeks 12–14: 1–2 (W 34–30 at IND, L 23–33 vs SF, L 10–38 at SEA)
+
+A 34–30 win at Indianapolis (J.J. McCarthy 13/22, 268 yards), then two losses to playoff teams, the second a 10–38 rout at Seattle.
+
+**What changed:**
+- **QB McCarthy −1.7 → −1.9 (−0.2).**
+- **Offense and defense held.**
+- **New total −1.7 → −1.9.**
+
 ## Week 11: vs Jacksonville (W 23–18)
 
 A fortunate win: New York was out-gained by 116 yards and won as a 6-point underdog. J.J. McCarthy went 18/38 for 173 yards and a TD with no turnovers. He still misses open throws, but his scrambling kept drives alive.
@@ -183,7 +192,7 @@ dangerous pass rush. Week 2 changed the quarterback component.
 
 ## Quarterback
 
-J.J. McCarthy (−1.7) moves up 0.3. He still misses open throws, but his scrambling keeps drives alive, and the Giants won 23–18 over Jacksonville despite being out-gained. It was his third straight solid start.
+J.J. McCarthy (−1.9) drops 0.2. After a 34–30 win at Indianapolis (13/22, 268 yards), the Giants lost 23–33 to San Francisco and 10–38 at Seattle. His scrambling keeps drives alive, but the misses on open throws keep showing up against good teams.
 
 ## What moved the number
 

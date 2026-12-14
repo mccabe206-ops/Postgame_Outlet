@@ -1,3 +1,13 @@
+## Weeks 12–14: 2–1 (L 13–16 vs LV, W 27–10 vs CIN, W 27–13 vs ATL)
+
+The season turned when Shedeur Sanders took over. Cleveland lost 13–16 to Las Vegas with Deshaun Watson, then beat Cincinnati 27–10 as a 7-point underdog and Atlanta 27–13, with Sanders going 30 of 33 against the Falcons. Watson tore his ACL and is out for the season.
+
+**What changed:**
+- **QB Watson (−1.5) → Sanders (−1.0):** Sanders starts the rest of the season, a half point above Watson.
+- **Offense −0.5 → −0.6 (−0.1):** RB Quinshon Judkins (concussion) out.
+- **Defense 0.3 → 0.5 (+0.2):** held Cincinnati to 10 and Atlanta to 13.
+- **New total −1.7 → −1.1.**
+
 ## Week 13: vs Cincinnati (pre-game)
 
 **Deshaun Watson is out** with a knee injury, so **Shedeur Sanders** makes his second start of the season. Cleveland lost 13–16 to Las Vegas in Week 12 despite out-gaining the Raiders by 102 yards, with Watson throwing for 270.
@@ -188,7 +198,7 @@ Cleveland grades poorly, and it is almost entirely the quarterback. The defense 
 
 ## Quarterback
 
-Shedeur Sanders (−2.2) starts in Week 13 with Deshaun Watson (−1.5) out with a knee injury. Sanders had a promising first start in Week 9 at New Orleans (297 yards, 2 TD, 0 INT). Watson goes back to QB1 at −1.5 when he's cleared.
+Shedeur Sanders (−1.0) is the Browns' starter for the rest of the season. Deshaun Watson (−1.5) tore his ACL and is on injured reserve. Sanders has earned the job. Cleveland is 2–1 straight up and 3–0 against the spread in his starts, including a 27–10 win over Cincinnati as a 7-point underdog. Against Atlanta he went 30 of 33 for 235 yards and a touchdown. He's been the better decision-maker of the two: no interceptions this season, and more EPA per dropback than Watson. The team also seems to play with more life around him. That's worth half a point more than Watson, but not a full point yet. He's only had about 100 dropbacks, his success rate is still low, and he takes too many sacks.
 
 ## Quarterback: through Week 1 2026 (historical)
 

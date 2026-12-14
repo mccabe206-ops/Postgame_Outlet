@@ -1,85 +1,259 @@
-season,week,team,player,position,string,priced,impact,swing_if_wrong,note,sleeper_ack
-2026,11,HOU,David Montgomery + Wyatt Teller,RB/G,1st,PLAYING,Off +0.2 restore,-0.2,Montgomery full practice Wed; Teller illness cleared,
-2026,11,HOU,Woody Marks,RB,2nd,OUT,none (backup),,Concussion; Ryans says unlikely,
-2026,11,HOU,Danielle Hunter,DE,1st,OUT,Def -0.3,0.3,Hamstring; DNP Wed,
-2026,11,IND,Sauce Gardner + Charvarius Ward,CB,1st,OUT,Def -0.3 (both),0.3,Calf + knee/shin; Steichen: both likely out,
-2026,11,IND,Bernhard Raimann,LT,1st,PLAYING,not in the number,-0.1,Concussion protocol on a short week,
-2026,11,NYJ,Geno Smith,QB,1st,PLAYING,QB Geno -0.5 (was Klubnik -4.0 until 11/20),-3.5,Ankle; full practice Fri 11/20; Glenn: starts if healthy,
-2026,11,NYJ,Omar Cooper Jr.,slot WR,1st,OUT,in Wk10 Off -0.9,,Ankle,
-2026,11,LV,Brock Bowers,TE,1st,OUT,Off -0.5,0.5,Ankle; day-to-day; Florio expects him to play,
-2026,11,TB,Baker Mayfield,QB,1st,PLAYING,not in the number,-3.0,Foot/ankle; walking boot over bye; Daniels -2.5 if he sits,
-2026,11,TEN,Wan'Dale Robinson,WR,1st,PLAYING,not in the number,-0.2,"Ankle; on IR, not yet activated - best guess he's activated and plays",Y
-2026,11,DAL,DaRon Bland,CB,1st,OUT,in DAL Def -2.0,,Ankle,
-2026,11,DAL,Tyler Booker,G,1st,OUT,in DAL Off,,Ankle,
-2026,11,MIA,Zeek Biggers,DT,1st,OUT,Def -0.1,,IR (meniscus),
-2026,11,HOU,Kamari Lassiter,CB,1st,PLAYING,not in the number,,Wrist; Questionable early in the week,
-2026,11,HOU,Jake Hummel,LB,2nd (starting for Al-Shaair),PLAYING,not in the number,,Groin; Questionable early in the week,
-2026,11,KC,Kenneth Walker III,RB,1st,OUT,already in KC Off (Emmett Johnson has been capable),,Groin; no change if he plays,
-2026,11,BAL,Nnamdi Madubuike,DT,1st,PLAYING,not in the number,,Hamstring; Questionable since Wk10,
-2026,11,CAR,Bobby Okereke,LB,1st,OUT,in CAR Def (Wk9 LB move),,Foot; restore to be set on return,
-2026,11,CAR,Will Lee III,CB,2nd (starting),OUT,in CAR Def (Wk9 move),,Hamstring,
-2026,11,BUF,Christian Benford + Dee Alford,CB,1st,PLAYING,not in the number,,Groin/head; Questionable early in the week,
-2026,11,BUF,Dorian Williams,LB,1st,PLAYING,not in the number,,Calf; Questionable early in the week,
-2026,11,NO,Pete Werner,LB,1st,PLAYING,not in the number,,Hamstring; Questionable early in the week,
-2026,11,CHI,Kyler Gordon,CB,1st,PLAYING,not in the number,,Shoulder; Questionable early in the week,
-2026,11,CHI,Malik Muhammad II,CB,1st,OUT,Def -0.1 (Wk9),0.1,Toe,
-2026,11,PIT,DeShon Elliott,S,1st,OUT,Def -0.1 (Wk10),0.1,Knee,
-2026,11,PHI,Zack Baun,LB,1st,PLAYING,not in the number,,Back; Questionable early in the week,
-2026,11,PHI,Jihaad Campbell,LB,1st,OUT,Def -0.1 (Wk9),0.1,Hamstring,
-2026,11,PHI,DeVonta Smith,WR,1st,OUT,in PHI Off,0.2,Hamstring; +0.2 pre-set on return,
-2026,11,TB,Yaya Diaby,DE,1st,OUT,in TB Def (rated on games without him),,MCL; Doubtful,
-2026,11,TB,Antoine Winfield Jr.,S,1st,OUT,in TB Def (rated on games without him),,Ankle; Questionable - upside if he plays,
-2026,11,DET,D.J. Reed,CB,1st,OUT,Def -0.2,0.2,Hip,
-2026,11,TEN,Anthony Hill Jr. + Cody Barton,LB,1st,OUT,Def -0.2 (both),0.2,Neck/concussion,
-2026,11,TEN,Carnell Tate,WR,1st,OUT,in TEN Off (with LG Skoronski),,Shoulder; rookie,
-2026,11,TEN,Tony Adams,S,1st,PLAYING,not in the number,,Concussion; Questionable early in the week,
-2026,11,DAL,P.J. Locke,S,1st,OUT,in DAL Def (secondary cluster),,Concussion,
-2026,11,DAL,Donovan Ezeiruaku,DE,1st,OUT,Def -0.1 (Wk10),0.1,Ankle,
-2026,11,NYJ,Jarvis Brownlee Jr.,CB,1st,PLAYING,not in the number,,Illness; Questionable early in the week,
-2026,11,LAC,Justin Eboigbe,DL,1st,PLAYING,not in the number,,Ankle; Questionable early in the week,
-2026,11,LAC,Ladd McConkey,WR,1st,OUT,in LAC Off (since Wk6),,Back; restore to be set on return,
-2026,11,LV,Kwity Paye,DE,1st,PLAYING,not in the number,,Neck; Questionable early in the week,
-2026,11,DEN,Jaylen Waddle,WR,1st,PLAYING,not in the number,-0.2,Concussion; targeting Nov 22 return (pre-set Off -0.2 if out),
-2026,11,DEN,Talanoa Hufanga,S,1st,PLAYING,not in the number,-0.1,Ankle (pre-set Def -0.1 if out),
-2026,11,DEN,Riley Moss,CB,1st,PLAYING,not in the number,,Concussion; Questionable early in the week,
-2026,11,DEN,Brandon Jones,S,1st,OUT,Def -0.1,0.1,Hamstring,
-2026,11,MIN,T.J. Hockenson + Jauan Jennings,TE/WR,1st,OUT,Off -0.2 (both),0.2,Wrist/calf; restores pending return,
-2026,11,MIN,Blake Cashman,LB,1st,OUT,Def -0.2,0.2,Concussion,
-2026,11,MIN,Tyrion Ingram-Dawkins,DE,1st,OUT,Def -0.1,0.1,Ankle,
-2026,11,MIN,Andrew Van Ginkel,LB,1st,PLAYING,not in the number,,Quadriceps; Questionable early in the week,
-2026,11,SF,Mike Evans,WR,1st,OUT,in SF Off,0.3,Achilles tendinitis; +0.3 pre-set on return,
-2026,11,SF,Renardo Green,CB,1st,PLAYING,not in the number,,Back; Questionable early in the week,
-2026,11,CIN,Oren Burks,LB,1st,PLAYING,not in the number,,Groin; Questionable early in the week,
-2026,12,ATL,Billy Bowman Jr. + DeMarcco Hellams,DB,1st,OUT,"not yet; we'd value it at about Def -0.2, which leaves our line at MIN -5 after rounding",,Hamstring / foot; ruled out,
-2026,12,BAL,Nnamdi Madubuike,DT,1st,OUT,"not yet; about Def -0.2, which leaves our line at HOU -6 after rounding",,Hamstring; ruled out again,
-2026,12,CAR,Patrick Jones II,DE,1st,OUT,"not yet; about Def -0.1, which leaves our line at TB -3.5",,Ankle; ruled out,
-2026,12,CAR,Bobby Okereke,LB,1st,OUT,in CAR Def (out since Wk9),0.1,Foot,
-2026,12,LAC,Daiyan Henley,LB,1st,OUT,"not yet; about Def -0.1, which leaves our line at NE -1",,Knee; ruled out,
-2026,12,LAC,Tarheeb Still + Tuli Tuipulotu + Dalvin Tomlinson,DB/DL,1st,PLAYING,not in the number,-0.2,Ankle / appendix / knee; Questionable,
-2026,12,LV,Adam Butler + Tonka Hemingway + Tim Keenan III,DT,1st-3rd,OUT,"not yet; about Def -0.3 for the whole DT room, which leaves our line at CLE -4.5 after rounding",,Concussion / upper body / knee; all ruled out,
-2026,12,LV,Brock Bowers,TE,1st,OUT,in LV Off (-0.5),0.5,Ankle; ruled out 11/29,Y
-2026,12,MIN,Isaiah Rodgers,CB,1st,OUT,"not yet; about Def -0.1, which leaves our line at MIN -5",,Quadriceps; ruled out,
-2026,12,MIN,Harrison Smith + Blake Cashman,DB/LB,1st,PLAYING,not in the number,-0.2,Thigh / back; Questionable,
-2026,12,NE,Carlton Davis III,CB,1st,OUT,in NE Def,0.1,Knee,
-2026,12,NE,Dre'Mont Jones + Christian Barmore,DE/DT,1st,PLAYING,not in the number,-0.2,Undisclosed / knee; Questionable,
-2026,12,NO,Noah Fant,TE,1st,PLAYING,not in the number,-0.1,Calf; Questionable,
-2026,12,NYG,Shelby Harris,DE,1st,OUT,"not yet; about Def -0.1, which leaves our line at NYG -1",,Illness; ruled out,
-2026,12,NYG,Dru Phillips,DB,1st,PLAYING,not in the number,-0.1,Neck; Questionable,
-2026,12,NYJ,T'Vondre Sweat,DL,1st,PLAYING,"activated off IR 11/29; not in our number, which still has him out (about +0.2, NYJ -3.5 either way)",,Knee; activated off IR,
-2026,12,NYJ,Harrison Phillips,DT,1st,PLAYING,not in the number,-0.1,Ankle; Questionable,
-2026,12,SEA,Jarran Reed,DT,1st,OUT,"not yet; about Def -0.1, which leaves our line at SEA -1",,Toe; ruled out,
-2026,12,SF,Brock Purdy,QB,1st,OUT,QB Mac Jones -2.0 vs Purdy 5.0,7.0,Left ankle sprain; ruled out,
-2026,12,SF,Mike Evans,WR,1st,PLAYING,"in SF Off (+0.3, 11/29)",-0.3,"Achilles tendinitis; Questionable, expected to play (Schefter)",Y
-2026,12,SF,Upton Stout + Dre Greenlaw,CB/LB,1st,PLAYING,not in the number,-0.2,Shoulder / neck; Questionable,
-2026,12,HOU,Danielle Hunter,DE,1st,OUT,in HOU Def (-0.3),0.3,Hamstring; ruled out,
-2026,12,HOU,Jake Hummel,LB,2nd (starting),PLAYING,not in the number,-0.1,Abdomen; Questionable,
-2026,12,IND,Charvarius Ward,CB,1st,OUT,in IND Def,0.1,Knee; ruled out,
-2026,12,LAC,Justin Herbert,QB,1st,OUT,QB DJ Uiagalelei -4.0 vs Herbert -2.5,1.5,Concussion; ruled out,
-2026,12,ARI,Carson Beck,QB,1st,OUT,QB Josh Johnson -5.0 vs Beck -3.5,1.5,Back; ruled out,
-2026,12,JAX,Parker Washington,WR,1st,OUT,in JAX Off (-0.5),0.5,Shoulder; ruled out,
-2026,12,MIA,JuJu Brents,CB,1st,OUT,in MIA Def,0.1,Neck,
-2026,12,TB,Antoine Winfield Jr.,S,1st,OUT,in TB Def,0.2,Ankle,
-2026,12,TEN,Cor'Dale Flott,CB,1st,OUT,in TEN Def,0.1,Neck,
-2026,12,WSH,Amik Robertson,CB,1st,OUT,"not yet; about Def -0.1, which leaves our line at WSH -5.5",,Ankle; ruled out,
-2026,12,SEA,Sam Darnold,QB,1st,PLAYING,QB Darnold 1.3 vs Lock 0.0 (11/29),-1.3,"Quad + cracked rib; off injury report Fri, starts",Y
-2026,12,CIN,Tee Higgins,WR,1st,OUT,"not yet; about Off -0.3, which would make our line CIN -8.5 (Sean's call)",,Hamstring; ruled out 11/29,Y
+season,week,team,player,position,string,priced,impact,swing_if_wrong,note,sleeper_ack,p_out,value
+2026,11,HOU,David Montgomery + Wyatt Teller,RB/G,1st,PLAYING,Off +0.2 restore,-0.2,Montgomery full practice Wed; Teller illness cleared,,,
+2026,11,HOU,Woody Marks,RB,2nd,OUT,none (backup),,Concussion; Ryans says unlikely,,,
+2026,11,HOU,Danielle Hunter,DE,1st,OUT,Def -0.3,0.3,Hamstring; DNP Wed,,,
+2026,11,IND,Sauce Gardner + Charvarius Ward,CB,1st,OUT,Def -0.3 (both),0.3,Calf + knee/shin; Steichen: both likely out,,,
+2026,11,IND,Bernhard Raimann,LT,1st,PLAYING,not in the number,-0.1,Concussion protocol on a short week,,,
+2026,11,NYJ,Geno Smith,QB,1st,PLAYING,QB Geno -0.5 (was Klubnik -4.0 until 11/20),-3.5,Ankle; full practice Fri 11/20; Glenn: starts if healthy,,,
+2026,11,NYJ,Omar Cooper Jr.,slot WR,1st,OUT,in Wk10 Off -0.9,,Ankle,,,
+2026,11,LV,Brock Bowers,TE,1st,OUT,Off -0.5,0.5,Ankle; day-to-day; Florio expects him to play,,,
+2026,11,TB,Baker Mayfield,QB,1st,PLAYING,not in the number,-3.0,Foot/ankle; walking boot over bye; Daniels -2.5 if he sits,,,
+2026,11,TEN,Wan'Dale Robinson,WR,1st,PLAYING,not in the number,-0.2,"Ankle; on IR, not yet activated - best guess he's activated and plays",Y,,
+2026,11,DAL,DaRon Bland,CB,1st,OUT,in DAL Def -2.0,,Ankle,,,
+2026,11,DAL,Tyler Booker,G,1st,OUT,in DAL Off,,Ankle,,,
+2026,11,MIA,Zeek Biggers,DT,1st,OUT,Def -0.1,,IR (meniscus),,,
+2026,11,HOU,Kamari Lassiter,CB,1st,PLAYING,not in the number,,Wrist; Questionable early in the week,,,
+2026,11,HOU,Jake Hummel,LB,2nd (starting for Al-Shaair),PLAYING,not in the number,,Groin; Questionable early in the week,,,
+2026,11,KC,Kenneth Walker III,RB,1st,OUT,already in KC Off (Emmett Johnson has been capable),,Groin; no change if he plays,,,
+2026,11,BAL,Nnamdi Madubuike,DT,1st,PLAYING,not in the number,,Hamstring; Questionable since Wk10,,,
+2026,11,CAR,Bobby Okereke,LB,1st,OUT,in CAR Def (Wk9 LB move),,Foot; restore to be set on return,,,
+2026,11,CAR,Will Lee III,CB,2nd (starting),OUT,in CAR Def (Wk9 move),,Hamstring,,,
+2026,11,BUF,Christian Benford + Dee Alford,CB,1st,PLAYING,not in the number,,Groin/head; Questionable early in the week,,,
+2026,11,BUF,Dorian Williams,LB,1st,PLAYING,not in the number,,Calf; Questionable early in the week,,,
+2026,11,NO,Pete Werner,LB,1st,PLAYING,not in the number,,Hamstring; Questionable early in the week,,,
+2026,11,CHI,Kyler Gordon,CB,1st,PLAYING,not in the number,,Shoulder; Questionable early in the week,,,
+2026,11,CHI,Malik Muhammad II,CB,1st,OUT,Def -0.1 (Wk9),0.1,Toe,,,
+2026,11,PIT,DeShon Elliott,S,1st,OUT,Def -0.1 (Wk10),0.1,Knee,,,
+2026,11,PHI,Zack Baun,LB,1st,PLAYING,not in the number,,Back; Questionable early in the week,,,
+2026,11,PHI,Jihaad Campbell,LB,1st,OUT,Def -0.1 (Wk9),0.1,Hamstring,,,
+2026,11,PHI,DeVonta Smith,WR,1st,OUT,in PHI Off,0.2,Hamstring; +0.2 pre-set on return,,,
+2026,11,TB,Yaya Diaby,DE,1st,OUT,in TB Def (rated on games without him),,MCL; Doubtful,,,
+2026,11,TB,Antoine Winfield Jr.,S,1st,OUT,in TB Def (rated on games without him),,Ankle; Questionable - upside if he plays,,,
+2026,11,DET,D.J. Reed,CB,1st,OUT,Def -0.2,0.2,Hip,,,
+2026,11,TEN,Anthony Hill Jr. + Cody Barton,LB,1st,OUT,Def -0.2 (both),0.2,Neck/concussion,,,
+2026,11,TEN,Carnell Tate,WR,1st,OUT,in TEN Off (with LG Skoronski),,Shoulder; rookie,,,
+2026,11,TEN,Tony Adams,S,1st,PLAYING,not in the number,,Concussion; Questionable early in the week,,,
+2026,11,DAL,P.J. Locke,S,1st,OUT,in DAL Def (secondary cluster),,Concussion,,,
+2026,11,DAL,Donovan Ezeiruaku,DE,1st,OUT,Def -0.1 (Wk10),0.1,Ankle,,,
+2026,11,NYJ,Jarvis Brownlee Jr.,CB,1st,PLAYING,not in the number,,Illness; Questionable early in the week,,,
+2026,11,LAC,Justin Eboigbe,DL,1st,PLAYING,not in the number,,Ankle; Questionable early in the week,,,
+2026,11,LAC,Ladd McConkey,WR,1st,OUT,in LAC Off (since Wk6),,Back; restore to be set on return,,,
+2026,11,LV,Kwity Paye,DE,1st,PLAYING,not in the number,,Neck; Questionable early in the week,,,
+2026,11,DEN,Jaylen Waddle,WR,1st,PLAYING,not in the number,-0.2,Concussion; targeting Nov 22 return (pre-set Off -0.2 if out),,,
+2026,11,DEN,Talanoa Hufanga,S,1st,PLAYING,not in the number,-0.1,Ankle (pre-set Def -0.1 if out),,,
+2026,11,DEN,Riley Moss,CB,1st,PLAYING,not in the number,,Concussion; Questionable early in the week,,,
+2026,11,DEN,Brandon Jones,S,1st,OUT,Def -0.1,0.1,Hamstring,,,
+2026,11,MIN,T.J. Hockenson + Jauan Jennings,TE/WR,1st,OUT,Off -0.2 (both),0.2,Wrist/calf; restores pending return,,,
+2026,11,MIN,Blake Cashman,LB,1st,OUT,Def -0.2,0.2,Concussion,,,
+2026,11,MIN,Tyrion Ingram-Dawkins,DE,1st,OUT,Def -0.1,0.1,Ankle,,,
+2026,11,MIN,Andrew Van Ginkel,LB,1st,PLAYING,not in the number,,Quadriceps; Questionable early in the week,,,
+2026,11,SF,Mike Evans,WR,1st,OUT,in SF Off,0.3,Achilles tendinitis; +0.3 pre-set on return,,,
+2026,11,SF,Renardo Green,CB,1st,PLAYING,not in the number,,Back; Questionable early in the week,,,
+2026,11,CIN,Oren Burks,LB,1st,PLAYING,not in the number,,Groin; Questionable early in the week,,,
+2026,12,ATL,Billy Bowman Jr. + DeMarcco Hellams,DB,1st,OUT,"not yet; we'd value it at about Def -0.2, which leaves our line at MIN -5 after rounding",,Hamstring / foot; ruled out,,,
+2026,12,BAL,Nnamdi Madubuike,DT,1st,OUT,"not yet; about Def -0.2, which leaves our line at HOU -6 after rounding",,Hamstring; ruled out again,,,
+2026,12,CAR,Patrick Jones II,DE,1st,OUT,"not yet; about Def -0.1, which leaves our line at TB -3.5",,Ankle; ruled out,,,
+2026,12,CAR,Bobby Okereke,LB,1st,OUT,in CAR Def (out since Wk9),0.1,Foot,,,
+2026,12,LAC,Daiyan Henley,LB,1st,OUT,"not yet; about Def -0.1, which leaves our line at NE -1",,Knee; ruled out,,,
+2026,12,LAC,Tarheeb Still + Tuli Tuipulotu + Dalvin Tomlinson,DB/DL,1st,PLAYING,not in the number,-0.2,Ankle / appendix / knee; Questionable,,,
+2026,12,LV,Adam Butler + Tonka Hemingway + Tim Keenan III,DT,1st-3rd,OUT,"not yet; about Def -0.3 for the whole DT room, which leaves our line at CLE -4.5 after rounding",,Concussion / upper body / knee; all ruled out,,,
+2026,12,LV,Brock Bowers,TE,1st,OUT,in LV Off (-0.5),0.5,Ankle; ruled out 11/29,Y,,
+2026,12,MIN,Isaiah Rodgers,CB,1st,OUT,"not yet; about Def -0.1, which leaves our line at MIN -5",,Quadriceps; ruled out,,,
+2026,12,MIN,Harrison Smith + Blake Cashman,DB/LB,1st,PLAYING,not in the number,-0.2,Thigh / back; Questionable,,,
+2026,12,NE,Carlton Davis III,CB,1st,OUT,in NE Def,0.1,Knee,,,
+2026,12,NE,Dre'Mont Jones + Christian Barmore,DE/DT,1st,PLAYING,not in the number,-0.2,Undisclosed / knee; Questionable,,,
+2026,12,NO,Noah Fant,TE,1st,PLAYING,not in the number,-0.1,Calf; Questionable,,,
+2026,12,NYG,Shelby Harris,DE,1st,OUT,"not yet; about Def -0.1, which leaves our line at NYG -1",,Illness; ruled out,,,
+2026,12,NYG,Dru Phillips,DB,1st,PLAYING,not in the number,-0.1,Neck; Questionable,,,
+2026,12,NYJ,T'Vondre Sweat,DL,1st,PLAYING,"activated off IR 11/29; not in our number, which still has him out (about +0.2, NYJ -3.5 either way)",,Knee; activated off IR,,,
+2026,12,NYJ,Harrison Phillips,DT,1st,PLAYING,not in the number,-0.1,Ankle; Questionable,,,
+2026,12,SEA,Jarran Reed,DT,1st,OUT,"not yet; about Def -0.1, which leaves our line at SEA -1",,Toe; ruled out,,,
+2026,12,SF,Brock Purdy,QB,1st,OUT,QB Mac Jones -2.0 vs Purdy 5.0,7.0,Left ankle sprain; ruled out,,,
+2026,12,SF,Mike Evans,WR,1st,PLAYING,"in SF Off (+0.3, 11/29)",-0.3,"Achilles tendinitis; Questionable, expected to play (Schefter)",Y,,
+2026,12,SF,Upton Stout + Dre Greenlaw,CB/LB,1st,PLAYING,not in the number,-0.2,Shoulder / neck; Questionable,,,
+2026,12,HOU,Danielle Hunter,DE,1st,OUT,in HOU Def (-0.3),0.3,Hamstring; ruled out,,,
+2026,12,HOU,Jake Hummel,LB,2nd (starting),PLAYING,not in the number,-0.1,Abdomen; Questionable,,,
+2026,12,IND,Charvarius Ward,CB,1st,OUT,in IND Def,0.1,Knee; ruled out,,,
+2026,12,LAC,Justin Herbert,QB,1st,OUT,QB DJ Uiagalelei -4.0 vs Herbert -2.5,1.5,Concussion; ruled out,,,
+2026,12,ARI,Carson Beck,QB,1st,OUT,QB Josh Johnson -5.0 vs Beck -3.5,1.5,Back; ruled out,,,
+2026,12,JAX,Parker Washington,WR,1st,OUT,in JAX Off (-0.5),0.5,Shoulder; ruled out,,,
+2026,12,MIA,JuJu Brents,CB,1st,OUT,in MIA Def,0.1,Neck,,,
+2026,12,TB,Antoine Winfield Jr.,S,1st,OUT,in TB Def,0.2,Ankle,,,
+2026,12,TEN,Cor'Dale Flott,CB,1st,OUT,in TEN Def,0.1,Neck,,,
+2026,12,WSH,Amik Robertson,CB,1st,OUT,"not yet; about Def -0.1, which leaves our line at WSH -5.5",,Ankle; ruled out,,,
+2026,12,SEA,Sam Darnold,QB,1st,PLAYING,QB Darnold 1.3 vs Lock 0.0 (11/29),-1.3,"Quad + cracked rib; off injury report Fri, starts",Y,,
+2026,12,CIN,Tee Higgins,WR,1st,OUT,"not yet; about Off -0.3, which would make our line CIN -8.5 (Sean's call)",,Hamstring; ruled out 11/29,Y,,
+2026,13,DET,Malcolm Rodriguez,LOLB,1st,OUT,"EDGE 0.1; Out: plays 0% (n=4361, 2021+)",,Ankle; Out; Did Not Participate,Y,1.00,0.1
+2026,13,DET,Brian Branch,SS,1st,UNCERTAIN,"S 0.1; Questionable + Limited + DB + shoulder: plays 64% (n=85, 2021+)",,Shoulder; Questionable; Limited Participation,Y,0.36,0.1
+2026,13,DET,DJ Wonnum,RDE,1st,UNCERTAIN,"EDGE 0.1; Questionable + Limited + DL + back: plays 81% (n=37, 2021+)",,Back; Questionable; Limited Participation,Y,0.19,0.1
+2026,13,DET,Derrick Moore,LDE,1st,UNCERTAIN,"EDGE 0.1; Questionable + DNP: DLs play 64% (n=186), ankle 42% (n=148); blended 54% (2021+)",,Ankle; Questionable; Did Not Participate,Y,0.46,0.1
+2026,13,DET,Tate Ratledge,RG,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + knee: plays 73% (n=153, 2021+)",,Knee; Questionable; Limited Participation,Y,0.27,0.1
+2026,13,ATL,Billy Bowman Jr.,NB,1st,OUT,"CB 0.1; Out: plays 0% (n=4361, 2021+)",,Hamstring; Out; Did Not Participate,Y,1.00,0.1
+2026,13,ATL,Jahan Dotson,RWR,1st,OUT,"WR1 0.3; Out: plays 0% (n=4361, 2021+)",,Hamstring; Out; Did Not Participate,Y,1.00,0.3
+2026,13,ATL,Divine Deablo,RILB,1st,OUT,"LB1 0.2; Doubtful: plays 1% (n=591, 2021+)",,Hamstring; Doubtful; Limited Participation,Y,0.99,0.2
+2026,13,ATL,Cameron Thomas,LOLB,1st,UNCERTAIN,"EDGE 0.1; Questionable + Limited: DLs play 79% (n=587), groin 73% (n=213); blended 78% (2021+)",,"Groin, Shin; Questionable; Limited Participation",Y,0.22,0.1
+2026,13,ATL,DeMarcco Hellams,SS,1st,UNCERTAIN,"S 0.1; Questionable + Limited + DB + foot: plays 77% (n=30, 2021+)",,Foot; Questionable; Limited Participation,Y,0.23,0.1
+2026,13,ATL,Matthew Bergeron,LG,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + back: plays 60% (n=42, 2021+)",,Back; Questionable; Limited Participation,Y,0.40,0.1
+2026,13,JAX,Bhayshul Tuten,RB,1st,OUT,"RB1 0.1; Out: plays 0% (n=4361, 2021+)",,"Ankle, Foot; Out; Did Not Participate",Y,1.00,0.1
+2026,13,JAX,Brenton Strange,TE,1st,OUT,"TE1 0.2; Out: plays 0% (n=4361, 2021+)",,Concussion; Out; Did Not Participate,Y,1.00,0.2
+2026,13,JAX,Wyatt Milum,RT,1st,OUT,"OL 0.1; Out: plays 0% (n=4361, 2021+)",,Concussion; Out; Did Not Participate,Y,1.00,0.1
+2026,13,CHI,Colston Loveland,TE,1st,OUT,"TE1 0.2; Out: plays 0% (n=4361, 2021+)",,Knee; Out; Did Not Participate,Y,1.00,0.2
+2026,13,CHI,Darnell Wright,RT,1st,UNCERTAIN,"OL 0.1; Questionable + DNP: OLs play 46% (n=207), calf 39% (n=31); blended 45% (2021+)",,Calf; Questionable; Did Not Participate,Y,0.55,0.1
+2026,13,CHI,Kyler Gordon,NB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + shoulder: plays 64% (n=85, 2021+)",,Shoulder; Questionable; Limited Participation,Y,0.36,0.1
+2026,13,CIN,Demetrius Knight Jr.,WLB,1st,OUT,"LB1 0.2; Out: plays 0% (n=4361, 2021+)",,Knee; Out; Limited Participation,Y,1.00,0.2
+2026,13,CIN,Tee Higgins,RWR,1st,OUT,"WR1 0.3; Questionable + Full: WRs play 87% (n=107), hamstring 83% (n=41); blended 86% (2021+)",,Hamstring; INACTIVE 12/6 (Bengals inactives list),Y,1.00,0.3
+2026,13,CIN,Dexter Lawrence,NT,1st,UNCERTAIN,"DT 0.1; no status + DNP + DL: plays 90% (n=469, 2021+)",,Did Not Participate,Y,0.10,0.1
+2026,13,CLE,Denzel Boston,LWR,1st,UNCERTAIN,"WR1 0.3; Questionable + DNP + WR: plays 52% (n=172, 2021+)",,Quadricep; Questionable; Did Not Participate,Y,0.48,0.3
+2026,13,WSH,Amik Robertson,RCB,1st,OUT,"CB 0.1; Out: plays 0% (n=4361, 2021+)",,Ankle; Out; Did Not Participate,Y,1.00,0.1
+2026,13,WSH,Antonio Williams,RWR,1st,OUT,"WR1 0.3; Out: plays 0% (n=4361, 2021+)",,Knee; Out; Did Not Participate,Y,1.00,0.3
+2026,13,WSH,Lucas Patrick,C,1st,UNCERTAIN,"OL 0.1; Questionable + Full: OLs play 86% (n=140), back 86% (n=50); blended 86% (2021+)",,Back; Questionable; Full Participation,Y,0.14,0.1
+2026,13,WSH,Stefon Diggs,SWR,1st,UNCERTAIN,"WR1 0.3; no status + DNP + WR: plays 83% (n=202, 2021+)",,Did Not Participate,Y,0.17,0.3
+2026,13,TEN,Dan Moore Jr.,LT,1st,OUT,"LT 0.2; Out: plays 0% (n=4361, 2021+)",,Biceps; Out; Did Not Participate,Y,1.00,0.2
+2026,13,TEN,Alontae Taylor,NB,1st,UNCERTAIN,"CB 0.1; Questionable + Full + DB: plays 86% (n=229, 2021+)",,Neck; Questionable; Full Participation,Y,0.14,0.1
+2026,13,TEN,Carnell Tate,SWR,1st,UNCERTAIN,"already OUT in TEN rating (earlier call); now 12% to miss -> hands back 0.26. WR1 0.3; Questionable + Full: WRs play 87% (n=107), shoulder 90% (n=69); blended 88% (2021+)",,"Shoulder, Neck; Questionable; Full Participation",Y,-0.88,0.3
+2026,13,TEN,John Franklin-Myers,RDT,1st,UNCERTAIN,"DT 0.1; Questionable + Limited + DL + foot: plays 94% (n=33, 2021+)",,"Back, Foot; Questionable; Limited Participation",Y,0.06,0.1
+2026,13,GB,Christian Watson,LWR,1st,UNCERTAIN,"WR2 0.2; Questionable + Limited: WRs play 76% (n=534), concussion 53% (n=81); blended 73% (2021+)",,"Concussion, Rib; Questionable; Limited Participation",Y,0.27,0.2
+2026,13,GB,Javon Bullard,NB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB: plays 68% (n=825, 2021+)",,Neck; Questionable; Limited Participation,Y,0.32,0.1
+2026,13,GB,Jonathan Ford,NT,1st,UNCERTAIN,"DT 0.1; Questionable + Limited: DLs play 79% (n=587), calf 74% (n=129); blended 78% (2021+)",,Calf; Questionable; Limited Participation,Y,0.22,0.1
+2026,13,GB,Josh Jacobs,RB,1st,UNCERTAIN,"RB1 0.1; Questionable + Limited + RB: plays 71% (n=343, 2021+)",,Finger; Questionable; Limited Participation,Y,0.29,0.1
+2026,13,GB,Keisean Nixon,LCB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + foot: plays 77% (n=30, 2021+)",,Foot; Questionable; Limited Participation,Y,0.23,0.1
+2026,13,GB,Kevin Zeitler,RG,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + ankle: plays 70% (n=101, 2021+)",,"Back, Ankle; Questionable; Limited Participation",Y,0.30,0.1
+2026,13,GB,Lukas Van Ness,LOLB,1st,UNCERTAIN,"EDGE 0.1; Questionable + Limited + LB: plays 77% (n=515, 2021+)",,Toe; Questionable; Limited Participation,Y,0.23,0.1
+2026,13,GB,Matthew Golden,RWR,1st,UNCERTAIN,"WR1 0.3; Questionable + Limited + WR + ankle: plays 79% (n=75, 2021+)",,Ankle; Questionable; Limited Participation,Y,0.21,0.3
+2026,13,GB,Zaire Franklin,MLB,1st,UNCERTAIN,"LB1 0.2; Questionable + Full + LB: plays 88% (n=129, 2021+)",,Shin; Questionable; Full Participation,Y,0.12,0.2
+2026,13,NO,Martin Emerson,RCB,1st,UNCERTAIN,"CB 0.1; Questionable + DNP + DB: plays 41% (n=240, 2021+)",,Shin; Questionable; Did Not Participate,Y,0.59,0.1
+2026,13,SF,Deebo Samuel Sr.,SWR,1st,OUT,"WR2 0.2; Out: plays 0% (n=4361, 2021+)",,Shoulder; Out; Did Not Participate,Y,1.00,0.2
+2026,13,SF,DeForest Buckner,RDT,1st,UNCERTAIN,"DT 0.1; Questionable + Limited + DL: plays 79% (n=587, 2021+)",,Stinger; Questionable; Limited Participation,Y,0.21,0.1
+2026,13,SF,Dominick Puni,RG,1st,UNCERTAIN,"OL 0.1; Questionable + DNP + OL + knee: plays 46% (n=39, 2021+)",,Knee; Questionable; Did Not Participate,Y,0.54,0.1
+2026,13,SF,Mike Evans,RWR,1st,UNCERTAIN,"WR1 0.3; Questionable + Limited + WR: plays 76% (n=534, 2021+)",,Achilles; Questionable; Limited Participation,Y,0.24,0.3
+2026,13,SF,Upton Stout,NB,1st,UNCERTAIN,"CB 0.1; no status + Limited + DB: plays 95% (n=341, 2021+)",,Limited Participation,Y,0.05,0.1
+2026,13,NYG,Cam Skattebo,RB,1st,OUT,"RB1 0.1; Out: plays 0% (n=4361, 2021+)",,Calf; Out; Did Not Participate,Y,1.00,0.1
+2026,13,NYG,Abdul Carter,ROLB,1st,UNCERTAIN,"EDGE 0.1; Questionable + DNP + LB: plays 59% (n=153, 2021+)",,Neck; Questionable; Did Not Participate,Y,0.41,0.1
+2026,13,NYG,Deonte Banks,LCB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + hamstring: plays 60% (n=104, 2021+)",,Hamstring; Questionable; Limited Participation,Y,0.40,0.1
+2026,13,NYG,Francis Mauigoa,RG,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL: plays 72% (n=606, 2021+)",,Neck; Questionable; Limited Participation,Y,0.28,0.1
+2026,13,NYG,Malik Nabers,LWR,1st,UNCERTAIN,"WR1 0.3; Questionable + DNP + WR: plays 52% (n=172, 2021+)",,Heel; Questionable; Did Not Participate,Y,0.48,0.3
+2026,13,LAC,Daiyan Henley,RILB,1st,OUT,"LB1 0.2; Out: plays 0% (n=4361, 2021+)",,Knee; Out; Did Not Participate,Y,1.00,0.2
+2026,13,LAC,Logan Taylor,LG,1st,OUT,"OL 0.1; Out: plays 0% (n=4361, 2021+)",,Concussion; Out; Did Not Participate,Y,1.00,0.1
+2026,13,LAC,Tarheeb Still,NB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + ankle: plays 68% (n=100, 2021+)",,Ankle; Questionable; Limited Participation,Y,0.32,0.1
+2026,13,LAC,Travis Burke,RT,1st,UNCERTAIN,"OL 0.1; Questionable + DNP: OLs play 46% (n=207), shoulder 57% (n=61); blended 49% (2021+)",,Shoulder; Questionable; Did Not Participate,Y,0.51,0.1
+2026,13,LAC,Tre Harris,RWR,1st,UNCERTAIN,"WR1 0.3; Questionable + Limited: WRs play 76% (n=534), back 77% (n=194); blended 76% (2021+)",,Back; Questionable; Limited Participation,Y,0.24,0.3
+2026,13,MIA,Austin Jackson,RT,1st,OUT,"OL 0.1; Out: plays 0% (n=4361, 2021+)",,"Elbow, Knee; Out; Did Not Participate",Y,1.00,0.1
+2026,13,MIA,Aaron Brewer,C,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + shoulder: plays 80% (n=40, 2021+)",,Shoulder; Questionable; Limited Participation,Y,0.20,0.1
+2026,13,MIA,JuJu Brents,LCB,1st,UNCERTAIN,"already OUT in MIA rating (earlier call); now 30% to miss -> hands back 0.07. CB 0.1; Questionable, no practice report: plays 70% (n=5772, 2021+)",,Neck; Questionable,Y,-0.70,0.1
+2026,13,MIA,Julius Brents,LCB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + shoulder: plays 64% (n=85, 2021+)",,"Neck, Shoulder; Questionable; Limited Participation",Y,0.36,0.1
+2026,13,PHI,Dallas Goedert,TE,1st,OUT,"TE1 0.2; Out: plays 0% (n=4361, 2021+)",,Shoulder; Out; Did Not Participate,Y,1.00,0.2
+2026,13,PHI,Marcus Epps,SS,1st,OUT,"S 0.1; Out: plays 0% (n=4361, 2021+)",,Foot; Out; Did Not Participate,Y,1.00,0.1
+2026,13,PHI,DeVonta Smith,RWR,1st,UNCERTAIN,"already OUT in PHI rating (earlier call); now 24% to miss -> hands back 0.23. WR1 0.3; Questionable + Limited + WR: plays 76% (n=534, 2021+)",,"Glute, Elbow; Questionable; Limited Participation",Y,-0.76,0.3
+2026,13,PHI,Jonathan Greenard,ROLB,1st,UNCERTAIN,"EDGE 0.1; no status + DNP + LB: plays 79% (n=257, 2021+)",,Did Not Participate,Y,0.21,0.1
+2026,13,ARI,Max Melton,LCB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + foot: plays 77% (n=30, 2021+)",,Foot; Questionable; Limited Participation,Y,0.23,0.1
+2026,13,ARI,Zaven Collins,LOLB,1st,UNCERTAIN,"EDGE 0.1; Questionable + Limited: LBs play 77% (n=515), hip 74% (n=152); blended 76% (2021+)",,Hip; Questionable; Limited Participation,Y,0.24,0.1
+2026,13,CAR,Bobby Okereke,LILB,1st,UNCERTAIN,"already OUT in CAR rating (earlier call); now 14% to miss -> hands back 0.17. LB1 0.2; Questionable + Full: LBs play 88% (n=129), foot 82% (n=33); blended 86% (2021+)",,Foot; Questionable; Full Participation,Y,-0.86,0.2
+2026,13,CAR,Monroe Freeling,RT,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + knee: plays 73% (n=153, 2021+)",,Knee; Questionable; Limited Participation,Y,0.27,0.1
+2026,13,CAR,Rasheed Walker,LT,1st,UNCERTAIN,"LT 0.2; Questionable + Limited: OLs play 72% (n=606), groin 73% (n=213); blended 72% (2021+)",,Groin; Questionable; Limited Participation,Y,0.28,0.2
+2026,13,MIN,Blake Cashman,MLB,1st,OUT,"LB1 0.2; Out: plays 0% (n=4361, 2021+)",,Back; Out; Did Not Participate,Y,1.00,0.2
+2026,13,MIN,Isaiah Rodgers,LCB,1st,OUT,"CB 0.1; Out: plays 0% (n=4361, 2021+)",,Thigh; Out; Did Not Participate,Y,1.00,0.1
+2026,13,MIN,Christian Darrisaw,LT,1st,UNCERTAIN,"LT 0.2; Questionable + DNP: OLs play 46% (n=207), shoulder 57% (n=61); blended 49% (2021+)",,Shoulder; Questionable; Did Not Participate,Y,0.51,0.2
+2026,13,MIN,Jordan Addison,SWR,1st,UNCERTAIN,"WR2 0.2; Questionable + Limited + WR: plays 76% (n=534, 2021+)",,Thumb; Questionable; Limited Participation,Y,0.24,0.2
+2026,13,MIN,Harrison Smith,FS,1st,UNCERTAIN,"S 0.1; no status + Limited + DB: plays 95% (n=341, 2021+)",,Limited Participation,Y,0.05,0.1
+2026,13,BUF,Christian Benford,LCB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + groin: plays 60% (n=63, 2021+)",,Groin; Questionable; Limited Participation,Y,0.40,0.1
+2026,13,BUF,T.J. Sanders,DE,1st,UNCERTAIN,"EDGE 0.1; Questionable + Limited + DL + shoulder: plays 83% (n=48, 2021+)",,Shoulder; Questionable; Limited Participation,Y,0.17,0.1
+2026,13,BUF,Ed Oliver,DT,1st,UNCERTAIN,"DT 0.1; no status + DNP + DL: plays 90% (n=469, 2021+)",,Did Not Participate,Y,0.10,0.1
+2026,13,BUF,Terrel Bernard,MLB,1st,UNCERTAIN,"LB1 0.2; no status + DNP + LB: plays 79% (n=257, 2021+)",,Did Not Participate,Y,0.21,0.2
+2026,13,NE,Christian Barmore,RDE,1st,OUT,"EDGE 0.1; Out: plays 0% (n=4361, 2021+)",,Knee; Out; Did Not Participate,Y,1.00,0.1
+2026,13,NE,Alijah Vera-Tucker,LG,1st,UNCERTAIN,"OL 0.1; Questionable + Limited: OLs play 72% (n=606), hamstring 64% (n=344); blended 69% (2021+)",,Hamstring; Questionable; Limited Participation,Y,0.31,0.1
+2026,13,NE,Christian Elliss,RILB,1st,UNCERTAIN,"LB1 0.2; Questionable + Limited: LBs play 77% (n=515), foot 84% (n=158); blended 78% (2021+)",,Foot; Questionable; Limited Participation,Y,0.22,0.2
+2026,13,NE,Jared Wilson,C,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL: plays 72% (n=606, 2021+)",,Elbow; Questionable; Limited Participation,Y,0.28,0.1
+2026,13,NE,Romeo Doubs,LWR,1st,UNCERTAIN,"WR2 0.2; Questionable + Full: WRs play 87% (n=107), shoulder 90% (n=69); blended 88% (2021+)",,Shoulder; Questionable; Full Participation,Y,0.12,0.2
+2026,13,NE,Will Campbell,LT,1st,UNCERTAIN,"LT 0.2; Questionable + Limited + OL + ankle: plays 70% (n=101, 2021+)",,Ankle; Questionable; Limited Participation,Y,0.30,0.2
+2026,13,NE,Charles Woods,LCB,2nd (starting),UNCERTAIN,"EFFECTIVE 0.1; Questionable + Limited + DB + ankle: plays 68% (n=100, 2021+)",,Ankle; Questionable; Limited Participation,Y,0.32,0.1
+2026,13,HOU,Jake Hansen,MLB,1st,OUT,"LB 0.1; Out: plays 0% (n=4361, 2021+)",,Back; Out; Did Not Participate,Y,1.00,0.1
+2026,13,HOU,Marvin Harrison Jr.,RWR,1st,UNCERTAIN,"WR1 0.3; Questionable + Full: WRs play 87% (n=107), hamstring 83% (n=41); blended 86% (2021+)",,Hamstring; Questionable; Full Participation,Y,0.14,0.3
+2026,13,PIT,Michael Pittman,RWR,1st,UNCERTAIN,"WR2 0.2; Questionable + Full: WRs play 87% (n=107), foot 82% (n=33); blended 86% (2021+)",,Foot; Questionable; Full Participation,Y,0.14,0.2
+2026,13,PIT,Pat Freiermuth,TE,1st,UNCERTAIN,"TE1 0.2; Questionable + Full: TEs play 78% (n=58), illness 79% (n=42); blended 78% (2021+)",,Illness; Questionable; Full Participation,Y,0.22,0.2
+2026,13,DAL,Jake Ferguson,TE,1st,OUT,"TE1 0.2; Out: plays 0% (n=4361, 2021+)",,"Knee, Ankle; Out; Did Not Participate",Y,1.00,0.2
+2026,13,DAL,Tyler Booker,RG,1st,UNCERTAIN,"already OUT in DAL rating (earlier call); now 30% to miss -> hands back 0.07. OL 0.1; Questionable + Limited + OL + ankle: plays 70% (n=101, 2021+)",,Ankle; Questionable; Limited Participation,Y,-0.70,0.1
+2026,13,SEA,Abraham Lucas,RT,1st,OUT,"OL 0.1; Out: plays 0% (n=4361, 2021+)",,Ankle; Out; Did Not Participate,Y,1.00,0.1
+2026,13,SEA,Anthony Bradford,RG,1st,OUT,"OL 0.1; Out: plays 0% (n=4361, 2021+)",,Knee; Out; Did Not Participate,Y,1.00,0.1
+2026,13,SEA,Jarran Reed,DT,1st,OUT,"DT 0.1; Out: plays 0% (n=4361, 2021+)",,Toe; Out; Did Not Participate,Y,1.00,0.1
+2026,13,JAX,Walker Little,RT,2nd (starting),OUT,OL 0.1; started at RT Wk12 (71% of snaps) with Milum out; both out now -> 3rd string Daniel Faalele,,Knee; Out; Did Not Participate (ESPN/Sleeper: IR),Y,1.00,0.1
+2026,14,ATL,Michael Penix Jr.,QB,1st,OUT,in ATL QB (Dalton -2.5),+1.5,Left shoulder AC sprain (Grade 2); IR 12/9; earliest Wk18,Y,,
+2026,14,ATL,Billy Bowman Jr.,NB,1st,OUT,in ATL Def (-0.1),0.1,Hamstring; Out,Y,,
+2026,14,ATL,Da'Shawn Hand,LDE,1st,OUT,in ATL Def (-0.1),0.1,Quad; IR,Y,,
+2026,14,CLE,Quinshon Judkins,RB,1st,OUT,in CLE Off (-0.1),0.1,Concussion; Out,Y,,
+2026,14,TEN,Dan Moore Jr.,LT,1st,OUT,in TEN Off (-0.2),0.2,Biceps; Out,Y,,
+2026,14,TEN,James Williams Sr.,RCB,1st,OUT,in TEN Def (-0.1),0.1,Groin; IR,Y,,
+2026,14,DET,Penei Sewell,LT,1st,OUT,in DET Off (-0.2),0.2,Knee; Out,Y,,
+2026,14,DET,Malcolm Rodriguez,LOLB,1st,OUT,in DET Def (-0.1),0.1,Ankle; IR,Y,,
+2026,14,CHI,Colston Loveland,TE,1st,OUT,in CHI Off (-0.2),0.2,Knee; Out,Y,,
+2026,14,MIA,Austin Jackson + Ollie Gordon II,RT/RB,1st,OUT,in MIA Off (-0.2),0.2,Both doubtful,Y,,
+2026,14,MIA,Trey Moore + Chris Johnson,ROLB/NB,1st,OUT,in MIA Def (-0.2),0.2,Moore ankle doubtful; Johnson shoulder IR,Y,,
+2026,14,IND,Arden Key,LDE,1st,OUT,in IND Def (-0.1),0.1,Ankle; Out,Y,,
+2026,14,PHI,Dallas Goedert,TE,1st,OUT,in PHI Off (-0.2),0.2,Shoulder; Out,Y,,
+2026,14,PHI,Jeremiah Trotter Jr. + Riq Woolen + Jonathan Jones,MLB/CB/CB,1st,OUT,in PHI Def (-0.3),0.3,Concussion/quad/ankle; all Out,Y,,
+2026,14,HOU,Aireontae Ersery + Trent Brown,LT/RT,1st,OUT,"in HOU Off (-0.4, incl. OL cluster)",0.4,Groin/finger; both Out,Y,,
+2026,14,HOU,Jake Hansen,MLB,1st,OUT,in HOU Def (-0.1),0.1,Back; Out,Y,,
+2026,14,WSH,Antonio Williams,WR,1st,OUT,in WAS Off (-0.3),0.3,Knee; Out,Y,,
+2026,14,WSH,Charles Omenihu,LDE,1st,OUT,in WAS Def (-0.1),0.1,Calf; Out,Y,,
+2026,14,NO,Martin Emerson,RCB,1st,OUT,in NO Def (-0.1),0.1,Shin; Out,Y,,
+2026,14,CAR,Patrick Jones II,ROLB,1st,OUT,in CAR Def (-0.1),0.1,Ankle; Out,Y,,
+2026,14,BAL,Rashod Bateman,WR,1st,OUT,in BAL Off (-0.3),0.3,Illness; Doubtful,Y,,
+2026,14,BAL,Trey Hendrickson,ROLB,1st,OUT,in BAL Def (-0.1),0.1,Elbow; Out,Y,,
+2026,14,LAC,Daiyan Henley,RILB,1st,OUT,in LAC Def (-0.2),0.2,Knee; Out,Y,,
+2026,14,LV,Brock Bowers,TE,1st,PLAYING,LV Off +0.5 restore (Wk12 call reversed),-0.5,Right ankle; Q/limited; Kubiak: 'we expect Brock to go',Y,,
+2026,14,LAR,Omar Speights + Josh Wallace,RILB/NB,1st,OUT,in LAR Def (-0.3),0.3,Knee Out; hamstring Doubtful,Y,,
+2026,14,SEA,Abraham Lucas,RT,1st,OUT,in SEA Off (-0.1),0.1,Ankle; Out,Y,,
+2026,14,SEA,Jarran Reed,DT,1st,OUT,in SEA Def (-0.1),0.1,Toe; Doubtful,Y,,
+2026,14,BUF,Greg Rousseau,LOLB,1st,OUT,in BUF Def (-0.1),0.1,Knee; Out,Y,,
+2026,14,KC,L'Jarius Sneed,NB,1st,OUT,in KC Def (earlier call: IR),0.1,Knee; IR (already in KC Def),Y,,
+2026,14,CIN,Dexter Lawrence,NT,1st,UNCERTAIN,"DT 0.1; no status + DNP + DL: plays 90% (n=469, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.1
+2026,14,ATL,Gervon Dexter Sr.,DT,1st,UNCERTAIN,"DT 0.1; Questionable + Limited + DL + knee: plays 80% (n=127, 2021+)",,Knee; Questionable; Limited Participation,Y,0.20,0.1
+2026,14,ATL,Kyle Pitts,TE,1st,UNCERTAIN,"TE1 0.2; Questionable + Limited: TEs play 75% (n=201), foot 84% (n=158); blended 79% (2021+) | SOURCE SWEEP 12/12: LP Wed, DNP Thu, LP Fri",,Foot; Questionable; Limited Participation,Y,0.25,0.2
+2026,14,ATL,DeMarcco Hellams,SS,1st,UNCERTAIN,"S 0.1; no status + Limited + DB: plays 95% (n=341, 2021+)",,Limited Participation,Y,0.05,0.1
+2026,14,TEN,John Franklin-Myers,RDT,1st,UNCERTAIN,"DT 0.1; Questionable + Full: DLs play 81% (n=125), foot 82% (n=33); blended 81% (2021+)",,"Back, Foot; Questionable; Full Participation",Y,0.19,0.1
+2026,14,DET,Derrick Moore,LDE,1st,UNCERTAIN,"EDGE 0.1; Questionable + Limited + DL + ankle: plays 86% (n=101, 2021+)",,Ankle; Questionable; Limited Participation,Y,0.14,0.1
+2026,14,DET,Jahmyr Gibbs,RB,1st,UNCERTAIN,"RB1 0.1; Questionable + Limited + RB + ankle: plays 78% (n=69, 2021+) | SOURCE SWEEP 12/12: low-ankle sprain, DNP Wed; Pacheco to be activated if he sits",,Ankle; Questionable; Limited Participation,Y,0.30,0.1
+2026,14,CHI,D'Andre Swift,RB,1st,UNCERTAIN,"RB1 0.1; Questionable + Limited + RB + knee: plays 70% (n=44, 2021+)",,Knee; Questionable; Limited Participation,Y,0.30,0.1
+2026,14,MIA,Dante Trader Jr.,FS,1st,UNCERTAIN,"S 0.1; Questionable + Limited + DB + groin: plays 60% (n=63, 2021+)",,"Groin, Quadricep; Questionable; Limited Participation",Y,0.40,0.1
+2026,14,MIA,Julius Brents,LCB,1st,UNCERTAIN,"already OUT in MIA rating (Wk11 call, 'JuJu' Brents); now 5% to miss (limited, no designation) -> hands back 0.095. CB 0.1",,Limited Participation,Y,-0.95,0.1
+2026,14,NYJ,Jamien Sherwood,WLB,1st,UNCERTAIN,"LB1 0.2; Questionable + Limited + LB: plays 77% (n=515, 2021+)",,Toe; Questionable; Limited Participation,Y,0.23,0.2
+2026,14,PHI,Marcus Epps,SS,1st,UNCERTAIN,"S 0.1; no status + Limited + DB: plays 95% (n=341, 2021+)",,Limited Participation,Y,0.05,0.1
+2026,14,WSH,Jeremy Reaves,SS,1st,UNCERTAIN,"S 0.1; no status + Limited + DB: plays 95% (n=341, 2021+)",,Limited Participation,Y,0.05,0.1
+2026,14,WSH,Stefon Diggs,SWR,1st,UNCERTAIN,"WR1 0.3; no status + DNP + WR: plays 83% (n=202, 2021+) | SOURCE SWEEP 12/12: NIR rest day, no designation",,Did Not Participate,Y,0.02,0.3
+2026,14,NO,Carl Granderson,LOLB,1st,UNCERTAIN,"EDGE 0.1; Questionable + DNP: LBs play 59% (n=153), hip 45% (n=44); blended 56% (2021+)",,Hip; Questionable; Did Not Participate,Y,0.44,0.1
+2026,14,TB,Chris Godwin Jr.,SWR,1st,UNCERTAIN,"WR1 0.3; Questionable + Full: WRs play 87% (n=107), shoulder 90% (n=69); blended 88% (2021+)",,Shoulder; Questionable; Full Participation,Y,0.12,0.3
+2026,14,TB,Cody Mauch,RG,1st,UNCERTAIN,"OL 0.1; Questionable + Full: OLs play 86% (n=140), hamstring 83% (n=41); blended 86% (2021+)",,"Knee, Hamstring; Questionable; Full Participation",Y,0.14,0.1
+2026,14,BAL,Olaivavega Ioane,RG,1st,UNCERTAIN,"OL 0.1; Questionable + DNP + OL: plays 46% (n=207, 2021+)",,Hand; Questionable; Did Not Participate,Y,0.54,0.1
+2026,14,BAL,Calais Campbell,DE,1st,UNCERTAIN,"EDGE 0.1; no status + DNP + DL: plays 90% (n=469, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.1
+2026,14,BAL,Ronnie Stanley,LT,1st,UNCERTAIN,"LT 0.2; no status + DNP + OL: plays 85% (n=299, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.2
+2026,14,LAC,Travis Burke,RT,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + shoulder: plays 80% (n=40, 2021+)",,Shoulder; Questionable; Limited Participation,Y,0.20,0.1
+2026,14,LAC,Tre Harris,RWR,1st,UNCERTAIN,"WR1 0.3; Questionable + DNP: WRs play 52% (n=172), back 57% (n=63); blended 54% (2021+) | SOURCE SWEEP 12/12: DNP Fri per chargers.com; Q",,Back; Questionable; Did Not Participate,Y,0.60,0.3
+2026,14,LAR,Myles Garrett,ROLB,1st,UNCERTAIN,"EDGE 0.1; Questionable + Limited + LB + hamstring: plays 58% (n=53, 2021+) | SOURCE SWEEP 12/12: Rams official: trending toward playing barring setback; McVay expects him",,"Hamstring, Knee; Questionable; Limited Participation",Y,0.15,0.1
+2026,14,LAR,Aaron Donald,DT,1st,UNCERTAIN,"DT 0.1; no status + DNP + DL: plays 90% (n=469, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.1
+2026,14,LAR,Byron Young,LOLB,1st,UNCERTAIN,"EDGE 0.1; no status + DNP + LB: plays 79% (n=257, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.1
+2026,14,LAR,Tyler Higbee,TE,1st,UNCERTAIN,"TE1 0.2; no status + DNP + TE: plays 83% (n=107, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.2
+2026,14,SF,Deebo Samuel Sr.,SWR,1st,UNCERTAIN,"WR2 0.2; Questionable + Limited + WR + shoulder: plays 67% (n=58, 2021+) | SOURCE SWEEP 12/12: missed Wk13; first practice Thu in non-contact jersey, LP Fri",,Shoulder; Questionable; Limited Participation,Y,0.40,0.2
+2026,14,SF,Dominick Puni,RG,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + knee: plays 73% (n=153, 2021+) | SOURCE SWEEP 12/12: DNP Wed/Thu, LP Fri",,Knee; Questionable; Limited Participation,Y,0.35,0.1
+2026,14,SF,Mike Evans,RWR,1st,UNCERTAIN,"WR1 0.3; Questionable + Limited + WR: plays 76% (n=534, 2021+) | SOURCE SWEEP 12/12: DNP Wed/Thu, LP Fri; Shanahan: 'all in the questionable boat'",,Achilles; Questionable; Limited Participation,Y,0.35,0.3
+2026,14,SF,Upton Stout,NB,1st,UNCERTAIN,"CB 0.1; Questionable + Limited + DB + shoulder: plays 64% (n=85, 2021+)",,Shoulder; Questionable; Limited Participation,Y,0.36,0.1
+2026,14,NYG,Malik Nabers,LWR,1st,UNCERTAIN,"WR1 0.3; no status + DNP + WR: plays 83% (n=202, 2021+) | SOURCE SWEEP 12/12: heel; limited Wed/Thu, no game designation",,Did Not Participate,Y,0.03,0.3
+2026,14,SEA,Quenton Nelson,LG,1st,UNCERTAIN,OL 0.3 [override]; Questionable + Limited (team report LP W/Th/F; our feed said DNP) + knee: plays 73% | SOURCE SWEEP 12/12: LP all week (team report),,Knee; Questionable; Did Not Participate,Y,0.27,0.3
+2026,14,BUF,Ed Oliver,DT,1st,UNCERTAIN,"DT 0.1; no status + DNP + DL: plays 90% (n=469, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.1
+2026,14,BUF,Terrel Bernard,MLB,1st,UNCERTAIN,"LB1 0.2; no status + DNP + LB: plays 79% (n=257, 2021+) | SOURCE SWEEP 12/12: no game designation on the final report (vet rest/early-week DNP)",,Did Not Participate,Y,0.03,0.2
+2026,14,GB,Jonathan Ford,NT,1st,UNCERTAIN,"DT 0.1; Questionable + Limited: DLs play 79% (n=587), calf 74% (n=129); blended 78% (2021+)",,Calf; Questionable; Limited Participation,Y,0.22,0.1
+2026,14,GB,Josh Jacobs,RB,1st,UNCERTAIN,"RB1 0.1; Questionable + Limited + RB + ankle: plays 78% (n=69, 2021+) | SOURCE SWEEP 12/12: LP all week; expected to lead the backfield",,"Finger, Ankle; Questionable; Limited Participation",Y,0.15,0.1
+2026,14,GB,Sean Rhyan,C,1st,UNCERTAIN,"OL 0.1; Questionable + Limited + OL + ankle: plays 70% (n=101, 2021+)",,Ankle; Questionable; Limited Participation,Y,0.30,0.1
+2026,14,PIT,Cameron Heyward,DT,1st,IN,"FINAL 2026-12-14: healthy; was 10% to miss | DT 0.1; no status + DNP + DL: plays 90% (n=469, 2021+)",,Did Not Participate,Y,0.00,0.1
+2026,14,PIT,Jalen Ramsey,NB,1st,IN,"FINAL 2026-12-14: healthy; was 5% to miss | CB 0.1; no status + Limited + DB: plays 95% (n=341, 2021+)",,Limited Participation,Y,0.00,0.1
+2026,14,PIT,T.J. Watt,LOLB,1st,IN,"FINAL 2026-12-14: healthy; was 21% to miss | EDGE 0.1; no status + DNP + LB: plays 79% (n=257, 2021+)",,Did Not Participate,Y,0.00,0.1
+2026,14,JAX,Antonio Johnson,FS,1st,UNCERTAIN,"FINAL 2026-12-14: no status + Limited + DB: plays 95% (n=341, 2021+); was 36% to miss | S 0.1; Questionable + Limited + DB + shoulder: plays 64% (n=85, 2021+)",,Shoulder; Questionable; Limited Participation,Y,0.05,0.1
+2026,14,JAX,Bhayshul Tuten,RB,1st,IN,"RB1 0.1; Sean call 12/14: priced IN (Q, limited Fri; missed last 2)",0.1,Ankle; Questionable; Limited Participation,Y,0.00,0.1
+2026,14,JAX,Cole Van Lanen,LT,1st,IN,"Sean call 12/14: priced IN (no designation on final report) | FINAL 2026-12-14: healthy; was 27% to miss | LT 0.2; Questionable + Limited + OL + knee: plays 73% (n=153, 2021+)",,Knee; Questionable; Limited Participation,Y,0.00,0.2
+2026,14,JAX,Dennis Gardeck,SLB,1st,UNCERTAIN,"FINAL 2026-12-14: no status + Limited + LB: plays 98% (n=203, 2021+); was 23% to miss | LB 0.1; Questionable + Limited + LB: plays 77% (n=515, 2021+)",,Neck; Questionable; Limited Participation,Y,0.02,0.1
+2026,14,JAX,Jakobi Meyers,RWR,1st,IN,"FINAL 2026-12-14: healthy; was 21% to miss | WR2 0.2; Questionable + Limited + WR + ankle: plays 79% (n=75, 2021+)",,Ankle; Questionable; Limited Participation,Y,0.00,0.2
+2026,14,JAX,Parker Washington,SWR,1st,OUT,already OUT in JAX rating (Off -0.5); ruled OUT on final report 12/12 -> no hand-back (was +0.375 to JAX),,Shoulder - AC Joint; Questionable; Limited Participation,Y,0.00,0.5
+2026,14,JAX,Foyesade Oluokun,MLB,1st,IN,"FINAL 2026-12-14: healthy; was 21% to miss | LB1 0.2; no status + DNP + LB: plays 79% (n=257, 2021+)",,Did Not Participate,Y,0.00,0.2
+2026,14,MIA,Malik Willis,QB,2nd (possible starter),UNCERTAIN,"QB swap McCord -3.5 -> Willis -1.5 if he starts; P(start) ~35%: designated to return, Q/limited all week, Hafley undecided Fri ('going to play out a little longer'). Hands back 0.7. PRE-SET: bake +2.0 if named starter.",+1.3/-0.7,Groin; IR-designated to return; Questionable; Limited,Y,-0.35,2.0
+2026,14,CAR,Bobby Okereke,LILB,1st,PLAYING,CAR Def +0.2 restore,-0.2,Off the injury report; 1st string on Ourlads,Y,,
+2026,14,CAR,Will Lee III,RCB,1st,PLAYING,CAR Def +0.1 restore,-0.1,Off the injury report; 1st string on Ourlads,Y,,
+2026,14,TB,Yaya Diaby,ROLB,1st,PLAYING,TB Def +0.1 restore,-0.1,Off the injury report; 1st string on Ourlads,Y,,
+2026,14,LAC,Ladd McConkey,SWR,1st,PLAYING,LAC Off +0.3 restore,-0.3,Off the injury report; 1st string on Ourlads,Y,,

@@ -1,3 +1,13 @@
+## Weeks 12–14: 2–0 so far (W 27–5 vs DEN, W 13–10 vs HOU; Monday night at JAX)
+
+Pittsburgh has won both games since benching Aaron Rodgers. It held Denver to 5 points and Houston to 10, and covered both as an underdog.
+
+**What changed:**
+- **QB Rudolph −2.5 → −1.5 (+1.0):** efficient and mistake-free.
+- **Defense 0.6 → 0.9 (+0.3):** 15 points allowed in two games.
+- **Offense held.**
+- **New total −1.9 → −0.6.**
+
 ## Week 11: at Philadelphia (L 16–19)
 
 Pittsburgh out-gained Philadelphia by 41 yards and lost by 3, with one more turnover. Aaron Rodgers went 30/44 for 227 yards (38.5 QBR). Two days later the Steelers benched him, and **Mason Rudolph** starts against Denver. 1st string OLB **Alex Highsmith (ankle)** is out. 1st string OLB Nick Herbig is back.
@@ -160,7 +170,7 @@ Pittsburgh lands right at the waterline — a strong, veteran-laden defense bala
 
 ## Quarterback
 
-Mason Rudolph (−2.5) starts after the Steelers benched Aaron Rodgers (−1.0) on Nov. 24. It was a coach's decision to spark the offense, not an injury. Rodgers was 30/44 for 227 yards (38.5 QBR) in the loss at Philadelphia. Rudolph is a veteran backup who hasn't started since late 2025, so PIT drops 1.5 points at the position.
+Mason Rudolph (−1.5) has moved up a full point since the Steelers benched Aaron Rodgers (−1.0) on Nov. 24. Pittsburgh is 2–0 in his starts, a 27–5 win over Denver and a 13–10 win over Houston, and it covered both. He's been efficient and hasn't turned the ball over. He plays Monday night at Jacksonville.
 
 ## Quarterback: through Week 1 2026 (historical)
 

@@ -1,3 +1,13 @@
+## Weeks 12–14: 0–3 (L 9–19 at CIN, L 20–33 vs GB, L 35–52 at CAR)
+
+Three losses, and Tyler Shough has been out with an AC joint injury since Week 13. The offense scored 35 at Carolina with Spencer Rattler, but the defense gave up 52.
+
+**What changed:**
+- **QB Shough (−0.5) → Rattler (−2.5):** Rattler was −3.0 for his first start, then moved up 0.5.
+- **Defense −1.0 → −1.1 (−0.1):** CB Martin Emerson (shin) out.
+- **Offense held.**
+- **New total −2.3 → −4.4.**
+
 ## Week 11: at Chicago (L 13–21)
 
 New Orleans played Chicago even on yardage and covered as an 11.5-point underdog. Tyler Shough went 25/42 for 222 yards, 1 TD, 1 INT. The defense held up without 1st string LB **Pete Werner (hamstring)**.
@@ -187,7 +197,7 @@ keeps thinning out, though the skill group keeps the offense afloat.
 
 ## Quarterback
 
-Spencer Rattler (−3.0) starts in Week 13 against Green Bay. Tyler Shough (−0.5) is out with an AC joint injury in his shoulder. That costs the Saints 2.5 points. Rattler is a developing backup, and he'll be playing behind a line that has struggled to protect all season.
+Spencer Rattler (−2.5) starts while Tyler Shough (−0.5) is out with an AC joint injury in his shoulder. Rattler moved up 0.5 after the offense scored 35 at Carolina, but New Orleans has lost both of his starts. Shough goes back in at −0.5 when he's cleared.
 
 ## Quarterback: through Week 1 2026 (historical)
 

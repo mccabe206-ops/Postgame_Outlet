@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–2 (L 10–35 vs NE, L 12–20 at TB, W 41–18 at LV)
+
+Ugly losses to New England (with DJ Uiagalelei) and at Tampa Bay, then 41 points at Las Vegas. The Chargers fired their offensive coordinator.
+
+**What changed:**
+- **QB Herbert −2.5 → −1.5 (+1.0):** a hunch that he drifts back toward his old level after the coordinator change. It has to hold up against better defenses.
+- **Offense −1.6 → −1.3 (+0.3):** WR Ladd McConkey (foot) back.
+- **Defense −0.9 → −1.1 (−0.2):** LB Daiyan Henley (knee) out.
+- **New total −5.0 → −3.9.**
+
 ## Week 11: vs NY Jets (L 24–27)
 
 Justin Herbert went 15/21 for only 131 yards and took six sacks. He's now in the concussion protocol and doubtful against New England, with DJ Uiagalelei the likely starter. The Chargers are 1–9.
@@ -191,7 +201,7 @@ but Week 1 pulled the offense back to the pack.
 
 ## Quarterback
 
-Justin Herbert (−2.5) cleared the concussion protocol and starts at Tampa Bay. He missed Week 12, when DJ Uiagalelei (−4.0) started a 35–10 loss to New England. Herbert's grade stays low: he's been one of the league's worst passers under pressure this season, behind a line that allowed six sacks in his last start.
+Justin Herbert (−1.5) moves up 1.0. The Chargers fired their offensive coordinator, and the bet is that Herbert drifts back toward the passer he was before this season. Los Angeles won 41–18 at Las Vegas in Week 14. The offense still ranks last in EPA per play for the season, so this has to hold up against better defenses.
 
 ## Quarterback: through Week 1 2026 (historical)
 

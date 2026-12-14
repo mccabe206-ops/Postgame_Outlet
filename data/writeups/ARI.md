@@ -1,3 +1,12 @@
+## Weeks 12–14: 1–1 (L 17–27 vs WSH, W 39–38 vs PHI, bye)
+
+Kedon Slovis won his first career start with a comeback, 39–38 over Philadelphia, after Josh Johnson started the Washington loss.
+
+**What changed:**
+- **QB Johnson (−5.0) → Slovis (−4.5):** Slovis opened at −5.5 and moved up 1.0 after the win. Carson Beck (back) is close to returning and is now graded level with him at −4.5.
+- **Offense and defense held.**
+- **New total −8.1 → −7.6.**
+
 ## Week 11: at Kansas City (L 7–34)
 
 With 1st string QB **Carson Beck (back)** inactive, 40-year-old **Josh Johnson** made his Cardinals debut: 18/31, 155 yards, 1 TD. Arizona was out-gained by 230 yards. Beck has been ruled out again for Week 12.
@@ -202,7 +211,7 @@ are better than a bottom-of-the-league read, even with a stopgap quarterback.
 
 ## Quarterback
 
-Kedon Slovis (−5.5) makes his first NFL start in Week 13 against Philadelphia. Coach Mike LaFleur named him the starter on Friday, with Carson Beck (−3.5) out again with a back injury; Beck is expected back after the Week 14 bye. Slovis has thrown 13 passes since entering the league in 2024, so he sits a half point below Josh Johnson (−5.0), who started the last two games. Gardner Minshew (torn UCL) is out for the season.
+Kedon Slovis (−4.5) is the likely starter against the Jets, though coach Mike LaFleur hasn't named one. Slovis won his first career start with a comeback, 39–38 over Philadelphia, and moves up 1.0 coming out of the bye. Carson Beck (back) is close to returning and is graded level with him at −4.5: Beck's old grade rested on draft pedigree, and his 23 dropbacks this season produced −0.588 EPA per dropback. Gardner Minshew (torn UCL) is out for the season.
 
 ## What moved the number
 

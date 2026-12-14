@@ -1,3 +1,12 @@
+## Weeks 12–14: 2–1 (L 5–27 at PIT, W 41–10 vs MIA, W 24–22 at NYJ)
+
+Denver is 10–3, but it's 7–0 in one-score games and the offense ranks 18th in EPA per play. The 5–27 loss at Pittsburgh and the 24–22 escape at the Jets are closer to who this team is than the 41–10 rout of Miami. The defense is still carrying it.
+
+**What changed:**
+- **QB Nix −1.0 → −0.5 (+0.5).**
+- **Offense and defense held.**
+- **New total 1.2 → 1.7.**
+
 ## Week 11: vs Las Vegas (W 38–24)
 
 Denver covered the 10 points even though the yardage was close to even. Bo Nix went 19/35 for 225 yards, 1 TD, 1 INT, and RB **Jonah Coleman** keeps earning a bigger role. Denver is 8–2 and has won six straight.
@@ -223,7 +232,7 @@ quarterback — but the defense's Week 1 showing trimmed the number.
 
 ## Quarterback
 
-Bo Nix (−1.0) is the selected quarterback, down another half-point even after a win. He threw for 107 yards against Seattle (4.0 per attempt, 45.1 PFF passing, 28.8 QBR), his third straight game with a QBR under 45 and his second straight under 125 passing yards. The defense is carrying this team.
+Bo Nix (−0.5) moves up 0.5. Denver is 10–3, but the offense ranks 18th in EPA per play and the team is 7–0 in one-score games. Nix has steadied after a midseason slump. The defense is still carrying this team.
 
 ## What moved the number
 

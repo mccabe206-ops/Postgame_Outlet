@@ -1,3 +1,13 @@
+## Weeks 12–14: 1–1 so far (W 37–20 vs TEN, L 9–27 at CHI; Monday night vs PIT)
+
+A 37–20 win over Tennessee as a 13.5-point favorite, then just 9 points at Chicago. The passing game has dropped off since LT Anton Harrison went on IR after Week 6: 0.236 EPA per dropback in Weeks 1–6, 0.062 since.
+
+**What changed:**
+- **QB Lawrence 4.2 → 3.5 (−0.7):** re-graded on the season's body of work.
+- **Offense 0.1 → −0.1 (−0.2):** results review; the line is still patched together.
+- **Defense held.**
+- **New total 5.5 → 4.6.**
+
 ## Week 11: at NY Giants (L 18–23)
 
 Trevor Lawrence struggled (25/47, 301 yards, 1 TD, 2 INT, 29.2 QBR), but Jacksonville out-gained New York by 116 yards and got the worse of the breaks. 1st string WR **Parker Washington** hurt his shoulder in practice and is out for Week 12.
@@ -194,7 +204,7 @@ Jacksonville grades as a clear riser led by its quarterback, with a receiver roo
 
 ## Quarterback
 
-Trevor Lawrence (+4.2) ranks fifth in the season composite (111.7 passer rating, 18 TD/4 INT). He was efficient in the 33–10 win at Baltimore: 16/26 for 242 yards, a TD and no interceptions.
+Trevor Lawrence (+3.5) drops 0.7. Jacksonville's passing game has fallen off since LT Anton Harrison went on IR after Week 6: 0.236 EPA per dropback in Weeks 1–6, 0.062 since. Some of that is the line rather than the quarterback, so this grade gets another look after Monday night against Pittsburgh.
 
 ## What moved the number
 
