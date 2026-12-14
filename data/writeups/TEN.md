@@ -183,7 +183,7 @@ all read below the line.
 
 ## Quarterback
 
-Cam Ward (−1.0) makes his share of mistakes, but he keeps showing starting-QB ability. He went 28/39 for 231 yards and 2 TD against Jacksonville. The 2025 No. 1 overall pick moves up 0.2.
+Cam Ward (−0.7) makes his share of mistakes, but he keeps showing starting-QB ability. He went 28/39 for 231 yards and 2 TD against Jacksonville. The 2025 No. 1 overall pick moved up 0.2 then and another 0.3 now, after going 27/36 for 253 yards with no interceptions at Jacksonville.
 
 ## What moved the number
 

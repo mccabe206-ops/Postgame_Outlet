@@ -160,7 +160,7 @@ Pittsburgh lands right at the waterline — a strong, veteran-laden defense bala
 
 ## Quarterback
 
-Mason Rudolph (−2.5) starts after the Steelers benched Aaron Rodgers (−1.0) on Nov. 24. It was a coach's decision to spark the offense, not an injury. Rodgers was 30/44 for 227 yards (38.5 QBR) in the loss at Philadelphia. Rudolph is a veteran backup who hasn't started since late 2025, so PIT drops 1.5 points at the position.
+Mason Rudolph (−2.3) starts after the Steelers benched Aaron Rodgers (−1.0) on Nov. 24. It was a coach's decision to spark the offense, not an injury. Rodgers was 30/44 for 227 yards (38.5 QBR) in the loss at Philadelphia. Rudolph is a veteran backup who hasn't started since late 2025, so PIT dropped 1.5 points at the position. He's moved up 0.2 since: he was 9/15 for 142 yards and a touchdown with no turnovers in the 27–5 win over Denver.
 
 ## Quarterback: through Week 1 2026 (historical)
 
