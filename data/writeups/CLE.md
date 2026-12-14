@@ -188,7 +188,7 @@ Cleveland grades poorly, and it is almost entirely the quarterback. The defense 
 
 ## Quarterback
 
-Shedeur Sanders (−0.5) starts in Week 13 with Deshaun Watson (−1.5) out with a knee injury. Sanders had a promising first start in Week 9 at New Orleans (297 yards, 2 TD, 0 INT). Watson goes back to QB1 at −1.5 when he's cleared. Re-graded Dec. 14: up 1.7 to −0.5, now graded as a starter rather than a fill-in, after the 27–13 win over Atlanta.
+Shedeur Sanders (−1.0) is the Browns' starter for the rest of the season. Deshaun Watson (−1.5) tore his ACL and is on injured reserve. Sanders has earned the job. Cleveland is 2–1 straight up and 3–0 against the spread in his starts, including a 27–10 win over Cincinnati as a 7-point underdog. Against Atlanta he went 30 of 33 for 235 yards and a touchdown. He's been the better decision-maker of the two: no interceptions this season, and more EPA per dropback than Watson. The team also seems to play with more life around him. That's worth half a point more than Watson, but not a full point yet. He's only had about 100 dropbacks, his success rate is still low, and he takes too many sacks.
 
 ## Quarterback: through Week 1 2026 (historical)
 
