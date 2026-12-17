@@ -1,3 +1,13 @@
+## Week 14: vs Pittsburgh (W 27–9)
+
+A comfortable-looking win that was closer than the score. Jacksonville out-gained Pittsburgh by only 33 yards, but it won the line of scrimmage on both sides: 128 rushing yards to 56, no sacks allowed, and Pittsburgh held to 9 first downs and 0 for 2 in the red zone. Bhayshul Tuten ran for 79 yards and a touchdown, and Jakobi Meyers caught 9 passes for 88 yards and a score.
+
+**What changed:**
+- **QB Lawrence 3.5 → 3.2 (−0.3):** another game against a good team that wasn't clean.
+- **Defense 1.2 → 1.4 (+0.2):** dominant against Pittsburgh, and 3rd in EPA per play this season.
+- **Offense held at −0.1.** WR Parker Washington (shoulder) is expected back this week; he's worth +0.5 when he plays.
+- **New total 4.6 → 4.5.**
+
 ## Weeks 12–14: 1–1 so far (W 37–20 vs TEN, L 9–27 at CHI; Monday night vs PIT)
 
 A 37–20 win over Tennessee as a 13.5-point favorite, then just 9 points at Chicago. The passing game has dropped off since LT Anton Harrison went on IR after Week 6: 0.236 EPA per dropback in Weeks 1–6, 0.062 since.
@@ -204,7 +214,7 @@ Jacksonville grades as a clear riser led by its quarterback, with a receiver roo
 
 ## Quarterback
 
-Trevor Lawrence (+3.5) drops 0.7. Jacksonville's passing game has fallen off since LT Anton Harrison went on IR after Week 6: 0.236 EPA per dropback in Weeks 1–6, 0.062 since. Some of that is the line rather than the quarterback, so this grade gets another look after Monday night against Pittsburgh.
+Trevor Lawrence (+3.2) drops another 0.3 after Monday night. Against Pittsburgh he went 17/28 for 175 yards with a touchdown and an interception (59.3 QBR), and he wasn't sacked once, so the offensive line isn't the whole story. It's the third game against a good team in five weeks where his play wasn't clean, and Jacksonville was fortunate to face a bad Pittsburgh offense. The passing game has fallen off since LT Anton Harrison went on IR after Week 6: 0.236 EPA per dropback in Weeks 1–6, 0.062 since.
 
 ## What moved the number
 

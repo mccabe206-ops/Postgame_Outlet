@@ -1,3 +1,13 @@
+## Week 14: at Jacksonville (L 9–27)
+
+The first loss of the Mason Rudolph era. Pittsburgh was out-gained by only 33 yards, but it had no run game (56 yards; Jaylen Warren 13 carries for 42) and managed just 9 first downs, and it came away empty on both red-zone trips. Rudolph went 19/30 for 231 yards with an interception and three sacks (22.8 QBR), and the offense couldn't take advantage of a mediocre Jacksonville pass defense.
+
+**What changed:**
+- **Offense 0.0 → −0.2 (−0.2):** no rushing game, and no finishing in the red zone.
+- **QB Rudolph held at −1.5:** one bad road game against a top-3 defense after two good starts.
+- **Defense held.**
+- **New total −0.6 → −0.8.**
+
 ## Weeks 12–14: 2–0 so far (W 27–5 vs DEN, W 13–10 vs HOU; Monday night at JAX)
 
 Pittsburgh has won both games since benching Aaron Rodgers. It held Denver to 5 points and Houston to 10, and covered both as an underdog.
