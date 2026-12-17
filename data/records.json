@@ -1,7 +1,7 @@
 {
   "season_year": 2026,
-  "through_week": 13,
-  "generated": "2026-12-14T18:26Z",
+  "through_week": 14,
+  "generated": "2026-12-17T06:00Z",
   "season_record": {
     "mine": {
       "open": {
@@ -25,16 +25,16 @@
     },
     "model": {
       "open": {
-        "win": 103,
-        "loss": 76,
+        "win": 114,
+        "loss": 78,
         "push": 0,
-        "np": 14
+        "np": 16
       },
       "close": {
-        "win": 85,
-        "loss": 91,
+        "win": 95,
+        "loss": 95,
         "push": 5,
-        "np": 12
+        "np": 13
       },
       "pick": {
         "win": 7,
@@ -45,13 +45,13 @@
     },
     "top5": {
       "open": {
-        "win": 39,
-        "loss": 26,
+        "win": 43,
+        "loss": 27,
         "push": 0,
         "np": 0
       },
       "close": {
-        "win": 30,
+        "win": 35,
         "loss": 33,
         "push": 2,
         "np": 0
@@ -2182,6 +2182,118 @@
           "score": "17-30",
           "result": "loss",
           "edge": 2.5
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "mine": {
+        "open": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        },
+        "pick": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "model": {
+        "open": {
+          "win": 11,
+          "loss": 2,
+          "push": 0,
+          "np": 2
+        },
+        "close": {
+          "win": 10,
+          "loss": 4,
+          "push": 0,
+          "np": 1
+        },
+        "pick": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "top5": {
+        "open": {
+          "win": 4,
+          "loss": 1,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 5,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        },
+        "pick": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "mine_points": 0,
+      "mine_picks": [],
+      "top5_plays": [
+        {
+          "team": "MIA",
+          "opp": "CHI",
+          "at": "vs",
+          "line": 16.5,
+          "score": "23-29",
+          "result": "win",
+          "edge": 6.0
+        },
+        {
+          "team": "IND",
+          "opp": "PHI",
+          "at": "at",
+          "line": 3.0,
+          "score": "27-0",
+          "result": "win",
+          "edge": 4.0
+        },
+        {
+          "team": "TB",
+          "opp": "BAL",
+          "at": "at",
+          "line": 2.5,
+          "score": "33-32",
+          "result": "win",
+          "edge": 4.0
+        },
+        {
+          "team": "JAX",
+          "opp": "PIT",
+          "at": "vs",
+          "line": -6.0,
+          "score": "27-9",
+          "result": "win",
+          "edge": 3.5
+        },
+        {
+          "team": "CIN",
+          "opp": "KC",
+          "at": "vs",
+          "line": 1.5,
+          "score": "30-20",
+          "result": "win",
+          "edge": 3.0
         }
       ]
     }
