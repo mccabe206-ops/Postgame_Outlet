@@ -69,6 +69,48 @@ class PricingTests(unittest.TestCase):
         self.assertEqual(pricing.price_team(team, model(), self.values, {}, [])["items"], [])
 
 
+class StarListPolicyTests(unittest.TestCase):
+    """Sean 12/17: only QBs, the star list and clusters move the line. Role defaults are
+    awareness only; clusters are flagged for Sean's call (value 0) instead of auto-priced."""
+    POLICY = """kind,key,value,note
+default,OL,0,
+default,LT,0,
+default,CB,0,
+rule,cluster,0,
+player,CIN|Ja'Marr Chase,0.5,
+"""
+
+    def setUp(self):
+        fd, path = tempfile.mkstemp(suffix=".csv")
+        os.write(fd, self.POLICY.encode())
+        os.close(fd)
+        self.addCleanup(os.remove, path)
+        self.values = pricing.load_values(path)
+
+    def test_non_star_is_awareness_only(self):
+        team = [rec("Some Corner", "RCB", "Out", "Did Not Participate In Practice", position="CB")]
+        t = pricing.price_team(team, model(), self.values, {}, [])
+        self.assertEqual((len(t["items"]), t["items"][0]["value"], t["total"]), (1, 0.0, 0.0))
+
+    def test_star_is_priced(self):
+        team = [rec("Ja'Marr Chase", "RWR", "Out", "Did Not Participate In Practice", position="WR")]
+        self.assertAlmostEqual(pricing.price_team(team, model(), self.values, {}, [])["total"], 0.5)
+
+    def test_cluster_is_flagged_for_seans_call_not_priced(self):
+        team = [rec("A Guard", "RG", "Out", "Did Not Participate In Practice", position="G"),
+                rec("B Tackle", "LT", "Out", "Did Not Participate In Practice", position="T")]
+        t = pricing.price_team(team, model(), self.values, {}, [])
+        self.assertEqual([(c["unit"], c["call"]) for c in t["clusters"]], [("OL", True)])
+        self.assertEqual(t["total"], 0.0)
+
+    def test_hand_back_uses_the_earlier_calls_value(self):
+        team = [rec("Old Call", "RCB", "Questionable", "Full Participation in Practice", position="CB")]
+        baked = [{"player": "Old Call", "priced": "OUT", "impact": "in CIN Def", "value": "0.2"}]
+        it = pricing.price_team(team, model(), self.values, {}, baked)["items"][0]
+        self.assertEqual(it["value"], 0.2)
+        self.assertLess(it["adjust"], 0)     # likely plays now: hands value back
+
+
 class GapCheckTests(unittest.TestCase):
     """The things price_team can't see: healed players still out of a rating, IR
     starters nobody priced, and the ratings' QB being on the report."""

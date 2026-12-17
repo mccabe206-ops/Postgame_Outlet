@@ -1,26 +1,54 @@
 kind,key,value,note
-default,WR1,0.3,Top target on the team (targets rank); past calls: Evans 0.3, Higgins ~0.3
-default,WR2,0.2,Past calls: Waddle 0.2, DeVonta Smith 0.2, Wan'Dale Robinson 0.2
-default,WR3,0.1,Third receiver / slot
-default,TE1,0.2,Starting TE; stars get an override (Bowers 0.5)
-default,RB1,0.1,Lead back; replaceable unless overridden
-default,LT,0.2,Blind-side tackle; past calls: Kelvin Banks 0.2
-default,OL,0.1,Other starting linemen (RT/G/C); stars get an override (Nelson 0.3)
-default,EDGE,0.1,Starting edge rusher (DE/OLB on the edge); stars get an override (Hunter 0.3)
-default,DT,0.1,Starting interior DL; past calls: Madubuike 0.2 (override), Reed 0.1
-default,LB1,0.2,Top-snap linebacker (green dot); past calls: Cashman 0.2, Okereke 0.2, Baun 0.2
-default,LB,0.1,Other starting linebackers
-default,CB,0.1,Starting corner; past calls: Ward 0.1, Davis 0.1, Rodgers 0.1, D.J. Reed 0.2 (override)
-default,S,0.1,Starting safety; past calls: Winfield 0.2 (override), Elliott 0.1
-default,EFFECTIVE,0.1,A backup already starting for an injured starter; losing him means the 3rd string plays
-rule,cluster,0.1,Extra when 2+ starters in the same unit (OL / DL / LB / DB / WR) are likely out
-player,LV|Brock Bowers,0.5,Sean's call (Wk11-12)
-player,JAX|Parker Washington,0.5,Sean's call (Wk12): JAX Off -0.5
-player,SF|Mike Evans,0.3,Sean's pre-set
-player,HOU|Danielle Hunter,0.3,Sean's call
-player,SEA|Quenton Nelson,0.3,Sean's call (Wk9)
-player,BAL|Nnamdi Madubuike,0.2,Past call
-player,TB|Antoine Winfield Jr.,0.2,Past call
-player,DET|D.J. Reed,0.2,Past call
-player,NYJ|T'Vondre Sweat,0.2,Past call
-player,CIN|Tee Higgins,0.3,Proposed (WR1b next to Chase)
+default,WR1,0,Awareness only (Sean 12/17): only QBs + star list + clusters move the line
+default,WR2,0,Awareness only
+default,WR3,0,Awareness only
+default,TE1,0,Awareness only
+default,RB1,0,Awareness only; RBs stay off the star list (replaceable)
+default,LT,0,Awareness only; counts toward an OL cluster
+default,OL,0,Awareness only; counts toward an OL cluster
+default,EDGE,0,Awareness only
+default,DT,0,Awareness only
+default,LB1,0,Awareness only
+default,LB,0,Awareness only
+default,CB,0,Awareness only
+default,S,0,Awareness only
+default,EFFECTIVE,0,Awareness only
+rule,cluster,0,Flag only: 2+ likely-out starters in a unit (OL/DL/LB/DB/WR) = Sean's call. Range ~0.3-1.0 by who / injury / how long out (2 can be a full point; 3 can be only 0.5)
+player,CIN|Ja'Marr Chase,0.5,Star list Tier 1 (12/17)
+player,MIN|Justin Jefferson,0.5,Star list Tier 1
+player,LAR|Puka Nacua,0.5,Star list Tier 1
+player,SEA|Jaxon Smith-Njigba,0.5,Star list Tier 1
+player,DAL|CeeDee Lamb,0.5,Star list Tier 1
+player,LV|Brock Bowers,0.5,Star list Tier 1 (Sean's call Wk11-12)
+player,ARI|Trey McBride,0.5,Star list Tier 1
+player,JAX|Parker Washington,0.5,Star list Tier 1 (Sean: top-40 non-QB; Wk12 call JAX Off -0.5)
+player,LAR|Myles Garrett,0.5,Star list Tier 1
+player,GB|Micah Parsons,0.5,Star list Tier 1
+player,PIT|T.J. Watt,0.5,Star list Tier 1
+player,DET|Amon-Ra St. Brown,0.3,Star list Tier 2
+player,NYG|Malik Nabers,0.3,Star list Tier 2
+player,HOU|Nico Collins,0.3,Star list Tier 2
+player,NE|A.J. Brown,0.3,Star list Tier 2
+player,ATL|Drake London,0.3,Star list Tier 2
+player,SF|George Kittle,0.3,Star list Tier 2
+player,SF|Mike Evans,0.3,Star list Tier 2 (Sean's pre-set)
+player,DET|Penei Sewell,0.3,Star list Tier 2
+player,SF|Trent Williams,0.3,Star list Tier 2
+player,TB|Tristan Wirfs,0.3,Star list Tier 2
+player,SEA|Quenton Nelson,0.3,Star list Tier 2 (Sean's call Wk9)
+player,KC|Creed Humphrey,0.3,Star list Tier 2
+player,DET|Aidan Hutchinson,0.3,Star list Tier 2
+player,HOU|Will Anderson Jr.,0.3,Star list Tier 2
+player,HOU|Danielle Hunter,0.3,Star list Tier 2 (Sean's call)
+player,LV|Maxx Crosby,0.3,Star list Tier 2
+player,SF|Nick Bosa,0.3,Star list Tier 2
+player,KC|Chris Jones,0.3,Star list Tier 2
+player,PHI|Jalen Carter,0.3,Star list Tier 2
+player,CIN|Dexter Lawrence,0.3,Star list Tier 2
+player,SF|Fred Warner,0.3,Star list Tier 2
+player,BAL|Roquan Smith,0.3,Star list Tier 2
+player,DEN|Patrick Surtain II,0.3,Star list Tier 2
+player,DEN|Pat Surtain II,0.3,Star list Tier 2 (Sleeper spelling)
+player,HOU|Derek Stingley Jr.,0.3,Star list Tier 2
+player,NE|Christian Gonzalez,0.3,Star list Tier 2
+player,BAL|Kyle Hamilton,0.3,Star list Tier 2

@@ -190,6 +190,17 @@ def baked_fraction(priced_rows, rec):
     return 0.0
 
 
+def baked_value(priced_rows, rec):
+    """Value recorded on the earlier OUT call for this player (0 if the call has none)."""
+    for r in priced_rows:
+        if any(_same_player(rec["name"], n) for n in r["player"].split(" + ")) and r["priced"].upper() == "OUT":
+            try:
+                return abs(float(r.get("value") or 0))
+            except ValueError:
+                return 0.0
+    return 0.0
+
+
 def price_team(team_recs, model, values, use, priced_rows):
     defaults, players, rules = values
     by_pos = defaultdict(list)
@@ -211,6 +222,9 @@ def price_team(team_recs, model, values, use, priced_rows):
         ov = players.get((r["team"], F.norm(r["name"])))
         value = ov[0] if ov else defaults.get(key, 0.0)
         baked = baked_fraction(priced_rows, r)
+        if baked and not value:
+            # an earlier call put him OUT of the rating at a real value; hand-backs use that
+            value = baked_value(priced_rows, r)
         items.append({"rec": r, "role_key": key, "value": value, "override": bool(ov),
                       "p_out": round(p, 2), "why": why, "baked": baked,
                       "adjust": round((p - baked) * value, 2)})
@@ -222,8 +236,9 @@ def price_team(team_recs, model, values, use, priced_rows):
     clusters = []
     for u, its in units.items():
         if u and len(its) >= 2:
+            adj = rules.get("cluster", 0.0)
             clusters.append({"unit": u, "players": [i["rec"]["name"] for i in its],
-                             "adjust": rules.get("cluster", 0.0)})
+                             "adjust": adj, "call": not adj})   # 0 = flag only, Sean prices it
     total = round(sum(i["adjust"] for i in items) + sum(c["adjust"] for c in clusters), 2)
     return {"items": items, "clusters": clusters, "total": total}
 
@@ -460,11 +475,19 @@ def print_week(games, feed, year, week):
                 st = ""
                 if "stored_p_out" in it and abs(it["stored_p_out"] - it["p_out"]) >= 0.005:
                     st = f'  | STORED {100 * it["stored_p_out"]:.0f}% (model {100 * it["p_out"]:.0f}%)'
+                if not it["value"]:
+                    print(f'   {F.describe(r)}\n      awareness only ({it["role_key"]}, not on the star list; '
+                          f'{100 * it["p_out"]:.0f}% to miss: {it["why"]})')
+                    continue
                 print(f'   {F.describe(r)}\n      {it["role_key"]} {it["value"]}{ov} x '
                       f'{100 * it["p_out"]:.0f}% to miss{baked} -> adjust {-it["adjust"]:+.2f}   '
                       f'({it["why"]}){st}')
             for c in t["clusters"]:
-                print(f'   cluster {ab} {c["unit"]}: {", ".join(c["players"])} -> adjust {-c["adjust"]:+.2f}')
+                if c.get("call"):
+                    print(f'   ⚑ CLUSTER {ab} {c["unit"]}: {", ".join(c["players"])} -> Sean\'s call '
+                          f'(typically 0.3-1.0: who, the injury, how long they\'ve been out)')
+                else:
+                    print(f'   cluster {ab} {c["unit"]}: {", ".join(c["players"])} -> adjust {-c["adjust"]:+.2f}')
             for r in t.get("stored_only", []):
                 print(f'   stored only {ab} {r["player"]}: p_out {r["p_out"]} x {r["value"]}  ({(r.get("impact") or "")[:90]})')
             for x in t.get("restore", []):
@@ -508,6 +531,8 @@ def write_rows(games, year, week, path=None, teams=None):
             have = {F.norm(n) for r in priced.get(ab, []) for n in r["player"].split(" + ")}
             for it in g["teams"][side]["items"]:
                 r = it["rec"]
+                if not it["value"]:
+                    continue    # awareness only: nothing goes in the number
                 if F.norm(r["name"]) in have or (it["baked"] and it["p_out"] >= 0.95):
                     continue    # our call stands (or he's still out and already in the rating)
                 d = r.get("depth") or {}
