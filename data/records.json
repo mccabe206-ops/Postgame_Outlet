@@ -1,40 +1,40 @@
 {
   "season_year": 2026,
-  "through_week": 14,
-  "generated": "2026-12-17T06:00Z",
+  "through_week": 15,
+  "generated": "2026-12-23T08:22Z",
   "season_record": {
     "mine": {
       "open": {
-        "win": 36,
-        "loss": 28,
+        "win": 38,
+        "loss": 31,
         "push": 0,
         "np": 0
       },
       "close": {
-        "win": 36,
-        "loss": 27,
+        "win": 38,
+        "loss": 30,
         "push": 1,
         "np": 0
       },
       "pick": {
-        "win": 11,
-        "loss": 9,
+        "win": 13,
+        "loss": 12,
         "push": 0,
         "np": 0
       }
     },
     "model": {
       "open": {
-        "win": 114,
-        "loss": 78,
+        "win": 121,
+        "loss": 86,
         "push": 0,
-        "np": 16
+        "np": 17
       },
       "close": {
-        "win": 95,
-        "loss": 95,
+        "win": 103,
+        "loss": 101,
         "push": 5,
-        "np": 13
+        "np": 15
       },
       "pick": {
         "win": 7,
@@ -45,14 +45,14 @@
     },
     "top5": {
       "open": {
-        "win": 43,
-        "loss": 27,
+        "win": 46,
+        "loss": 29,
         "push": 0,
         "np": 0
       },
       "close": {
-        "win": 35,
-        "loss": 33,
+        "win": 37,
+        "loss": 36,
         "push": 2,
         "np": 0
       },
@@ -2294,6 +2294,169 @@
           "score": "30-20",
           "result": "win",
           "edge": 3.0
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "mine": {
+        "open": {
+          "win": 2,
+          "loss": 3,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 2,
+          "loss": 3,
+          "push": 0,
+          "np": 0
+        },
+        "pick": {
+          "win": 2,
+          "loss": 3,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "model": {
+        "open": {
+          "win": 7,
+          "loss": 8,
+          "push": 0,
+          "np": 1
+        },
+        "close": {
+          "win": 8,
+          "loss": 6,
+          "push": 0,
+          "np": 2
+        },
+        "pick": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "top5": {
+        "open": {
+          "win": 3,
+          "loss": 2,
+          "push": 0,
+          "np": 0
+        },
+        "close": {
+          "win": 2,
+          "loss": 3,
+          "push": 0,
+          "np": 0
+        },
+        "pick": {
+          "win": 0,
+          "loss": 0,
+          "push": 0,
+          "np": 0
+        }
+      },
+      "mine_points": 0,
+      "mine_picks": [
+        {
+          "team": "MIA",
+          "opp": "GB",
+          "at": "at",
+          "line": 13.5,
+          "score": "7-28",
+          "result": "loss",
+          "confidence": null,
+          "points": 0
+        },
+        {
+          "team": "TEN",
+          "opp": "IND",
+          "at": "vs",
+          "line": -2.5,
+          "score": "20-14",
+          "result": "win",
+          "confidence": null,
+          "points": 0
+        },
+        {
+          "team": "CLE",
+          "opp": "NYG",
+          "at": "at",
+          "line": 2.5,
+          "score": "13-21",
+          "result": "loss",
+          "confidence": null,
+          "points": 0
+        },
+        {
+          "team": "HOU",
+          "opp": "JAX",
+          "at": "vs",
+          "line": -3.5,
+          "score": "10-16",
+          "result": "loss",
+          "confidence": null,
+          "points": 0
+        },
+        {
+          "team": "LAR",
+          "opp": "DAL",
+          "at": "vs",
+          "line": -3.5,
+          "score": "30-23",
+          "result": "win",
+          "confidence": null,
+          "points": 0
+        }
+      ],
+      "top5_plays": [
+        {
+          "team": "MIA",
+          "opp": "GB",
+          "at": "at",
+          "line": 13.5,
+          "score": "7-28",
+          "result": "loss",
+          "edge": 3.0
+        },
+        {
+          "team": "HOU",
+          "opp": "JAX",
+          "at": "vs",
+          "line": -3.5,
+          "score": "10-16",
+          "result": "loss",
+          "edge": 2.5
+        },
+        {
+          "team": "LV",
+          "opp": "DEN",
+          "at": "vs",
+          "line": 6.5,
+          "score": "30-31",
+          "result": "win",
+          "edge": 2.5
+        },
+        {
+          "team": "CLE",
+          "opp": "NYG",
+          "at": "at",
+          "line": 2.5,
+          "score": "13-21",
+          "result": "loss",
+          "edge": 2.0
+        },
+        {
+          "team": "PHI",
+          "opp": "SEA",
+          "at": "vs",
+          "line": 11.5,
+          "score": "17-25",
+          "result": "win",
+          "edge": 1.5
         }
       ]
     }
