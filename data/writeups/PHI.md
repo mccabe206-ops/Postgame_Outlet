@@ -221,7 +221,7 @@ Philadelphia grades above the line — a proven quarterback, a talented supporti
 
 ## Quarterback
 
-Joe Milton (−3.0) holds his grade after a rough first Eagles start against the Giants: 18/34 for 169 yards and a 20.2 QBR in a 19–11 loss. Jalen Hurts (blood clots in his lungs) is on IR and expected to miss the season. Tanner McKee (−3.0) is the QB2.
+Tanner McKee (−3.5) is back in as the starter. Joe Milton (−3.0) has a high ankle sprain and is likely out for the rest of the season, and Jalen Hurts (blood clots in his lungs) is on IR. Milton stays graded above McKee for his flashes of big plays. McKee started Weeks 6–8, posting a 26–37 QBR and going 0–3.
 
 ## What moved the number
 

@@ -200,7 +200,7 @@ and the defense's pass rush is thinned through the first half.
 
 ## Quarterback
 
-Andy Dalton (−3.0) starts the rest of the way. Michael Penix Jr. (−1.0) went on injured reserve on Dec. 9 with a Grade 2 AC joint sprain in his left (throwing) shoulder; he doesn't need surgery, and the earliest he can return is Week 18. Dalton, 39, was solid in his first start at Cleveland (23/41, 250 yards, 2 TD, 0 INT), but Atlanta lost 13–27, and he moved down 0.5.
+Daniel Jones (−3.0) takes over at quarterback, per Adam Schefter, and Andy Dalton (−2.7) goes back to QB2 even though he won at Washington 22–21 (24/37, 309 yards, 3 TD). Jones was graded −2.0 in Indianapolis, which waived him on Nov. 20 (7 TD and 13 INT in 11 starts). He's been on Atlanta's practice squad since Dec. 1, and he's in a new system with a short week to prepare. Michael Penix Jr. (−1.0, left shoulder AC sprain) can return in Week 18 at the earliest.
 
 ## What moved the number
 

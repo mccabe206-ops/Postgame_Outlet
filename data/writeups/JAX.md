@@ -214,7 +214,7 @@ Jacksonville grades as a clear riser led by its quarterback, with a receiver roo
 
 ## Quarterback
 
-Trevor Lawrence (+3.2) drops another 0.3 after Monday night. Against Pittsburgh he went 17/28 for 175 yards with a touchdown and an interception (59.3 QBR), and he wasn't sacked once, so the offensive line isn't the whole story. It's the third game against a good team in five weeks where his play wasn't clean, and Jacksonville was fortunate to face a bad Pittsburgh offense. The passing game has fallen off since LT Anton Harrison went on IR after Week 6: 0.236 EPA per dropback in Weeks 1–6, 0.062 since.
+Trevor Lawrence (+2.9) returns from a concussion. He's 0.3 below his +3.2 grade for his first game back, since he spent a second week in the protocol and hadn't practiced as of Dec. 22, and he gets the 0.3 back after a clean game. Quinn Ewers (−3.0) won his Week 15 start at Houston, 16–10, but the defense won that game: Ewers went 11/23 for 80 yards with an interception. If Lawrence sits, Ewers starts again at −3.0.
 
 ## What moved the number
 
