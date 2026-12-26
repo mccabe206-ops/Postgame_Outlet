@@ -197,7 +197,7 @@ Tampa Bay grades above the line as a genuinely balanced team — a proven quarte
 
 ## Quarterback
 
-Baker Mayfield (+0.5) dropped a point in the Nov. 7 review: 28th in the season composite (35.1 QBR), with his right thumb limiting him to 14 pass attempts in the two games before Chicago. He threw two interceptions in the 27–24 loss there. Tampa Bay is on bye; check the thumb before Week 11. Rookie Jalon Daniels (−2.5, raised Nov. 18 after looking okay in his three starts) is QB2.
+Baker Mayfield (0.0) dropped another 0.5 after the 20–32 loss to New Orleans, where Tampa Bay turned it over four times. The turnovers are a trait, not luck: the Bucs have 24 giveaways (4th most), and Mayfield has 11 TD and 9 INT in 11 games, with four two-interception games and QBRs ranging from 21 to 95. Rookie Jalon Daniels (−2.5) is QB2.
 
 ## Quarterback: through Week 1 2026 (historical)
 

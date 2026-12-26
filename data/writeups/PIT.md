@@ -180,7 +180,7 @@ Pittsburgh lands right at the waterline — a strong, veteran-laden defense bala
 
 ## Quarterback
 
-Mason Rudolph (−1.5) has moved up a full point since the Steelers benched Aaron Rodgers (−1.0) on Nov. 24. Pittsburgh is 2–0 in his starts, a 27–5 win over Denver and a 13–10 win over Houston, and it covered both. He's been efficient and hasn't turned the ball over. He plays Monday night at Jacksonville.
+Will Howard (−3.5) starts for the injured Mason Rudolph, who hurt his right hamstring in Week 15 and is out for multiple weeks, per Mike McCarthy. Howard, a second-year sixth-round pick, is graded at the same tier as Philadelphia's Tanner McKee. Rudolph (−1.5) gets his grade back when he returns, and Aaron Rodgers (−1.0, benched Nov. 24) is QB3.
 
 ## Quarterback: through Week 1 2026 (historical)
 

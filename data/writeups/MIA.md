@@ -182,7 +182,7 @@ Miami grades near the floor on all three lines — the aftermath of a roster tea
 
 ## Quarterback
 
-Kyle McCord (−3.5) starts while Malik Willis (core muscle, IR) works his way back. McCord ranks last of 41 qualified QBs in EPA per dropback, but Miami covered as a 16.5-point underdog against Chicago (23–29). He went down 0.3 in the results review and back up 0.3 after that game. Willis starts again at −1.5 when he's activated.
+Malik Willis (−2.0) is back as the starter after his groin/core muscle injury. He's graded 0.5 below his old −1.5 until the passing game shows up: at Green Bay he went 9/15 for 110 yards in a 7–28 loss, though he ran 5 times for 38 yards, so the mobility looks fine. He goes back to −1.5 if he looks like himself. Kyle McCord (−3.5) is QB2.
 
 ## Quarterback: through Week 1 2026 (historical)
 

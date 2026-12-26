@@ -211,7 +211,7 @@ are better than a bottom-of-the-league read, even with a stopgap quarterback.
 
 ## Quarterback
 
-Kedon Slovis (−4.5) is the likely starter against the Jets, though coach Mike LaFleur hasn't named one. Slovis won his first career start with a comeback, 39–38 over Philadelphia, and moves up 1.0 coming out of the bye. Carson Beck (back) is close to returning and is graded level with him at −4.5: Beck's old grade rested on draft pedigree, and his 23 dropbacks this season produced −0.588 EPA per dropback. Gardner Minshew (torn UCL) is out for the season.
+Carson Beck (−4.0) takes over at quarterback. He relieved Kedon Slovis (−4.5) in the 14–35 loss to the Jets and went 13/22 for 151 yards and 2 TD; Slovis was 7/17. Beck is graded half a point above Slovis on that game and his higher draft stock, and below Philadelphia's backups (Milton −3.0, McKee −3.5). Gardner Minshew (torn UCL) is out for the season.
 
 ## What moved the number
 
