@@ -1,13 +1,13 @@
 team,string,qb_name,value,notes,age,exp
 Minnesota Vikings,4,Max Brosmer,-5.0,"Practice squad; QB3 after McCarthy trade 9/28 — value placeholder, verify",25,2
-Atlanta Falcons,1,Andy Dalton,-2.5,"QB1 Wk14+ (Penix IR 12/9, Grade 2 left AC sprain, earliest Wk18). 39-year-old vet, backup band; 23/40 253 1TD 2INT in relief at DET",39,16
-Atlanta Falcons,2,Michael Penix Jr.,-1.0,"QB1 when healthy; IR 12/9 (left shoulder AC sprain, no surgery), earliest Wk18. Restore -1.0 on return",26,3
+Atlanta Falcons,2,Andy Dalton,-2.7,"QB2: benched for Daniel Jones Wk16 (Schefter 12/22) after the 22-21 win over WSH. Was QB1 Wk14-15 (Penix IR). QB1 Wk14+ (Penix IR 12/9, Grade 2 left AC sprain, earliest Wk18). 39-year-old vet, backup band; 23/40 253 1TD 2INT in relief at DET | -3.0->-2.7 (Sean 12/21)",39,16
+Atlanta Falcons,3,Michael Penix Jr.,-1.0,"QB1 when healthy; IR 12/9 (left shoulder AC sprain, no surgery), earliest Wk18. Restore -1.0 on return",26,3
 Indianapolis Colts,2,Riley Leonard,-5.5,Rookie; QB2 after Daniel Jones release 11/27 (Richardson promoted to QB1),,
 Kansas City Chiefs,2,Justin Fields,-1.5,Former starter | Band re-grade 9/29 (-2.5->-1.5): backup band now -1.5..-4.0 (Sean: backups were underrated),27,5
 Cincinnati Bengals,2,Joe Flacco,-2.0,Proven veteran | Band re-grade 9/29 (-3.0->-2.0): backup band now -1.5..-4.0 (Sean: backups were underrated),41,18
 Washington Commanders,2,Marcus Mariota,-2.0,"INJURED (right MCL sprain, no IR) — back to QB2 behind Daniels (restored Wk5); was Wk1-4 fill-in starter",,
 San Francisco 49ers,2,Mac Jones,-2.0,QB2; started Wk12 while Purdy was out (ankle). Also listed Questionable Wk13 (ankle),26,4
-Cleveland Browns,2,Deshaun Watson,-1.5,"OUT FOR SEASON — torn ACL (IR). Was QB1 at -1.5; Shedeur Sanders (-1.0) is QB1 (Sean 12/14)",,
+Cleveland Browns,2,Deshaun Watson,-1.5,OUT FOR SEASON — torn ACL (IR). Was QB1 at -1.5; Shedeur Sanders (-1.0) is QB1 (Sean 12/14),,
 New York Giants,2,Jaxson Dart,-0.5,"INJURED (left knee surgery, meniscus) — IR, out at least rest of regular season (AP); McCarthy (ratings QB1, -3.0) starting Wk7; restore Dart if/when he returns",23,1
 Baltimore Ravens,3,Lamar Jackson,4.0,"INJURED — IR (right thumb fracture-dislocation, surgery 11/2026), likely out for season; Brissett QB1 (-2.0) from 11/12",,
 Carolina Panthers,2,Kenny Pickett,-3.0,Former 1st-rounder | Band re-grade 9/29 (-3.5->-3.0): backup band now -1.5..-4.0 (Sean: backups were underrated),28,4
@@ -15,15 +15,15 @@ Detroit Lions,2,Joshua Dobbs,-3.0,Veteran QB2 (Bridgewater not on roster) | Band
 Green Bay Packers,2,Tyrod Taylor,-2.5,Veteran | Band re-grade 9/29 (-3.5->-2.5): backup band now -1.5..-4.0 (Sean: backups were underrated),37,15
 Seattle Seahawks,2,Drew Lock,0.0,Backup again with Darnold back (Wk12); one of the better backups,,
 New Orleans Saints,2,Tyler Shough,-0.5,QB1 when healthy; shoulder (AC joint) OUT Wk13. Rattler QB1 -3.0 meanwhile; restore Shough -0.5 on return,26,2
-Pittsburgh Steelers,2,Aaron Rodgers,-1.0,"Benched 11/24 (coach's decision, inactive Wk12 vs DEN); Rudolph QB1 -2.5. Release reported 11/27, unconfirmed",42,21
+Pittsburgh Steelers,3,Aaron Rodgers,-1.0,"Benched 11/24 (coach's decision, inactive Wk12 vs DEN); Rudolph QB1 -2.5. Release reported 11/27, unconfirmed",42,21
 Tampa Bay Buccaneers,2,Jalon Daniels,-2.5,"UDFA rookie; started Wk4-6 (1-2) while Baker was out — Sean 11/18: -4.0->-2.5, looked okay in his 3 starts. PRE-SET: starts Wk11 vs DET if Baker (foot/ankle, walking boot) sits.",,0
 Denver Broncos,2,Jarrett Stidham,-3.5,Journeyman | Band re-grade 9/29 (-4.0->-3.5): backup band now -1.5..-4.0 (Sean: backups were underrated),,
 Los Angeles Chargers,2,Trey Lance,-3.5,Former 1st-rounder; unproven | Band re-grade 9/29 (-4.0->-3.5): backup band now -1.5..-4.0 (Sean: backups were underrated),,
 Houston Texans,2,Davis Mills,-3.5,Replacement-level | Band re-grade 9/29 (-4.0->-3.5): backup band now -1.5..-4.0 (Sean: backups were underrated),,
 Tennessee Titans,2,Mitchell Trubisky,-3.0,Journeyman | Band re-grade 9/29 (-4.0->-3.0): backup band now -1.5..-4.0 (Sean: backups were underrated),,
-Jacksonville Jaguars,2,Trevor Lawrence,3.2,"INJURED - concussion, OUT Wk15 (12/18); QB1 at 3.2 on return. (Nick Mullens no longer on JAX - Sean 12/18)",,
+Jacksonville Jaguars,2,Quinn Ewers,-3.0,"QB2 again: Lawrence back as QB1 Wk16 (12/21). Started Wk15 at HOU (11/23 80 1INT, W 16-10).",,
 Dallas Cowboys,2,Joe Milton III,-3.5,Strong arm; raw | Band re-grade 9/29 (-4.0->-3.5): backup band now -1.5..-4.0 (Sean: backups were underrated),,
-Philadelphia Eagles,2,Tanner McKee,-3.0,Benched Wk9 for Joe Milton after 6 straight losses; QB2,,
+Philadelphia Eagles,2,Joe Milton,-3.0,"INJURED - high ankle sprain Wk15 (12/19), likely out rest of season; McKee QB1 -3.5 (Milton -3.0 on return)",,
 Philadelphia Eagles,3,Jalen Hurts,1.5,"INJURED — IR (DVT + bilateral pulmonary emboli, Oct 2026), expected out for season; Milton QB1 (Wk9)",,
 New York Jets,3,Will Levis,-3.0,"Veteran backup (on ESPN + Sleeper roster); value placeholder, verify | Band re-grade 9/29 (-3.5->-3.0): backup band now -1.5..-4.0 (Sean: backups were underrated) | 11/17: Klubnik relieved Geno ahead of Levis -> Levis QB3",27,4
 Miami Dolphins,2,Brady Cook,-4.0,"QB2 (Ewers not on roster; Sleeper lists Cook Out) — value placeholder, verify | Band re-grade 9/29 (-4.5->-4.0): backup band now -1.5..-4.0 (Sean: backups were underrated)",24,2
@@ -38,12 +38,12 @@ Dallas Cowboys,3,Sam Howell,-4.5,Has starting experience,,
 Philadelphia Eagles,4,Cole Payton,-5.5,"Rookie — QB3 behind Milton + McKee (Dalton cut ~10/13); value placeholder, verify",,
 Chicago Bears,3,Tyson Bagent,-1.5,Benched in Wk5 (L 7-31 at GB: 87 yds/2 INT); rated equal to Keenum (Sean 10/13),,
 New Orleans Saints,3,Zach Wilson,-5.0,Former #2 overall,,
-Arizona Cardinals,2,Carson Beck,-4.5,"Back spasms; LaFleur: high probability back after Wk14 bye, Wk15 starter not named. -3.5->-4.5 (Sean 12/14): old grade was 100% draft pedigree; 2026 tape 23 dropbacks -0.588 EPA, 21.7% sack rate. Level with Slovis, so the Wk15 line doesn't depend on who starts",,
+Arizona Cardinals,2,Kedon Slovis,-4.5,"QB2: started Wk13+Wk15 (7/17 vs NYJ, relieved by Beck); Beck QB1 from Wk16 (Sean 12/21, confirm Wed) | Sean ladder 12/21: Slovis -4.5 below Beck -4.0",,
 Baltimore Ravens,4,Tyler Huntley,-1.5,"INJURED — turf toe (Wk8), doubtful TNF, could miss 4+ wks; restore as QB1 at -1.5 when healthy",,
 New York Giants,3,Jameis Winston,-3.5,"Benched for McCarthy Wk7 (Harbaugh); Wk6 34.9 PFF, 2 INT, 4 sacks, benched Q4 vs NO",,
 Cleveland Browns,3,Dillon Gabriel,-5.0,Rookie,,
 Green Bay Packers,3,Kyle McCord,-5.0,Rookie,,
-Pittsburgh Steelers,3,Will Howard,-5.5,Rookie,,
+Pittsburgh Steelers,2,Mason Rudolph,-1.5,"INJURED - right hamstring Wk15 (12/20), out multiple weeks per McCarthy; Will Howard QB1 -3.5 (Sean 12/22). Restore -1.5 on return",,
 Houston Texans,3,Graham Mertz,-5.5,"Rookie — IR (ACL, season)",,
 Kansas City Chiefs,3,Garrett Nussmeier,-5.5,Rookie,,
 Seattle Seahawks,3,Jalen Milroe,-5.5,Raw rookie,,
@@ -59,8 +59,8 @@ Jacksonville Jaguars,3,Carter Bradley,-6.0,Deep backup,,
 Washington Commanders,3,Athan Kaliakmanis,-6.0,Raw rookie,,
 Detroit Lions,3,Luke Altmyer,-6.0,"Raw rookie, practice squad",,
 Tampa Bay Buccaneers,3,Easton Stick,-4.5,"Practice-squad veteran (Bazelak no longer on roster) — emergency QB behind rookie Daniels; value placeholder, verify",31,7
-Atlanta Falcons,3,Cooper Rush,-4.5,"QB3 behind Penix/Dalton; downgraded -3.5->-4.5 Wk2 — awful in the 34-3 loss (pick-6, 26.7 PFF) vs a CAR D that had allowed 59 the week before",31,10
-Atlanta Falcons,4,Jack Strand,-5.5,Rookie UDFA; pick-6 in Wk2 relief debut,23,1
+Atlanta Falcons,4,Cooper Rush,-4.5,"QB3 behind Penix/Dalton; downgraded -3.5->-4.5 Wk2 — awful in the 34-3 loss (pick-6, 26.7 PFF) vs a CAR D that had allowed 59 the week before",31,10
+Atlanta Falcons,5,Jack Strand,-5.5,Rookie UDFA; pick-6 in Wk2 relief debut,23,1
 New York Giants,4,Jake Haener,-4.5,"Backup (Brandon Allen no longer on roster); behind McCarthy after 9/28 trade — value placeholder, verify",27,3
 Baltimore Ravens,2,Joe Fagnano,-5.0,UDFA; started Wk9 TNF (10/18 60 2INT); back to QB2 after Brissett trade 11/6,,
 Arizona Cardinals,3,Gardner Minshew II,-1.5,"INJURED — elbow, likely torn UCL, season-ending surgery expected (11/9); Beck QB1 -3.5 (11/17). Healthy QB2 unknown — verify",,
