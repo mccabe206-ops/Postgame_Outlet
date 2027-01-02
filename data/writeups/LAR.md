@@ -242,7 +242,7 @@ Garrett loss move the number.
 
 ## Quarterback
 
-Matthew Stafford (+3.5) drops 0.3. The Rams scored 10 against Kansas City and 12 at San Francisco in back-to-back losses. His season EPA per dropback (+0.066) ranks 20th of 50, mid-pack, and the grade still leans on his track record.
+Matthew Stafford (+2.5) drops a full point. He has 22 touchdowns and 15 interceptions, and his 66.9 PFF grade, 58.5 QBR and 87.6 passer rating are middle of the pack or worse. The track record still keeps him above average, but it can't carry the grade by itself anymore.
 
 ## What moved the number
 

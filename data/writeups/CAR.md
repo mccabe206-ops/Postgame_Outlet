@@ -176,7 +176,7 @@ are trending up, while the defense is now the drag.
 
 ## Quarterback
 
-Bryce Young (+1.5) moves up 0.2. He was 22/29 for 304 yards and 2 TD (86.5 QBR) in the 38–20 win at Tampa Bay, and Carolina put up 52 on New Orleans in Week 14. His EPA per dropback (+0.062) ranks among the better marks in the league.
+Bryce Young (+2.5) moves up a full point. He has thrown for 4,034 yards with 31 touchdowns and 7 interceptions, and his 87.3 PFF grade is one of the best in the league. Only 1.1% of his throws have been turnover-worthy, the lowest rate of any quarterback starting this week.
 
 ## What moved the number
 
