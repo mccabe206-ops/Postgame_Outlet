@@ -192,7 +192,7 @@ dangerous pass rush. Week 2 changed the quarterback component.
 
 ## Quarterback
 
-J.J. McCarthy (−1.9) drops 0.2. After a 34–30 win at Indianapolis (13/22, 268 yards), the Giants lost 23–33 to San Francisco and 10–38 at Seattle. His scrambling keeps drives alive, but the misses on open throws keep showing up against good teams.
+Jameis Winston (−3.0) steps in for J.J. McCarthy, who fractured his right thumb in the 10–17 loss at Detroit. Winston went 2–1–1 as the starter earlier this season before losing the job. He'll push the ball downfield, and he'll give the other team chances too. McCarthy (−1.9) is out for the rest of the regular season but could return in the playoffs if the Giants get there.
 
 ## What moved the number
 

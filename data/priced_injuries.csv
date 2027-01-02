@@ -259,3 +259,27 @@ season,week,team,player,position,string,priced,impact,swing_if_wrong,note,sleepe
 2026,14,LAC,Ladd McConkey,SWR,1st,PLAYING,LAC Off +0.3 restore,-0.3,Off the injury report; 1st string on Ourlads,Y,,
 2026,15,JAX,Parker Washington,SWR,1st,UNCERTAIN,"already OUT in JAX rating (Off -0.5); expected back Wk15 (Sean 12/16) -> hand back 75% now (+0.375); bake +0.5 if cleared on the final report, drop this row if ruled out",+0.125/-0.375,Shoulder - AC Joint; Questionable; Limited (Wk14 report - refresh with Wed practice),Y,-0.75,0.5
 2026,15,JAX,Trevor Lawrence,QB,1st,PLAYING,"Sean call 12/16: 'should be fine for next week' - concussion protocol after MNF, DNP Wed; priced as playing (QB 3.2, no layer). If he doesn't clear: Quinn Ewers starts (QB2; value not yet set, backup band ~-3.5) = ~-6.7, JAX -0.5 -> HOU ~-6",-6.7,Concussion; protocol; DNP Wed,Y,,
+2026,16,CIN,Dexter Lawrence,NT,1st,UNCERTAIN,"DT 0.3; no status + DNP + DL: plays 90% (n=469, 2021+)",,Did Not Participate,Y,0.10,0.3
+2026,16,ATL,Drake London,LWR,1st,OUT,"WR1 0.3; Out: plays 0% (n=4361, 2021+)",,Concussion; Out; Limited Participation,Y,1.00,0.3
+2026,16,NE,Christian Gonzalez,RCB,1st,UNCERTAIN,"CB 0.3; Questionable, no practice report: plays 70% (n=5772, 2021+)",,Illness; Questionable,Y,0.30,0.3
+2026,16,BAL,Kyle Hamilton,NB,1st,UNCERTAIN,"CB 0.3; Questionable + Limited + DB + groin: plays 60% (n=63, 2021+)",,Groin; Questionable; Limited Participation,Y,0.40,0.3
+2026,16,LV,Maxx Crosby,LDE,1st,UNCERTAIN,"EDGE 0.3; Questionable + DNP: DLs play 64% (n=186), shoulder 57% (n=61); blended 62% (2021+)",,Shoulder; Questionable; Did Not Participate,Y,0.38,0.3
+2026,16,SF,Mike Evans,LWR,1st,OUT,"WR1 0.3; Out: plays 0% (n=4361, 2021+)",,Achilles; Out; Did Not Participate,Y,1.00,0.3
+2026,16,KC,Creed Humphrey,C,1st,UNCERTAIN,"OL 0.3; Questionable + Limited + OL + knee: plays 73% (n=153, 2021+)",,Knee; Questionable; Limited Participation,Y,0.27,0.3
+2026,16,DET,Amon-Ra St. Brown,SWR,1st,UNCERTAIN,"WR1 0.3; Questionable + Limited + WR: plays 76% (n=534, 2021+)",,Ribs; Questionable; Limited Participation,Y,0.24,0.3
+2026,17,BAL,Kyle Hamilton,NB,1st,OUT,"FINAL 2026-12-30: Out: plays 0% (n=4361, 2021+); was 58% to miss | CB 0.3; Questionable + Limited + DB + groin: plays 60% (n=63, 2021+)",,Groin; Questionable; Limited Participation,Y,1.00,0.3
+2026,17,CIN,Dexter Lawrence,NT,1st,IN,"FINAL 2026-12-30: not on the final report; was 10% to miss | DT 0.3; no status + DNP + DL: plays 90% (n=469, 2021+)",,Did Not Participate,Y,0.00,0.3
+2026,17,KC,Creed Humphrey,C,1st,IN,"FINAL 2026-12-31: healthy; was 27% to miss | OL 0.3; Questionable + Limited + OL + knee: plays 73% (n=153, 2021+)",,Knee; Questionable; Limited Participation,Y,0.00,0.3
+2026,17,ATL,Drake London,LWR,1st,IN,"Sean call 1/1: cleared, no designation",,Concussion; Out; Limited Participation,Y,0.00,0.3
+2026,17,DAL,CeeDee Lamb,RWR,1st,OUT,Sean call 1/1: concussion; Schottenheimer does not expect him to play,,Concussion; Questionable,Y,1.00,0.5
+2026,17,LAR,Myles Garrett,ROLB,1st,UNCERTAIN,"Sean call 1/1: DNP Wed/Thu, knee swelling; expected to play",,Knee; Questionable; Limited Participation,Y,0.20,0.5
+2026,17,LV,Maxx Crosby,LDE,1st,UNCERTAIN,"Sean call 1/1: limited practice, shoulder",,Shoulder; Questionable; Did Not Participate,Y,0.17,0.3
+2026,17,DET,Amon-Ra St. Brown,SWR,1st,IN,Sean call 1/1: full practice; playing through two broken ribs,,Ribs; Questionable; Limited Participation,Y,0.00,0.3
+2026,17,PHI,Jalen Carter,LDE,1st,UNCERTAIN,"Sean call 1/1: limited practice, neck",,Neck; Questionable; Did Not Participate,Y,0.21,0.3
+2026,17,SF,Mike Evans,LWR,1st,OUT,Sean call 1/1: Shanahan doubts he plays (Achilles),,Achilles; Out; Did Not Participate,Y,1.00,0.3
+2026,17,NE,Christian Gonzalez,RCB,1st,IN,Sean call 1/1: off the injury report,,Illness; Questionable,Y,0.00,0.3
+2026,17,SF,Deebo Samuel Sr.,RWR,1st,OUT,Sean call 1/1: Shanahan doubts he plays (shoulder); WR pair with Evans,,,Y,1.00,0.2
+2026,17,SEA,Quenton Nelson,LG,1st,UNCERTAIN,"Sean call 1/1: knee, DNP",,,Y,0.50,0.3
+2026,17,ARI,Trey McBride,TE,1st,UNCERTAIN,"Sean call 1/1: knee, full practice expected Fri",,,Y,0.10,0.5
+2026,17,CHI,Darnell Wright + Jonah Jackson,RT/RG,1st,OUT,"Sean call 1/1: OL cluster, both back injuries; total 0.3 for the pair",,,Y,1.00,0.3
+2026,17,DET,Chris Hubbard + Kelvin Beachum,LT,1st,OUT,"Sean call 1/1: LT cluster: Hubbard (knee) out, Beachum (triceps) Q; total 0.3",,,Y,1.00,0.3

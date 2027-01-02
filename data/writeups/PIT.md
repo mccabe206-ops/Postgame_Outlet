@@ -180,7 +180,7 @@ Pittsburgh lands right at the waterline — a strong, veteran-laden defense bala
 
 ## Quarterback
 
-Will Howard (−3.5) starts for the injured Mason Rudolph, who hurt his right hamstring in Week 15 and is out for multiple weeks, per Mike McCarthy. Howard, a second-year sixth-round pick, is graded at the same tier as Philadelphia's Tanner McKee. Rudolph (−1.5) gets his grade back when he returns, and Aaron Rodgers (−1.0, benched Nov. 24) is QB3.
+Drew Allar (−3.25), a rookie, takes over from Will Howard, who was benched after going 10/26 for 116 yards and four interceptions against Carolina. It was even worse than the stats. Allar at least looked competent in relief: 6/7 for 62 yards, an interception and a rushing touchdown. That earns him a small edge over where Howard started (−3.5). Howard falls to −4.5, and Mason Rudolph (−1.5) gets the job back when his hamstring heals.
 
 ## Quarterback: through Week 1 2026 (historical)
 

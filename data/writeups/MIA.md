@@ -182,7 +182,7 @@ Miami grades near the floor on all three lines — the aftermath of a roster tea
 
 ## Quarterback
 
-Malik Willis (−2.0) is back as the starter after his groin/core muscle injury. He's graded 0.5 below his old −1.5 until the passing game shows up: at Green Bay he went 9/15 for 110 yards in a 7–28 loss, though he ran 5 times for 38 yards, so the mobility looks fine. He goes back to −1.5 if he looks like himself. Kyle McCord (−3.5) is QB2.
+Kyle McCord (−3.5) starts the last two games. Malik Willis needs core muscle surgery and is out for the season after going 17/30 for 233 yards and two interceptions in a 20–22 loss to the Chargers. McCord is 0–5 as a starter this year with three touchdowns and three interceptions. He can run the offense, but he hasn't shown he can lift it. Brady Cook is the backup.
 
 ## Quarterback: through Week 1 2026 (historical)
 

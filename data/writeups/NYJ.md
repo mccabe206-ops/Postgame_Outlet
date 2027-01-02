@@ -211,7 +211,7 @@ anchor, while the units around him are better than replacement-level and climbin
 
 ## Quarterback
 
-Geno Smith (−0.5) is back as the starter. He left the Buffalo game for ankle X-rays, but imaging showed no major injury, he was a full participant in Friday's practice, and he's confirmed to play against the Chargers. Rookie Cade Klubnik (−4.0), a 4th-round pick who relieved him against Buffalo, is the backup again. If Klubnik has to start, the Jets drop 3.5 points.
+Geno Smith (−0.5) is back as the starter. He left the Buffalo game for ankle X-rays, but imaging showed no major injury, he was a full participant in Friday's practice, and he's confirmed to play against the Chargers. Rookie Cade Klubnik (−3.0), a 4th-round pick who relieved him against Buffalo, is the backup again. If Klubnik has to start, the Jets drop 2.5 points.
 
 ## What moved the number
 

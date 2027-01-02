@@ -217,7 +217,7 @@ skill group is above average, but Week 1 pulled the quarterback and defense belo
 
 ## Quarterback
 
-Anthony Richardson Sr. (−1.5) moves up 0.5. He took over after the Colts released Daniel Jones on Nov. 27, and Indianapolis shut out Philadelphia 27–0 on the road in Week 14. Accuracy is still the question, but his arm and legs give the offense a ceiling. Rookie Riley Leonard (−5.5) is the backup.
+Anthony Richardson Sr. (−2.5) drops a full point. Against Cincinnati he showed both sides of his game: 83 rushing yards and a touchdown, but four interceptions on 33 throws in a 23–41 loss. He can make plays few quarterbacks can, but he's too turnover-prone to price any higher. Rookie Riley Leonard (−5.5) is the backup.
 
 ## Quarterback: through Week 1 2026 (historical)
 

@@ -197,7 +197,7 @@ keeps thinning out, though the skill group keeps the offense afloat.
 
 ## Quarterback
 
-Spencer Rattler (−2.5) starts while Tyler Shough (−0.5) is out with an AC joint injury in his shoulder. Rattler moved up 0.5 after the offense scored 35 at Carolina, but New Orleans has lost both of his starts. Shough goes back in at −0.5 when he's cleared.
+Spencer Rattler (−2.0) moves up 0.5 after his best game of the season: 18/27 for 293 yards, three touchdowns and no interceptions in a 41–16 win over Arizona. It came against one of the league's weakest defenses, so the bump is modest. Tyler Shough (−0.5) is on injured reserve with a shoulder injury, so the job is Rattler's the rest of the way.
 
 ## Quarterback: through Week 1 2026 (historical)
 
